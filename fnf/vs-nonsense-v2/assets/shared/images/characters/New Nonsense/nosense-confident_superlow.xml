@@ -1,0 +1,145 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="nosense-confident.png">
+	<!-- Created with Adobe Animate version 21.0.9.42677 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="IdleConfident0000" x="2.5" y="2.5" width="78" height="162" frameX="0" frameY="-3" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0001" x="83" y="2.5" width="78" height="159.5" frameX="0" frameY="-5.5" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0002" x="163.5" y="2.5" width="76.5" height="161" frameX="-0.75" frameY="-4" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0003" x="163.5" y="2.5" width="76.5" height="161" frameX="-0.75" frameY="-4" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0004" x="242.5" y="2.5" width="77" height="163.25" frameX="-0.75" frameY="-1.75" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0005" x="242.5" y="2.5" width="77" height="163.25" frameX="-0.75" frameY="-1.75" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0006" x="322" y="2.5" width="78" height="164.5" frameX="-0.75" frameY="-0.5" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0007" x="322" y="2.5" width="78" height="164.5" frameX="-0.75" frameY="-0.5" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0008" x="402.5" y="2.5" width="78.5" height="164.75" frameX="-0.75" frameY="-0.25" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0009" x="483.5" y="2.5" width="78.75" height="164.75" frameX="-0.5" frameY="-0.25" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0010" x="483.5" y="2.5" width="78.75" height="164.75" frameX="-0.5" frameY="-0.25" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0011" x="564.75" y="2.5" width="78.75" height="165" frameX="-0.5" frameY="0" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0012" x="564.75" y="2.5" width="78.75" height="165" frameX="-0.5" frameY="0" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0013" x="564.75" y="2.5" width="78.75" height="165" frameX="-0.5" frameY="0" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="IdleConfident0014" x="564.75" y="2.5" width="78.75" height="165" frameX="-0.5" frameY="0" frameWidth="79.25" frameHeight="165"/>
+	<SubTexture name="Nonsense shoot gun0000" x="162" y="505" width="63" height="147" frameX="-4.5" frameY="-14.25" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0001" x="162" y="505" width="63" height="147" frameX="-4.5" frameY="-14.25" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0002" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0003" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0004" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0005" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0006" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0007" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0008" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0009" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0010" x="227.5" y="505" width="63" height="147.5" frameX="-4.5" frameY="-13.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0011" x="293" y="505" width="62.25" height="148.5" frameX="-4.75" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0012" x="293" y="505" width="62.25" height="148.5" frameX="-4.75" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0013" x="357.75" y="505" width="62.5" height="148.75" frameX="-4.75" frameY="-12.5" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0014" x="357.75" y="505" width="62.5" height="148.75" frameX="-4.75" frameY="-12.5" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0015" x="422.75" y="505" width="62.25" height="148.5" frameX="-5" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0016" x="422.75" y="505" width="62.25" height="148.5" frameX="-5" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0017" x="487.5" y="505" width="62.25" height="149" frameX="-5" frameY="-12.25" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0018" x="552.25" y="505" width="63.25" height="146.75" frameX="-4.25" frameY="-14.5" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0019" x="618" y="505" width="62.5" height="148" frameX="-4.75" frameY="-13.25" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0020" x="618" y="505" width="62.5" height="148" frameX="-4.75" frameY="-13.25" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0021" x="683" y="505" width="62.25" height="148.5" frameX="-5" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0022" x="683" y="505" width="62.25" height="148.5" frameX="-5" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0023" x="683" y="505" width="62.25" height="148.5" frameX="-5" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0024" x="683" y="505" width="62.25" height="148.5" frameX="-5" frameY="-12.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0025" x="747.75" y="505" width="62.5" height="150.25" frameX="-4.75" frameY="-11" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0026" x="747.75" y="505" width="62.5" height="150.25" frameX="-4.75" frameY="-11" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0027" x="812.75" y="505" width="110.25" height="161" frameX="0" frameY="-0.25" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0028" x="812.75" y="505" width="110.25" height="161" frameX="0" frameY="-0.25" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0029" x="2.5" y="676" width="109.25" height="160.5" frameX="-0.5" frameY="-0.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0030" x="2.5" y="676" width="109.25" height="160.5" frameX="-0.5" frameY="-0.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0031" x="114.25" y="676" width="108.5" height="160.5" frameX="-1.25" frameY="-0.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0032" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0033" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0034" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0035" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0036" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0037" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0038" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0039" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0040" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0041" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0042" x="336.5" y="676" width="130" height="159.25" frameX="-1.25" frameY="-2" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0043" x="469" y="676" width="134" height="160.5" frameX="-0.5" frameY="-0.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0044" x="605.5" y="676" width="134.5" height="160.5" frameX="-0.5" frameY="-0.75" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0045" x="742.5" y="676" width="134.75" height="161.25" frameX="-0.25" frameY="0" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0046" x="879.75" y="676" width="88.25" height="161.25" frameX="-0.25" frameY="0" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0047" x="2.5" y="839.75" width="108.25" height="158.75" frameX="-2.75" frameY="-2.5" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0048" x="2.5" y="839.75" width="108.25" height="158.75" frameX="-2.75" frameY="-2.5" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0049" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0050" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0051" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0052" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0053" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0054" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="Nonsense shoot gun0055" x="225.25" y="676" width="108.75" height="160.25" frameX="-1.25" frameY="-1" frameWidth="135" frameHeight="161.25"/>
+	<SubTexture name="NoteDown confident0000" x="646" y="2.5" width="81.5" height="149.5" frameX="-1.25" frameY="-1.75" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0001" x="730" y="2.5" width="78" height="150.25" frameX="-1.5" frameY="-1.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0002" x="810.5" y="2.5" width="78" height="151.25" frameX="-0.75" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0003" x="891" y="2.5" width="78.75" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0004" x="2.5" y="170" width="79.5" height="151.5" frameX="0" frameY="0" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0005" x="84.5" y="170" width="79.5" height="151.5" frameX="0" frameY="0" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0006" x="166.5" y="170" width="79.5" height="151.25" frameX="-0.25" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0007" x="248.5" y="170" width="79.5" height="151.25" frameX="-0.25" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0008" x="330.5" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0009" x="412.25" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0010" x="330.5" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0011" x="412.25" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0012" x="330.5" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0013" x="412.25" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0014" x="330.5" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteDown confident0015" x="412.25" y="170" width="79.25" height="151.25" frameX="-0.5" frameY="-0.25" frameWidth="82.75" frameHeight="151.5"/>
+	<SubTexture name="NoteLeft Confident0000" x="494" y="170" width="73.25" height="159.75" frameX="0" frameY="0" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0001" x="569.75" y="170" width="74.75" height="158.25" frameX="-0.75" frameY="-1.5" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0002" x="647" y="170" width="73.5" height="157.5" frameX="-2" frameY="-2.25" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0003" x="723" y="170" width="72.75" height="157.75" frameX="-2.5" frameY="-2" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0004" x="798.25" y="170" width="73" height="158" frameX="-2.25" frameY="-1.75" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0005" x="798.25" y="170" width="73" height="158" frameX="-2.25" frameY="-1.75" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0006" x="873.75" y="170" width="73.25" height="158.25" frameX="-1.75" frameY="-1.5" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0007" x="873.75" y="170" width="73.25" height="158.25" frameX="-1.75" frameY="-1.5" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0008" x="873.75" y="170" width="73.25" height="158.25" frameX="-1.75" frameY="-1.5" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0009" x="873.75" y="170" width="73.25" height="158.25" frameX="-1.75" frameY="-1.5" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0010" x="873.75" y="170" width="73.25" height="158.25" frameX="-1.75" frameY="-1.5" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteLeft Confident0011" x="873.75" y="170" width="73.25" height="158.25" frameX="-1.75" frameY="-1.5" frameWidth="75.5" frameHeight="159.75"/>
+	<SubTexture name="NoteRight confident0000" x="2.5" y="332.25" width="90.75" height="162" frameX="-0.75" frameY="0" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0001" x="95.75" y="332.25" width="89" height="160.75" frameX="-1" frameY="-1.25" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0002" x="187.25" y="332.25" width="88.25" height="160.75" frameX="-0.75" frameY="-1.25" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0003" x="278" y="332.25" width="88.5" height="161" frameX="0" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0004" x="369" y="332.25" width="88.75" height="161" frameX="0" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0005" x="369" y="332.25" width="88.75" height="161" frameX="0" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0006" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0007" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0008" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0009" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0010" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0011" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0012" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0013" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0014" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0015" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0016" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0017" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0018" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0019" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0020" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0021" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0022" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteRight confident0023" x="460.25" y="332.25" width="88.75" height="161" frameX="-0.25" frameY="-1" frameWidth="91.5" frameHeight="162"/>
+	<SubTexture name="NoteUp confident0000" x="551.5" y="332.25" width="77" height="170.25" frameX="-0.5" frameY="0" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0001" x="631" y="332.25" width="78.25" height="169.25" frameX="0" frameY="-1" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0002" x="711.75" y="332.25" width="77.75" height="168.5" frameX="-0.75" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0003" x="792" y="332.25" width="77.25" height="168.25" frameX="-1" frameY="-2" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0004" x="871.75" y="332.25" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0005" x="871.75" y="332.25" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0006" x="2.5" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0007" x="2.5" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0008" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0009" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0010" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0011" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0012" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0013" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0014" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0015" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+	<SubTexture name="NoteUp confident0016" x="82.25" y="505" width="77.25" height="168.5" frameX="-1.25" frameY="-1.75" frameWidth="78.5" frameHeight="170.25"/>
+</TextureAtlas>

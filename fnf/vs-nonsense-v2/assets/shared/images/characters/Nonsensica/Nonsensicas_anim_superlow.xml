@@ -1,0 +1,131 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="Nonsensicas_anim.png">
+	<!-- Created with Adobe Animate version 21.0.9.42677 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="NHA left0000" x="2.5" y="2.5" width="78.75" height="164.5" frameX="-3" frameY="-0.25" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0001" x="83.75" y="2.5" width="83" height="164" frameX="0" frameY="-0.75" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0002" x="169.25" y="2.5" width="82.75" height="164.25" frameX="-0.5" frameY="-0.5" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0003" x="254.5" y="2.5" width="81.5" height="164.5" frameX="-1.5" frameY="-0.25" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0004" x="338.5" y="2.5" width="82" height="164.75" frameX="-1.25" frameY="0" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0005" x="423" y="2.5" width="81.75" height="164.75" frameX="-1.25" frameY="0" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0006" x="507.25" y="2.5" width="81.75" height="164.75" frameX="-1.25" frameY="0" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0007" x="507.25" y="2.5" width="81.75" height="164.75" frameX="-1.25" frameY="0" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0008" x="507.25" y="2.5" width="81.75" height="164.75" frameX="-1.25" frameY="0" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0009" x="507.25" y="2.5" width="81.75" height="164.75" frameX="-1.25" frameY="0" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="NHA left0010" x="507.25" y="2.5" width="81.75" height="164.75" frameX="-1.25" frameY="0" frameWidth="83.25" frameHeight="164.75"/>
+	<SubTexture name="Nonsensica Idle 0000" x="591.5" y="2.5" width="86" height="164.5" frameX="-7" frameY="-1.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0001" x="680" y="2.5" width="91.5" height="163.25" frameX="-1.25" frameY="-2.5" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0002" x="680" y="2.5" width="91.5" height="163.25" frameX="-1.25" frameY="-2.5" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0003" x="774" y="2.5" width="92.25" height="163.5" frameX="0" frameY="-2.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0004" x="774" y="2.5" width="92.25" height="163.5" frameX="0" frameY="-2.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0005" x="868.75" y="2.5" width="92.25" height="165" frameX="-0.75" frameY="-0.75" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0006" x="868.75" y="2.5" width="92.25" height="165" frameX="-0.75" frameY="-0.75" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0007" x="963.5" y="2.5" width="85.25" height="165.75" frameX="-9.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0008" x="963.5" y="2.5" width="85.25" height="165.75" frameX="-9.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0009" x="1051.25" y="2.5" width="83" height="165.75" frameX="-12.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0010" x="1051.25" y="2.5" width="83" height="165.75" frameX="-12.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0011" x="1136.75" y="2.5" width="82.5" height="165.75" frameX="-12.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0012" x="1136.75" y="2.5" width="82.5" height="165.75" frameX="-12.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0013" x="1136.75" y="2.5" width="82.5" height="165.75" frameX="-12.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0014" x="1136.75" y="2.5" width="82.5" height="165.75" frameX="-12.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0015" x="1221.75" y="2.5" width="83" height="163.5" frameX="-11.25" frameY="-2.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0016" x="1307.25" y="2.5" width="85.5" height="164.5" frameX="-10" frameY="-1.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0017" x="1307.25" y="2.5" width="85.5" height="164.5" frameX="-10" frameY="-1.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0018" x="1395.25" y="2.5" width="83.5" height="165.25" frameX="-11" frameY="-0.5" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0019" x="1395.25" y="2.5" width="83.5" height="165.25" frameX="-11" frameY="-0.5" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0020" x="1481.25" y="2.5" width="80.25" height="165.75" frameX="-13.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0021" x="1481.25" y="2.5" width="80.25" height="165.75" frameX="-13.75" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0022" x="1564" y="2.5" width="83.25" height="165.5" frameX="-12" frameY="-0.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0023" x="1564" y="2.5" width="83.25" height="165.5" frameX="-12" frameY="-0.25" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0024" x="1649.75" y="2.5" width="84.25" height="165.75" frameX="-11.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0025" x="1649.75" y="2.5" width="84.25" height="165.75" frameX="-11.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0026" x="1649.75" y="2.5" width="84.25" height="165.75" frameX="-11.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0027" x="1649.75" y="2.5" width="84.25" height="165.75" frameX="-11.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0028" x="1649.75" y="2.5" width="84.25" height="165.75" frameX="-11.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Idle 0029" x="1649.75" y="2.5" width="84.25" height="165.75" frameX="-11.25" frameY="0" frameWidth="95.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0000" x="1736.5" y="2.5" width="99" height="164.75" frameX="-0.5" frameY="-1" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0001" x="1838" y="2.5" width="99.25" height="165" frameX="0" frameY="-0.75" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0002" x="1939.75" y="2.5" width="98.75" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0003" x="2.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0004" x="103.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0005" x="103.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0006" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0007" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0008" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0009" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0010" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0011" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0012" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica Right0013" x="204.5" y="170.75" width="98.5" height="165.75" frameX="0" frameY="0" frameWidth="99.5" frameHeight="165.75"/>
+	<SubTexture name="Nonsensica aw yeah0000" x="305.5" y="170.75" width="80.75" height="166" frameX="-12" frameY="-2" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0001" x="305.5" y="170.75" width="80.75" height="166" frameX="-12" frameY="-2" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0002" x="388.75" y="170.75" width="80.75" height="166" frameX="-12" frameY="-2" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0003" x="472" y="170.75" width="81.5" height="165.5" frameX="-10.75" frameY="-2.5" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0004" x="556" y="170.75" width="81.5" height="165.5" frameX="-10.75" frameY="-2.5" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0005" x="640" y="170.75" width="81" height="165.25" frameX="-10.5" frameY="-2.75" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0006" x="723.5" y="170.75" width="76.25" height="165.25" frameX="-5.5" frameY="-2.75" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0007" x="802.25" y="170.75" width="82.25" height="167.25" frameX="0" frameY="-0.75" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0008" x="887" y="170.75" width="77.75" height="167.5" frameX="-5" frameY="-0.5" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0009" x="967.25" y="170.75" width="79.75" height="167.25" frameX="-5" frameY="-0.75" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0010" x="1049.5" y="170.75" width="79.75" height="167.25" frameX="-5" frameY="-0.75" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0011" x="1131.75" y="170.75" width="79.75" height="167.5" frameX="-5.5" frameY="-0.5" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0012" x="1214" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0013" x="1214" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0014" x="1296.25" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0015" x="1296.25" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0016" x="1378.5" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0017" x="1378.5" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0018" x="1460.75" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica aw yeah0019" x="1460.75" y="170.75" width="79.75" height="168" frameX="-5.5" frameY="0" frameWidth="92.75" frameHeight="168"/>
+	<SubTexture name="Nonsensica down0000" x="1543" y="170.75" width="91.25" height="158" frameX="0" frameY="-2.5" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0001" x="1636.75" y="170.75" width="89.25" height="160.5" frameX="-2.75" frameY="0" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0002" x="1728.5" y="170.75" width="88.75" height="160" frameX="-3.25" frameY="-0.5" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0003" x="1819.75" y="170.75" width="88.5" height="159.5" frameX="-3.25" frameY="-1" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0004" x="1910.75" y="170.75" width="89" height="159.25" frameX="-2.75" frameY="-1.25" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0005" x="1910.75" y="170.75" width="89" height="159.25" frameX="-2.75" frameY="-1.25" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0006" x="2.5" y="341.25" width="89" height="159.25" frameX="-2.75" frameY="-1.25" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0007" x="2.5" y="341.25" width="89" height="159.25" frameX="-2.75" frameY="-1.25" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0008" x="2.5" y="341.25" width="89" height="159.25" frameX="-2.75" frameY="-1.25" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica down0009" x="2.5" y="341.25" width="89" height="159.25" frameX="-2.75" frameY="-1.25" frameWidth="92" frameHeight="160.5"/>
+	<SubTexture name="Nonsensica laugh0000" x="684.75" y="341.25" width="88" height="168" frameX="-2" frameY="0" frameWidth="91.25" frameHeight="168"/>
+	<SubTexture name="Nonsensica laugh0001" x="775.25" y="341.25" width="90.75" height="166.5" frameX="0" frameY="-1.5" frameWidth="91.25" frameHeight="168"/>
+	<SubTexture name="Nonsensica laugh0002" x="868.5" y="341.25" width="88.5" height="166" frameX="-2.75" frameY="-2" frameWidth="91.25" frameHeight="168"/>
+	<SubTexture name="Nonsensica laugh0003" x="959.5" y="341.25" width="85" height="166" frameX="-6.25" frameY="-2" frameWidth="91.25" frameHeight="168"/>
+	<SubTexture name="Nonsensica laugh0004" x="1047" y="341.25" width="83.75" height="166" frameX="-7.5" frameY="-2" frameWidth="91.25" frameHeight="168"/>
+	<SubTexture name="Nonsensica laugh0005" x="1133.25" y="341.25" width="84.5" height="166" frameX="-6.75" frameY="-2" frameWidth="91.25" frameHeight="168"/>
+	<SubTexture name="Nonsensica up0000" x="94" y="341.25" width="94.25" height="177.25" frameX="-2.5" frameY="0" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0001" x="190.75" y="341.25" width="97.75" height="173.5" frameX="0" frameY="-3.75" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0002" x="291" y="341.25" width="96.5" height="174.5" frameX="-1.25" frameY="-2.75" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0003" x="390" y="341.25" width="95.75" height="175" frameX="-1.5" frameY="-2.25" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0004" x="488.25" y="341.25" width="95.75" height="175.25" frameX="-1.5" frameY="-2" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0005" x="488.25" y="341.25" width="95.75" height="175.25" frameX="-1.5" frameY="-2" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0006" x="586.5" y="341.25" width="95.75" height="175.25" frameX="-1.5" frameY="-2" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0007" x="586.5" y="341.25" width="95.75" height="175.25" frameX="-1.5" frameY="-2" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0008" x="586.5" y="341.25" width="95.75" height="175.25" frameX="-1.5" frameY="-2" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0009" x="586.5" y="341.25" width="95.75" height="175.25" frameX="-1.5" frameY="-2" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="Nonsensica up0010" x="586.5" y="341.25" width="95.75" height="175.25" frameX="-1.5" frameY="-2" frameWidth="97.75" frameHeight="177.25"/>
+	<SubTexture name="thats right0000" x="1220.25" y="341.25" width="108.5" height="163.5" frameX="0" frameY="-2" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0001" x="1220.25" y="341.25" width="108.5" height="163.5" frameX="0" frameY="-2" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0002" x="1331.25" y="341.25" width="98.25" height="164.25" frameX="-9.5" frameY="-0.75" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0003" x="1331.25" y="341.25" width="98.25" height="164.25" frameX="-9.5" frameY="-0.75" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0004" x="1432" y="341.25" width="95.5" height="164.75" frameX="-12.25" frameY="0" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0005" x="1530" y="341.25" width="95.5" height="164.75" frameX="-12.25" frameY="0" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0006" x="1628" y="341.25" width="96" height="164" frameX="-12" frameY="-0.75" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0007" x="1726.5" y="341.25" width="101.25" height="163.75" frameX="-7.25" frameY="-1.75" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0008" x="1830.25" y="341.25" width="95.5" height="164.25" frameX="-12.25" frameY="-0.75" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0009" x="1928.25" y="341.25" width="95.5" height="164.25" frameX="-12.25" frameY="-0.75" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0010" x="2.5" y="521" width="95.5" height="164.75" frameX="-12.25" frameY="0" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0011" x="100.5" y="521" width="95.5" height="164.75" frameX="-12.25" frameY="0" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0012" x="198.5" y="521" width="95.75" height="164.5" frameX="-12.25" frameY="-0.25" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0013" x="296.75" y="521" width="95.75" height="164.5" frameX="-12.25" frameY="-0.25" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0014" x="296.75" y="521" width="95.75" height="164.5" frameX="-12.25" frameY="-0.25" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0015" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0016" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0017" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0018" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0019" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0020" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0021" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0022" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+	<SubTexture name="thats right0023" x="395" y="521" width="96" height="164.25" frameX="-12" frameY="-0.5" frameWidth="108.5" frameHeight="165.5"/>
+</TextureAtlas>

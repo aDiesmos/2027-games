@@ -1,0 +1,199 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="Nonsense.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle sunday0000" x="178" y="674" width="151.5" height="319" frameX="-16.5" frameY="-10.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0001" x="344" y="2.5" width="158.5" height="319" frameX="-16.5" frameY="-10.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0002" x="1557.5" y="2.5" width="143" height="322" frameX="-6" frameY="-7.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0003" x="1557.5" y="2.5" width="143" height="322" frameX="-6" frameY="-7.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0004" x="802.5" y="1622" width="143.5" height="326.5" frameX="-3" frameY="-3" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0005" x="802.5" y="1622" width="143.5" height="326.5" frameX="-3" frameY="-3" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0006" x="659.5" y="1290.5" width="143" height="329" frameX="-1" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0007" x="659.5" y="1290.5" width="143" height="329" frameX="-1" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0008" x="799" y="602" width="143" height="329.5" frameX="0" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0009" x="799" y="602" width="143" height="329.5" frameX="0" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0010" x="657" y="1647" width="143" height="329.5" frameX="0" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0011" x="657" y="1647" width="143" height="329.5" frameX="0" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0012" x="807.5" y="934" width="141.5" height="329.5" frameX="-1.5" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0013" x="805" y="1290.5" width="142" height="329" frameX="-1.5" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0014" x="948.5" y="1622" width="141" height="329" frameX="-2.5" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0015" x="1663" y="1639" width="132.5" height="319" frameX="-16.5" frameY="-10.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0016" x="1669.5" y="1312" width="132.5" height="319" frameX="-16.5" frameY="-10.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0017" x="1527.5" y="1639" width="133" height="322" frameX="-16" frameY="-7.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0018" x="1527.5" y="1639" width="133" height="322" frameX="-16" frameY="-7.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0019" x="651.5" y="635.5" width="145" height="326.5" frameX="-15" frameY="-3" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0020" x="651.5" y="635.5" width="145" height="326.5" frameX="-15" frameY="-3" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0021" x="500" y="661.5" width="149" height="329" frameX="-14" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0022" x="500" y="661.5" width="149" height="329" frameX="-14" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0023" x="338" y="1014" width="150.5" height="329.5" frameX="-13.5" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0024" x="338" y="1014" width="150.5" height="329.5" frameX="-13.5" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0025" x="344.5" y="1346" width="150.5" height="329.5" frameX="-13.5" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0026" x="344.5" y="1346" width="150.5" height="329.5" frameX="-13.5" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0027" x="491" y="1014" width="150.5" height="329.5" frameX="-13.5" frameY="0" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0028" x="344.5" y="1678" width="148" height="329" frameX="-16" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="Idle sunday0029" x="505" y="2.5" width="152" height="329" frameX="-16" frameY="-0.5" frameWidth="175" frameHeight="329.5"/>
+	<SubTexture name="NonsenseSundaydown0000" x="949.5" y="1266" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0001" x="1092" y="1595" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0002" x="835" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0003" x="944.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0004" x="944.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0005" x="944.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0006" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0007" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0008" x="944.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0009" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0010" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0011" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0012" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0013" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0014" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0015" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0016" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0017" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0018" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0019" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0020" x="979.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundaydown0021" x="949.5" y="1266" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0000" x="951.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0001" x="1089" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0002" x="1124" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0003" x="1094" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0004" x="1096" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0005" x="1233.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0006" x="1094" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0007" x="1096" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0008" x="1233.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0009" x="1094" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0010" x="1096" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0011" x="1233.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0012" x="1094" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0013" x="1096" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0014" x="1233.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0015" x="1094" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0016" x="1096" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0017" x="1233.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0018" x="1094" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0019" x="1096" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0020" x="1233.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayleft0021" x="951.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0000" x="1268.5" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0001" x="1236.5" y="1318.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0002" x="1238.5" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0003" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0004" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0005" x="1378" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0006" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0007" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0008" x="1378" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0009" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0010" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0011" x="1378" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0012" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0013" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0014" x="1378" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0015" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0016" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0017" x="1378" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0018" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0019" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0020" x="1378" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayright0021" x="1240.5" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0000" x="1413" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0001" x="1236.5" y="1647.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0002" x="1381" y="1318.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0003" x="1383" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0004" x="1385" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0005" x="1522.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0006" x="1383" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0007" x="1385" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0008" x="1522.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0009" x="1383" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0010" x="1385" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0011" x="1522.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0012" x="1383" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0013" x="1385" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0014" x="1522.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0015" x="1383" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0016" x="1385" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0017" x="1522.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0018" x="1383" y="989.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0019" x="1385" y="660.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0020" x="1522.5" y="331.5" width="142" height="326.5"/>
+	<SubTexture name="NonsenseSundayup0021" x="1413" y="2.5" width="142" height="326.5"/>
+	<SubTexture name="NoteDown sunday0000" x="495" y="1678" width="159.5" height="299" frameX="-4.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0001" x="644" y="993" width="161" height="295" frameX="-1" frameY="-4" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0002" x="659.5" y="2.5" width="161" height="297" frameX="0" frameY="-2" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0003" x="673.5" y="302" width="159" height="297.5" frameX="-1" frameY="-1.5" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0004" x="497.5" y="1346" width="159.5" height="298.5" frameX="-1.5" frameY="-0.5" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0005" x="174.5" y="1338.5" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0006" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0007" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0008" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0009" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0010" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0011" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0012" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0013" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0014" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteDown sunday0015" x="510.5" y="334" width="160.5" height="299" frameX="-1.5" frameY="0" frameWidth="164" frameHeight="299"/>
+	<SubTexture name="NoteLeft sunday0000" x="1381" y="1647.5" width="144" height="319.5" frameX="-2.5" frameY="-0.5" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0001" x="1525.5" y="1318.5" width="141.5" height="318" frameX="-1" frameY="-2" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0002" x="1703" y="2.5" width="140.5" height="318.5" frameX="0" frameY="-1.5" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0003" x="1667" y="327" width="140.5" height="319.5" frameX="-0.5" frameY="-0.5" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0004" x="1527.5" y="989.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0005" x="1527.5" y="989.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0006" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0007" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0008" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0009" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0010" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0011" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0012" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0013" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0014" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0015" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0016" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0017" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft sunday0018" x="1529.5" y="660.5" width="140.5" height="320" frameX="-0.5" frameY="0" frameWidth="146.5" frameHeight="320"/>
+	<SubTexture name="NoteRight sunday0000" x="2.5" y="674.5" width="173" height="324"/>
+	<SubTexture name="NoteRight sunday0001" x="173.5" y="1650" width="168.5" height="320.5" frameX="-3" frameY="-3.5" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0002" x="341.5" y="338.5" width="166.5" height="320.5" frameX="-3.5" frameY="-3.5" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0003" x="2.5" y="1650" width="168.5" height="321.5" frameX="-1.5" frameY="-2.5" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0004" x="2.5" y="1001" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0005" x="2.5" y="1001" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0006" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0007" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0008" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0009" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0010" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0011" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0012" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0013" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0014" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0015" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0016" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0017" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0018" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0019" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0020" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0021" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0022" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteRight sunday0023" x="2.5" y="1325.5" width="169.5" height="322" frameX="-1" frameY="-2" frameWidth="173" frameHeight="324"/>
+	<SubTexture name="NoteUp sunday0000" x="338" y="674" width="159.5" height="337.5" frameX="-7" frameY="0" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0001" x="174.5" y="1001" width="161" height="335" frameX="-9" frameY="-2.5" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0002" x="173.5" y="338.5" width="165.5" height="333" frameX="-4" frameY="-4.5" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0003" x="173.5" y="2.5" width="168" height="333.5" frameX="-0.5" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0004" x="2.5" y="2.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0005" x="2.5" y="2.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0006" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0007" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0008" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0009" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0010" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0011" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0012" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0013" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0014" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0015" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+	<SubTexture name="NoteUp sunday0016" x="2.5" y="338.5" width="168.5" height="333.5" frameX="0" frameY="-4" frameWidth="170" frameHeight="337.5"/>
+</TextureAtlas>

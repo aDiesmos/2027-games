@@ -1,0 +1,11 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="Monosense.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Down" x="305.75" y="171.5" width="303.25" height="169"/>
+	<SubTexture name="Idle" x="306.75" y="1.25" width="303.25" height="169"/>
+	<SubTexture name="Left" x="610.25" y="171.5" width="303.25" height="169"/>
+	<SubTexture name="Right" x="611.25" y="1.25" width="303.25" height="169"/>
+	<SubTexture name="Up" x="1.25" y="171.5" width="303.25" height="169"/>
+	<SubTexture name="jumpscare" x="1.25" y="1.25" width="304.25" height="169"/>
+</TextureAtlas>

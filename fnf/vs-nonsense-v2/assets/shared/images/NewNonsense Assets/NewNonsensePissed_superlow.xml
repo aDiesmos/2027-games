@@ -1,0 +1,137 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="NewNonsensePissed.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle pissed0000" x="473.75" y="336.75" width="76.75" height="163.25" frameX="-0.25" frameY="-3" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0001" x="237" y="667.5" width="75.5" height="161" frameX="-0.75" frameY="-5.25" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0002" x="794.5" y="168.5" width="77.25" height="163.25" frameX="0" frameY="-2.75" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0003" x="873" y="168.5" width="77.25" height="163.25" frameX="0" frameY="-2.75" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0004" x="638" y="168.25" width="77" height="164.75" frameX="-1.25" frameY="-1.25" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0005" x="716.25" y="168.5" width="77" height="164.75" frameX="-1.25" frameY="-1.25" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0006" x="243.75" y="163.75" width="77.5" height="165.5" frameX="-0.5" frameY="-0.5" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0007" x="163.5" y="327.5" width="77.5" height="165.5" frameX="-0.5" frameY="-0.5" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0008" x="735.5" y="1.25" width="78" height="166" frameX="-0.25" frameY="0" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0009" x="814.75" y="1.25" width="78" height="166" frameX="-0.25" frameY="0" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0010" x="894" y="1.25" width="78" height="166" frameX="0" frameY="0" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0011" x="82" y="503.75" width="78" height="166" frameX="0" frameY="0" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0012" x="894" y="1.25" width="78" height="166" frameX="0" frameY="0" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0013" x="82" y="503.75" width="78" height="166" frameX="0" frameY="0" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Idle pissed0014" x="894" y="1.25" width="78" height="166" frameX="0" frameY="0" frameWidth="78.25" frameHeight="166.25"/>
+	<SubTexture name="Pissed Down0000" x="313.75" y="664.75" width="81.25" height="149.5" frameX="-1.5" frameY="-1.25" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0001" x="883.25" y="654.75" width="77.75" height="150" frameX="-3.5" frameY="-0.75" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0002" x="943.5" y="502.75" width="77" height="150.5" frameX="-3.25" frameY="-0.25" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0003" x="863.75" y="502.75" width="78.5" height="150.75" frameX="-1.5" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0004" x="722.25" y="658.25" width="79.25" height="150.75" frameX="-0.75" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0005" x="802.75" y="655.5" width="79.25" height="150.75" frameX="-0.75" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0006" x="701.25" y="506.25" width="80" height="150.75" frameX="-0.25" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0007" x="782.5" y="503.5" width="80" height="150.75" frameX="-0.25" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0008" x="396.25" y="664.75" width="80.25" height="150.75" frameX="0" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0009" x="477.75" y="667.5" width="80.25" height="150.75" frameX="0" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0010" x="559.25" y="667.5" width="80.25" height="150.75" frameX="0" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0011" x="640.75" y="667.5" width="80.25" height="150.75" frameX="0" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0012" x="559.25" y="667.5" width="80.25" height="150.75" frameX="0" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0013" x="640.75" y="667.5" width="80.25" height="150.75" frameX="0" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Pissed Down0014" x="559.25" y="667.5" width="80.25" height="150.75" frameX="0" frameY="0" frameWidth="82.75" frameHeight="150.75"/>
+	<SubTexture name="Up Pissed0000" x="320" y="330.5" width="73.25" height="171.75" frameX="0" frameY="0" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0001" x="927.5" y="333" width="73" height="168.5" frameX="-0.75" frameY="-3.25" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0002" x="551.75" y="337" width="74" height="168" frameX="-0.25" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0003" x="777.5" y="334.5" width="73.75" height="167.75" frameX="-0.25" frameY="-4" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0004" x="852.5" y="333" width="73.75" height="167.75" frameX="-0.25" frameY="-4" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0005" x="852.5" y="333" width="73.75" height="167.75" frameX="-0.25" frameY="-4" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0006" x="627" y="337" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0007" x="627" y="337" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0008" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0009" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0010" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0011" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0012" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0013" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0014" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0015" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0016" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="Up Pissed0017" x="702.25" y="334.5" width="74" height="168" frameX="0" frameY="-3.75" frameWidth="74.25" frameHeight="171.75"/>
+	<SubTexture name="left Pissed0000" x="236.25" y="833.5" width="74.5" height="159.75" frameX="-0.25" frameY="-0.25" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0001" x="238.75" y="499" width="76" height="160" frameX="0" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0002" x="161.25" y="506.25" width="76.25" height="160"/>
+	<SubTexture name="left Pissed0003" x="316" y="503.5" width="76" height="160" frameX="-0.25" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0004" x="393.25" y="503.5" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0005" x="470.25" y="501.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0006" x="547.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0007" x="624.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0008" x="547.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0009" x="624.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0010" x="547.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0011" x="624.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0012" x="547.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0013" x="624.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0014" x="547.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0015" x="624.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0016" x="547.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="left Pissed0017" x="624.25" y="506.25" width="75.75" height="160" frameX="-0.5" frameY="0" frameWidth="76.25" frameHeight="160"/>
+	<SubTexture name="pissed mid-song0000" x="576.5" y="1.25" width="78.25" height="165.75" frameX="-3.75" frameY="-1.75" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0001" x="656" y="1.25" width="78.25" height="165.75" frameX="-3.75" frameY="-1.75" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0002" x="1.25" y="503.75" width="79.5" height="166" frameX="-3" frameY="-1.5" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0003" x="1.25" y="671" width="79.5" height="166" frameX="-3" frameY="-1.5" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0004" x="1.25" y="167.75" width="80.5" height="166.5" frameX="-1.5" frameY="-1" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0005" x="1.25" y="335.5" width="80.25" height="167" frameX="-0.5" frameY="-0.5" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0006" x="483.5" y="168" width="76" height="167.5" frameX="-0.5" frameY="0" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0007" x="560.75" y="168.25" width="76" height="167.5" frameX="-0.5" frameY="0" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0008" x="242.25" y="330.5" width="76.5" height="167.25" frameX="0" frameY="-0.25" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0009" x="160.75" y="837" width="74.25" height="165.5" frameX="-2" frameY="-2" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0010" x="512.25" y="819.5" width="67.75" height="157.25" frameX="-7.75" frameY="-10" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0011" x="647.5" y="819.5" width="69" height="154.25" frameX="-5.5" frameY="-13" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0012" x="647.5" y="819.5" width="69" height="154.25" frameX="-5.5" frameY="-13" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0013" x="951.5" y="168.5" width="68" height="154.75" frameX="-6.75" frameY="-12.5" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0014" x="951.5" y="168.5" width="68" height="154.75" frameX="-6.75" frameY="-12.5" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0015" x="782.5" y="810.25" width="66.75" height="155" frameX="-7.5" frameY="-12.25" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0016" x="782.5" y="810.25" width="66.75" height="155" frameX="-7.5" frameY="-12.25" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0017" x="850.5" y="807.5" width="66.75" height="155" frameX="-7.75" frameY="-12.25" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0018" x="850.5" y="807.5" width="66.75" height="155" frameX="-7.75" frameY="-12.25" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed mid-song0019" x="918.5" y="806" width="66.75" height="155" frameX="-7.75" frameY="-12.25" frameWidth="82.5" frameHeight="167.5"/>
+	<SubTexture name="pissed right0000" x="83.75" y="1.25" width="81.25" height="162.25" frameX="-1" frameY="0" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0001" x="495" y="1.25" width="80.25" height="161.75" frameX="-0.5" frameY="-0.5" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0002" x="322.5" y="163.75" width="79.25" height="161.25" frameX="-0.75" frameY="-1" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0003" x="403" y="168" width="79.25" height="161.25" frameX="-0.25" frameY="-1" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0004" x="82.75" y="335.5" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0005" x="82.75" y="335.5" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0006" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0007" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0008" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0009" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0010" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0011" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0012" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0013" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0014" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="pissed right0015" x="163" y="164.75" width="79.5" height="161.5" frameX="0" frameY="-0.75" frameWidth="82.25" frameHeight="162.25"/>
+	<SubTexture name="takethat0000" x="1.25" y="838.25" width="78.5" height="165.5" frameX="-8.25" frameY="0" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0001" x="415.25" y="1.25" width="78.5" height="165.5" frameX="-8.25" frameY="0" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0002" x="82" y="671" width="78.5" height="164.75" frameX="-9" frameY="-0.75" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0003" x="81" y="838.25" width="78.5" height="164.75" frameX="-9" frameY="-0.75" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0004" x="394.5" y="330.5" width="78" height="160.75" frameX="-15" frameY="-4.75" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0005" x="332.25" y="1.25" width="81.75" height="160.25" frameX="-16" frameY="-5.25" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0006" x="166.25" y="1.25" width="81.75" height="161.25" frameX="-13" frameY="-4.25" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0007" x="249.25" y="1.25" width="81.75" height="161.25" frameX="-13" frameY="-4.25" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0008" x="83" y="167.75" width="78.75" height="163.5" frameX="-9.75" frameY="-2" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0009" x="1.25" y="1.25" width="81.25" height="165.25" frameX="0" frameY="0" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0010" x="161.75" y="667.5" width="74" height="164.75" frameX="-3.25" frameY="-0.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0011" x="717.75" y="819.5" width="63.5" height="164" frameX="-10.25" frameY="-1.25" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0012" x="717.75" y="819.5" width="63.5" height="164" frameX="-10.25" frameY="-1.25" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0013" x="379" y="816.75" width="65.5" height="163.75" frameX="-10.5" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0014" x="379" y="816.75" width="65.5" height="163.75" frameX="-10.5" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0015" x="312" y="829.75" width="65.75" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0016" x="312" y="829.75" width="65.75" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0017" x="445.75" y="819.5" width="65.25" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0018" x="445.75" y="819.5" width="65.25" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0019" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0020" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0021" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0022" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0023" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0024" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0025" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0026" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0027" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0028" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+	<SubTexture name="takethat0029" x="581.25" y="819.5" width="65" height="163.75" frameX="-10.25" frameY="-1.5" frameWidth="97.75" frameHeight="165.5"/>
+</TextureAtlas>

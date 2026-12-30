@@ -1,0 +1,67 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="nut.png">
+	<!-- Created with Adobe Animate version 21.0.9.42677 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GF Nut Button0000" x="2.5" y="2.5" width="175.75" height="160.5" frameX="0" frameY="-1.5" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0001" x="2.5" y="2.5" width="175.75" height="160.5" frameX="0" frameY="-1.5" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0002" x="180.75" y="2.5" width="174.75" height="160.25" frameX="-0.5" frameY="-1.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0003" x="358" y="2.5" width="174.75" height="159.25" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0004" x="535.25" y="2.5" width="174.75" height="158.5" frameX="-0.5" frameY="-3.5" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0005" x="535.25" y="2.5" width="174.75" height="158.5" frameX="-0.5" frameY="-3.5" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0006" x="712.5" y="2.5" width="174.75" height="159.25" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0007" x="712.5" y="2.5" width="174.75" height="159.25" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0008" x="889.75" y="2.5" width="174.75" height="160" frameX="-0.5" frameY="-2" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0009" x="1067" y="2.5" width="174.75" height="157.75" frameX="-0.5" frameY="-4.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0010" x="1244.25" y="2.5" width="174.75" height="158" frameX="-0.5" frameY="-4" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0011" x="1244.25" y="2.5" width="174.75" height="158" frameX="-0.5" frameY="-4" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0012" x="1421.5" y="2.5" width="174.75" height="158.75" frameX="-0.5" frameY="-3.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0013" x="1421.5" y="2.5" width="174.75" height="158.75" frameX="-0.5" frameY="-3.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0014" x="1598.75" y="2.5" width="174.75" height="159" frameX="-0.5" frameY="-3" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0015" x="1598.75" y="2.5" width="174.75" height="159" frameX="-0.5" frameY="-3" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0016" x="1776" y="2.5" width="174.75" height="159" frameX="-0.5" frameY="-3" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0017" x="1776" y="2.5" width="174.75" height="159" frameX="-0.5" frameY="-3" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0018" x="2.5" y="165.5" width="174.75" height="159" frameX="-0.5" frameY="-3" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0019" x="2.5" y="165.5" width="174.75" height="159" frameX="-0.5" frameY="-3" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0020" x="179.75" y="165.5" width="174.75" height="158.25" frameX="-0.5" frameY="-3.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0021" x="179.75" y="165.5" width="174.75" height="158.25" frameX="-0.5" frameY="-3.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0022" x="357" y="165.5" width="174.75" height="157.5" frameX="-0.5" frameY="-4.5" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0023" x="534.25" y="165.5" width="174.75" height="159.25" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0024" x="711.5" y="165.5" width="174.75" height="160.25" frameX="-0.5" frameY="-1.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0025" x="888.75" y="165.5" width="175.75" height="160.25" frameX="0" frameY="-1.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0026" x="1067" y="165.5" width="175.75" height="160.25" frameX="0" frameY="-1.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0027" x="1245.25" y="165.5" width="174.75" height="160.25" frameX="-0.5" frameY="-1.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0028" x="1422.5" y="165.5" width="174.75" height="159.5" frameX="-0.5" frameY="-2.5" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0029" x="1422.5" y="165.5" width="174.75" height="159.5" frameX="-0.5" frameY="-2.5" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0030" x="1599.75" y="165.5" width="174.75" height="159.75" frameX="-0.5" frameY="-2.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0031" x="1599.75" y="165.5" width="174.75" height="159.75" frameX="-0.5" frameY="-2.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0032" x="1777" y="165.5" width="174.75" height="159.75" frameX="-0.5" frameY="-2.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0033" x="1777" y="165.5" width="174.75" height="159.75" frameX="-0.5" frameY="-2.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0034" x="2.5" y="328.25" width="174.75" height="160" frameX="-0.5" frameY="-2" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0035" x="2.5" y="328.25" width="174.75" height="160" frameX="-0.5" frameY="-2" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0036" x="2.5" y="328.25" width="174.75" height="160" frameX="-0.5" frameY="-2" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0037" x="2.5" y="328.25" width="174.75" height="160" frameX="-0.5" frameY="-2" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0038" x="179.75" y="328.25" width="174.75" height="159.25" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0039" x="179.75" y="328.25" width="174.75" height="159.25" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0040" x="357" y="328.25" width="174.75" height="158.75" frameX="-0.5" frameY="-3.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0041" x="534.25" y="328.25" width="174.75" height="158.75" frameX="-0.5" frameY="-3.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0042" x="711.5" y="328.25" width="174.75" height="158.25" frameX="-0.5" frameY="-3.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0043" x="711.5" y="328.25" width="174.75" height="158.25" frameX="-0.5" frameY="-3.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0044" x="888.75" y="328.25" width="174.75" height="157.75" frameX="-0.5" frameY="-4.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0045" x="888.75" y="328.25" width="174.75" height="157.75" frameX="-0.5" frameY="-4.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0046" x="1066" y="328.25" width="174.75" height="158.25" frameX="-0.5" frameY="-3.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0047" x="1243.25" y="328.25" width="174.75" height="158.25" frameX="-0.5" frameY="-3.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0048" x="1420.5" y="328.25" width="174.75" height="160.25" frameX="-0.5" frameY="-1.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0049" x="1597.75" y="328.25" width="174.75" height="162" frameX="-0.5" frameY="0" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0050" x="1775" y="328.25" width="175.75" height="161.25" frameX="0" frameY="-0.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0051" x="1775" y="328.25" width="175.75" height="161.25" frameX="0" frameY="-0.75" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0052" x="2.5" y="492.75" width="174.75" height="161" frameX="-0.5" frameY="-1" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0053" x="179.75" y="492.75" width="174.75" height="161" frameX="-0.5" frameY="-1" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0054" x="357" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0055" x="357" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0056" x="534.25" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0057" x="534.25" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0058" x="534.25" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0059" x="534.25" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0060" x="534.25" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+	<SubTexture name="GF Nut Button0061" x="534.25" y="492.75" width="174.75" height="160.75" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="162"/>
+</TextureAtlas>

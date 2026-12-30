@@ -1,0 +1,602 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="old_fuck.png">
+	<!-- Created with Adobe Animate version 21.0.8.42666 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Cough0000" x="0" y="0" width="134" height="320.5" frameX="-47.5" frameY="-16.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0001" x="0" y="0" width="134" height="320.5" frameX="-47.5" frameY="-16.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0002" x="135" y="0" width="145.5" height="322.5" frameX="-51.5" frameY="-14.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0003" x="135" y="0" width="145.5" height="322.5" frameX="-51.5" frameY="-14.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0004" x="281.5" y="0" width="155" height="338" frameX="-43.5" frameY="0" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0005" x="437.5" y="0" width="155" height="338" frameX="-43.5" frameY="0" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0006" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0007" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0008" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0009" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0010" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0011" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0012" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0013" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0014" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0015" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0016" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0017" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0018" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0019" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0020" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0021" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0022" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0023" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0024" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0025" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0026" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0027" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0028" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0029" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0030" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0031" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0032" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0033" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0034" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0035" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0036" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0037" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0038" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0039" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0040" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0041" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0042" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0043" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0044" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0045" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0046" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0047" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0048" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0049" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0050" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0051" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0052" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0053" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0054" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0055" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0056" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0057" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0058" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0059" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0060" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0061" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0062" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0063" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0064" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0065" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0066" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0067" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0068" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0069" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0070" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0071" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0072" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0073" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0074" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0075" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0076" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0077" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0078" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0079" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0080" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0081" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0082" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0083" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0084" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0085" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0086" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0087" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0088" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0089" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0090" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0091" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0092" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0093" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0094" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0095" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0096" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0097" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0098" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0099" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0100" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0101" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0102" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0103" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0104" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0105" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0106" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0107" x="757.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0108" x="593.5" y="0" width="163" height="333.5" frameX="-39" frameY="-4.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0109" x="921.5" y="0" width="163.5" height="331.5" frameX="-38.5" frameY="-6.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0110" x="1086" y="0" width="163.5" height="331.5" frameX="-38.5" frameY="-6.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0111" x="1250.5" y="0" width="168.5" height="329" frameX="-36" frameY="-9" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0112" x="1420" y="0" width="168.5" height="329" frameX="-36" frameY="-9" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0113" x="1589.5" y="0" width="185" height="327.5" frameX="-26" frameY="-10.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0114" x="1775.5" y="0" width="185" height="327.5" frameX="-26" frameY="-10.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0115" x="1961.5" y="0" width="211.5" height="323.5" frameX="-6" frameY="-14.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0116" x="2174" y="0" width="211.5" height="323.5" frameX="-6" frameY="-14.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0117" x="2386.5" y="0" width="213" height="324.5" frameX="0" frameY="-13.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0118" x="2600.5" y="0" width="213" height="324.5" frameX="0" frameY="-13.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0119" x="2814.5" y="0" width="194.5" height="327" frameX="-5.5" frameY="-11" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0120" x="3010" y="0" width="194.5" height="327" frameX="-5.5" frameY="-11" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0121" x="3205.5" y="0" width="137" height="327.5" frameX="-52" frameY="-10.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0122" x="3205.5" y="0" width="137" height="327.5" frameX="-52" frameY="-10.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0123" x="3343.5" y="0" width="144" height="327.5" frameX="-45.5" frameY="-10.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0124" x="3488.5" y="0" width="144" height="327.5" frameX="-45.5" frameY="-10.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0125" x="3633.5" y="0" width="137" height="326" frameX="-41.5" frameY="-12" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0126" x="3633.5" y="0" width="137" height="326" frameX="-41.5" frameY="-12" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0127" x="3771.5" y="0" width="150" height="327" frameX="-43" frameY="-11" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0128" x="3771.5" y="0" width="150" height="327" frameX="-43" frameY="-11" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0129" x="3922.5" y="0" width="145" height="326" frameX="-53" frameY="-12" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0130" x="3922.5" y="0" width="145" height="326" frameX="-53" frameY="-12" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0131" x="0" y="339" width="147.5" height="325.5" frameX="-54" frameY="-12.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0132" x="0" y="339" width="147.5" height="325.5" frameX="-54" frameY="-12.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0133" x="148.5" y="339" width="153" height="322" frameX="-46.5" frameY="-16" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0134" x="148.5" y="339" width="153" height="322" frameX="-46.5" frameY="-16" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0135" x="302.5" y="339" width="152.5" height="320.5" frameX="-41" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0136" x="302.5" y="339" width="152.5" height="320.5" frameX="-41" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0137" x="456" y="339" width="145.5" height="320.5" frameX="-46" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0138" x="456" y="339" width="145.5" height="320.5" frameX="-46" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0139" x="602.5" y="339" width="129.5" height="322" frameX="-55" frameY="-16" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0140" x="602.5" y="339" width="129.5" height="322" frameX="-55" frameY="-16" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0141" x="733" y="339" width="126.5" height="324.5" frameX="-48.5" frameY="-13.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0142" x="733" y="339" width="126.5" height="324.5" frameX="-48.5" frameY="-13.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0143" x="860.5" y="339" width="149.5" height="325.5" frameX="-48" frameY="-12.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0144" x="860.5" y="339" width="149.5" height="325.5" frameX="-48" frameY="-12.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0145" x="1011" y="339" width="148" height="325.5" frameX="-50.5" frameY="-12.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0146" x="1011" y="339" width="148" height="325.5" frameX="-50.5" frameY="-12.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0147" x="1160" y="339" width="130" height="318" frameX="-61.5" frameY="-20" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0148" x="1291" y="339" width="130" height="318" frameX="-61.5" frameY="-20" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0149" x="1422" y="339" width="151" height="328.5" frameX="-49.5" frameY="-9.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0150" x="1422" y="339" width="151" height="328.5" frameX="-49.5" frameY="-9.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0151" x="1574" y="339" width="155" height="328.5" frameX="-45" frameY="-9.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0152" x="1574" y="339" width="155" height="328.5" frameX="-45" frameY="-9.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0153" x="1730" y="339" width="152" height="327" frameX="-44" frameY="-11" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0154" x="1730" y="339" width="152" height="327" frameX="-44" frameY="-11" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0155" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0156" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0157" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0158" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0159" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0160" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0161" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0162" x="1883" y="339" width="148.5" height="325" frameX="-45.5" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0163" x="2032.5" y="339" width="144.5" height="324" frameX="-48.5" frameY="-14" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0164" x="2032.5" y="339" width="144.5" height="324" frameX="-48.5" frameY="-14" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0165" x="2178" y="339" width="134.5" height="322" frameX="-56" frameY="-16" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0166" x="2178" y="339" width="134.5" height="322" frameX="-56" frameY="-16" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0167" x="2313.5" y="339" width="128" height="317.5" frameX="-59.5" frameY="-20.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0168" x="2313.5" y="339" width="128" height="317.5" frameX="-59.5" frameY="-20.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0169" x="2442.5" y="339" width="129" height="313" frameX="-59.5" frameY="-25" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0170" x="2442.5" y="339" width="129" height="313" frameX="-59.5" frameY="-25" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0171" x="2572.5" y="339" width="129" height="312" frameX="-57.5" frameY="-26" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0172" x="2572.5" y="339" width="129" height="312" frameX="-57.5" frameY="-26" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0173" x="2702.5" y="339" width="128.5" height="313" frameX="-54.5" frameY="-25" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0174" x="2702.5" y="339" width="128.5" height="313" frameX="-54.5" frameY="-25" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0175" x="2832" y="339" width="128" height="314.5" frameX="-54.5" frameY="-23.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0176" x="2832" y="339" width="128" height="314.5" frameX="-54.5" frameY="-23.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0177" x="2961" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0178" x="2961" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0179" x="3090" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0180" x="3090" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0181" x="3219" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0182" x="3219" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0183" x="3348" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0184" x="3348" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0185" x="3477" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0186" x="3606" y="339" width="128" height="315" frameX="-54.5" frameY="-23" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0187" x="3735" y="339" width="136.5" height="311" frameX="-55.5" frameY="-27" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0188" x="3872.5" y="339" width="136.5" height="311" frameX="-55.5" frameY="-27" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0189" x="0" y="668.5" width="131.5" height="323.5" frameX="-45" frameY="-14.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0190" x="132.5" y="668.5" width="131.5" height="323.5" frameX="-45" frameY="-14.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0191" x="265" y="668.5" width="136" height="325" frameX="-42" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0192" x="265" y="668.5" width="136" height="325" frameX="-42" frameY="-13" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0193" x="402" y="668.5" width="138.5" height="324" frameX="-40.5" frameY="-14" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0194" x="402" y="668.5" width="138.5" height="324" frameX="-40.5" frameY="-14" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0195" x="541.5" y="668.5" width="143.5" height="322.5" frameX="-39.5" frameY="-15.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0196" x="541.5" y="668.5" width="143.5" height="322.5" frameX="-39.5" frameY="-15.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0197" x="686" y="668.5" width="147" height="320.5" frameX="-40.5" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0198" x="686" y="668.5" width="147" height="320.5" frameX="-40.5" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0199" x="686" y="668.5" width="147" height="320.5" frameX="-40.5" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0200" x="834" y="668.5" width="155.5" height="319.5" frameX="-50" frameY="-18.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0201" x="834" y="668.5" width="155.5" height="319.5" frameX="-50" frameY="-18.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0202" x="990.5" y="668.5" width="184.5" height="303" frameX="-27" frameY="-35" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0203" x="990.5" y="668.5" width="184.5" height="303" frameX="-27" frameY="-35" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0204" x="1176" y="668.5" width="167" height="296.5" frameX="-46" frameY="-41.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0205" x="1176" y="668.5" width="167" height="296.5" frameX="-46" frameY="-41.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0206" x="1344" y="668.5" width="151" height="297" frameX="-54" frameY="-41" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0207" x="1344" y="668.5" width="151" height="297" frameX="-54" frameY="-41" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0208" x="1496" y="668.5" width="142" height="302" frameX="-58.5" frameY="-36" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0209" x="1496" y="668.5" width="142" height="302" frameX="-58.5" frameY="-36" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0210" x="1639" y="668.5" width="138.5" height="306" frameX="-60.5" frameY="-32" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0211" x="1639" y="668.5" width="138.5" height="306" frameX="-60.5" frameY="-32" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0212" x="1778.5" y="668.5" width="136.5" height="307" frameX="-62" frameY="-31" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0213" x="1778.5" y="668.5" width="136.5" height="307" frameX="-62" frameY="-31" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0214" x="1916" y="668.5" width="146" height="318" frameX="-29.5" frameY="-20" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0215" x="1916" y="668.5" width="146" height="318" frameX="-29.5" frameY="-20" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0216" x="2063" y="668.5" width="186.5" height="306" frameX="-29" frameY="-32" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0217" x="2063" y="668.5" width="186.5" height="306" frameX="-29" frameY="-32" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0218" x="2250.5" y="668.5" width="169.5" height="303.5" frameX="-34.5" frameY="-34.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0219" x="2250.5" y="668.5" width="169.5" height="303.5" frameX="-34.5" frameY="-34.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0220" x="2421" y="668.5" width="164.5" height="303" frameX="-45" frameY="-35" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0221" x="2421" y="668.5" width="164.5" height="303" frameX="-45" frameY="-35" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0222" x="2586.5" y="668.5" width="145.5" height="309.5" frameX="-56" frameY="-28.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0223" x="2586.5" y="668.5" width="145.5" height="309.5" frameX="-56" frameY="-28.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0224" x="2733" y="668.5" width="135.5" height="311.5" frameX="-54" frameY="-26.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0225" x="2733" y="668.5" width="135.5" height="311.5" frameX="-54" frameY="-26.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0226" x="2869.5" y="668.5" width="159" height="320.5" frameX="-28" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0227" x="3029.5" y="668.5" width="159" height="320.5" frameX="-28" frameY="-17.5" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0228" x="3189.5" y="668.5" width="180" height="293" frameX="-37" frameY="-45" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0229" x="3370.5" y="668.5" width="180" height="293" frameX="-37" frameY="-45" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0230" x="3551.5" y="668.5" width="162" height="288" frameX="-55" frameY="-50" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0231" x="3714.5" y="668.5" width="162" height="288" frameX="-55" frameY="-50" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0232" x="3877.5" y="668.5" width="153" height="286" frameX="-62.5" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0233" x="0" y="994.5" width="153" height="286" frameX="-62.5" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0234" x="154" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0235" x="309" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0236" x="154" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0237" x="309" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0238" x="154" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0239" x="309" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0240" x="154" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0241" x="309" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0242" x="154" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0243" x="309" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Cough0244" x="154" y="994.5" width="154" height="286" frameX="-61" frameY="-52" frameWidth="217.5" frameHeight="338"/>
+	<SubTexture name="Dead Idle0000" x="464" y="994.5" width="460.5" height="194.5" frameX="0" frameY="-5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0001" x="925.5" y="994.5" width="460.5" height="199.5"/>
+	<SubTexture name="Dead Idle0002" x="925.5" y="994.5" width="460.5" height="199.5"/>
+	<SubTexture name="Dead Idle0003" x="1387" y="994.5" width="460.5" height="198" frameX="0" frameY="-1.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0004" x="1387" y="994.5" width="460.5" height="198" frameX="0" frameY="-1.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0005" x="1848.5" y="994.5" width="460.5" height="196" frameX="0" frameY="-3.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0006" x="1848.5" y="994.5" width="460.5" height="196" frameX="0" frameY="-3.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0007" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0008" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0009" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0010" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0011" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0012" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0013" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0014" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0015" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0016" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0017" x="464" y="994.5" width="460.5" height="194.5" frameX="0" frameY="-5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0018" x="925.5" y="994.5" width="460.5" height="199.5"/>
+	<SubTexture name="Dead Idle0019" x="925.5" y="994.5" width="460.5" height="199.5"/>
+	<SubTexture name="Dead Idle0020" x="1387" y="994.5" width="460.5" height="198" frameX="0" frameY="-1.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0021" x="1387" y="994.5" width="460.5" height="198" frameX="0" frameY="-1.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0022" x="1848.5" y="994.5" width="460.5" height="196" frameX="0" frameY="-3.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0023" x="1848.5" y="994.5" width="460.5" height="196" frameX="0" frameY="-3.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0024" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0025" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0026" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0027" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0028" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0029" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0030" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0031" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0032" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Idle0033" x="2310" y="994.5" width="460.5" height="195" frameX="0" frameY="-4.5" frameWidth="460.5" frameHeight="199.5"/>
+	<SubTexture name="Dead Miss0000" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0001" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0002" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0003" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0004" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0005" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0006" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0007" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0008" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0009" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0010" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0011" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0012" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0013" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0014" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0015" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0016" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0017" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0018" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0019" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0020" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0021" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0022" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0023" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0024" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0025" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0026" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0027" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0028" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0029" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0030" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0031" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0032" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dead Miss0033" x="2771.5" y="994.5" width="460.5" height="196"/>
+	<SubTexture name="Dies0000" x="3233" y="994.5" width="131.5" height="316.5" frameX="0" frameY="-6.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0001" x="3233" y="994.5" width="131.5" height="316.5" frameX="0" frameY="-6.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0002" x="3365.5" y="994.5" width="131.5" height="317" frameX="0" frameY="-6" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0003" x="3365.5" y="994.5" width="131.5" height="317" frameX="0" frameY="-6" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0004" x="3498" y="994.5" width="131.5" height="323" frameX="0" frameY="0" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0005" x="3498" y="994.5" width="131.5" height="323" frameX="0" frameY="0" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0006" x="3630.5" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0007" x="3630.5" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0008" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0009" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0010" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0011" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0012" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0013" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0014" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0015" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0016" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0017" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0018" x="3763" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0019" x="3895.5" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0020" x="3895.5" y="994.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0021" x="0" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0022" x="0" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0023" x="132.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0024" x="265" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0025" x="397.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0026" x="530" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0027" x="662.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0028" x="795" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0029" x="795" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0030" x="927.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0031" x="927.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0032" x="927.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0033" x="1060" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0034" x="1060" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0035" x="1192.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0036" x="1325" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0037" x="1457.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0038" x="1590" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0039" x="1722.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0040" x="1855" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0041" x="1855" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0042" x="1987.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0043" x="2120" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0044" x="2252.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0045" x="2385" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0046" x="2517.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0047" x="2650" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0048" x="2782.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0049" x="2915" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0050" x="3047.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0051" x="3047.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0052" x="3180" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0053" x="3312.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0054" x="3445" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0055" x="3577.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0056" x="3710" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0057" x="3842.5" y="1318.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0058" x="0" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0059" x="132.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0060" x="265" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0061" x="265" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0062" x="397.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0063" x="397.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0064" x="530" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0065" x="530" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0066" x="530" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0067" x="530" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0068" x="530" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0069" x="662.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0070" x="662.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0071" x="662.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0072" x="662.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0073" x="662.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0074" x="662.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0075" x="795" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0076" x="795" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0077" x="927.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0078" x="927.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0079" x="1060" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0080" x="1192.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0081" x="1325" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0082" x="1457.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0083" x="1590" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0084" x="1590" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0085" x="1722.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0086" x="1722.5" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0087" x="1855" y="1639.5" width="131.5" height="320" frameX="0" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0088" x="1987.5" y="1639.5" width="130.5" height="320" frameX="-4.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0089" x="1987.5" y="1639.5" width="130.5" height="320" frameX="-4.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0090" x="1987.5" y="1639.5" width="130.5" height="320" frameX="-4.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0091" x="1987.5" y="1639.5" width="130.5" height="320" frameX="-4.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0092" x="1987.5" y="1639.5" width="130.5" height="320" frameX="-4.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0093" x="1987.5" y="1639.5" width="130.5" height="320" frameX="-4.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0094" x="2119" y="1639.5" width="131" height="320" frameX="-5.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0095" x="2119" y="1639.5" width="131" height="320" frameX="-5.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0096" x="2119" y="1639.5" width="131" height="320" frameX="-5.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0097" x="2119" y="1639.5" width="131" height="320" frameX="-5.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0098" x="2119" y="1639.5" width="131" height="320" frameX="-5.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0099" x="2251" y="1639.5" width="131" height="320" frameX="-8.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0100" x="2251" y="1639.5" width="131" height="320" frameX="-8.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0101" x="2251" y="1639.5" width="131" height="320" frameX="-8.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0102" x="2251" y="1639.5" width="131" height="320" frameX="-8.5" frameY="-3" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0103" x="2383" y="1639.5" width="141" height="317.5" frameX="-21" frameY="-4.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0104" x="2383" y="1639.5" width="141" height="317.5" frameX="-21" frameY="-4.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0105" x="2525" y="1639.5" width="447.5" height="134.5" frameX="-17.5" frameY="-217" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0106" x="2525" y="1639.5" width="447.5" height="134.5" frameX="-17.5" frameY="-217" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0107" x="2973.5" y="1639.5" width="466.5" height="136" frameX="-39.5" frameY="-215" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0108" x="2973.5" y="1639.5" width="466.5" height="136" frameX="-39.5" frameY="-215" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0109" x="3441" y="1639.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0110" x="3441" y="1639.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0111" x="0" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0112" x="0" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0113" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0114" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0115" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0116" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0117" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0118" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0119" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0120" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0121" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0122" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0123" x="461.5" y="1960.5" width="460.5" height="144.5" frameX="-46" frameY="-207" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0124" x="923" y="1960.5" width="460.5" height="169" frameX="-46" frameY="-182.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0125" x="923" y="1960.5" width="460.5" height="169" frameX="-46" frameY="-182.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0126" x="1384.5" y="1960.5" width="460.5" height="175" frameX="-46" frameY="-176.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0127" x="1384.5" y="1960.5" width="460.5" height="175" frameX="-46" frameY="-176.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0128" x="1846" y="1960.5" width="460.5" height="180" frameX="-46" frameY="-171.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0129" x="1846" y="1960.5" width="460.5" height="180" frameX="-46" frameY="-171.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0130" x="2307.5" y="1960.5" width="460.5" height="184.5" frameX="-46" frameY="-167" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0131" x="2307.5" y="1960.5" width="460.5" height="184.5" frameX="-46" frameY="-167" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0132" x="2769" y="1960.5" width="460.5" height="188" frameX="-46" frameY="-163.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0133" x="2769" y="1960.5" width="460.5" height="188" frameX="-46" frameY="-163.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0134" x="3230.5" y="1960.5" width="460.5" height="191" frameX="-46" frameY="-160.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0135" x="3230.5" y="1960.5" width="460.5" height="191" frameX="-46" frameY="-160.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0136" x="0" y="2152.5" width="460.5" height="193" frameX="-46" frameY="-158.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0137" x="0" y="2152.5" width="460.5" height="193" frameX="-46" frameY="-158.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0138" x="461.5" y="2152.5" width="460.5" height="194" frameX="-46" frameY="-157.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0139" x="461.5" y="2152.5" width="460.5" height="194" frameX="-46" frameY="-157.5" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Dies0140" x="923" y="2152.5" width="460.5" height="194.5" frameX="-46" frameY="-157" frameWidth="506.5" frameHeight="351.5"/>
+	<SubTexture name="Idle0000" x="1384.5" y="2152.5" width="131.5" height="320" frameX="0" frameY="-9" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0001" x="1384.5" y="2152.5" width="131.5" height="320" frameX="0" frameY="-9" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0002" x="1517" y="2152.5" width="131.5" height="326" frameX="0" frameY="-3" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0003" x="1517" y="2152.5" width="131.5" height="326" frameX="0" frameY="-3" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0004" x="1649.5" y="2152.5" width="131.5" height="328.5" frameX="0" frameY="-0.5" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0005" x="1649.5" y="2152.5" width="131.5" height="328.5" frameX="0" frameY="-0.5" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0006" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0007" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0008" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0009" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0010" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0011" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0012" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0013" x="1782" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0014" x="1914.5" y="2152.5" width="131.5" height="320" frameX="0" frameY="-9" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0015" x="1914.5" y="2152.5" width="131.5" height="320" frameX="0" frameY="-9" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0016" x="2047" y="2152.5" width="131.5" height="326" frameX="0" frameY="-3" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0017" x="2047" y="2152.5" width="131.5" height="326" frameX="0" frameY="-3" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0018" x="2179.5" y="2152.5" width="131.5" height="328.5" frameX="0" frameY="-0.5" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0019" x="2179.5" y="2152.5" width="131.5" height="328.5" frameX="0" frameY="-0.5" frameWidth="131.5" frameHeight="329"/>
+	<SubTexture name="Idle0020" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0021" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0022" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0023" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0024" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0025" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0026" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="Idle0027" x="2312" y="2152.5" width="131.5" height="329"/>
+	<SubTexture name="NoteDown0000" x="2444.5" y="2152.5" width="154.5" height="299" frameX="0" frameY="-3.5" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0001" x="2444.5" y="2152.5" width="154.5" height="299" frameX="0" frameY="-3.5" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0002" x="2600" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0003" x="2600" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0004" x="2752.5" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0005" x="2752.5" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0006" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0007" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0008" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0009" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0010" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0011" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0012" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0013" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0014" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0015" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0016" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0017" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0018" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0019" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0020" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteDown0021" x="2905" y="2152.5" width="151.5" height="302.5" frameX="-2" frameY="0" frameWidth="154.5" frameHeight="302.5"/>
+	<SubTexture name="NoteLeft0000" x="3057.5" y="2152.5" width="146" height="319.5" frameX="0" frameY="-0.5" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0001" x="3057.5" y="2152.5" width="146" height="319.5" frameX="0" frameY="-0.5" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0002" x="3204.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0003" x="3204.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0004" x="3350.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0005" x="3350.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0006" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0007" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0008" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0009" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0010" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0011" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0012" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0013" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0014" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0015" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0016" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0017" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0018" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0019" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0020" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0021" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteLeft0022" x="3496.5" y="2152.5" width="145" height="320" frameX="-2.5" frameY="0" frameWidth="147.5" frameHeight="320"/>
+	<SubTexture name="NoteRight0000" x="3642.5" y="2152.5" width="218" height="323.5" frameX="-1" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0001" x="3642.5" y="2152.5" width="218" height="323.5" frameX="-1" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0002" x="3861.5" y="2152.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0003" x="3861.5" y="2152.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0004" x="0" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0005" x="0" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0006" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0007" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0008" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0009" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0010" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0011" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0012" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0013" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0014" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0015" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0016" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0017" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0018" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0019" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0020" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0021" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0022" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0023" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0024" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0025" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0026" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteRight0027" x="218.5" y="2482.5" width="217.5" height="323.5" frameX="0" frameY="0" frameWidth="219" frameHeight="323.5"/>
+	<SubTexture name="NoteUp0000" x="437" y="2482.5" width="154.5" height="337.5" frameX="-4.5" frameY="0" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0001" x="437" y="2482.5" width="154.5" height="337.5" frameX="-4.5" frameY="0" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0002" x="592.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0003" x="592.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0004" x="756" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0005" x="756" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0006" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0007" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0008" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0009" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0010" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0011" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0012" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0013" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0014" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0015" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0016" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0017" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0018" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0019" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="NoteUp0020" x="919.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0000" x="1083" y="2482.5" width="154.5" height="337.5" frameX="-4.5" frameY="0" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0001" x="1238.5" y="2482.5" width="154.5" height="337.5" frameX="-4.5" frameY="0" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0002" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0003" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0004" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0005" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0006" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0007" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0008" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0009" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0010" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0011" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0012" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0013" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0014" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0015" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0016" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0017" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0018" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0019" x="1557.5" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+	<SubTexture name="Scream0020" x="1394" y="2482.5" width="162.5" height="333" frameX="0" frameY="-4.5" frameWidth="162.5" frameHeight="337.5"/>
+</TextureAtlas>
