@@ -1,0 +1,9 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<TextureAtlas imagePath="Binary.png" width="359" height="366">
+	<SubTexture name="idle0000" x="0" y="0"  width="179.5" height="122"/>
+	<SubTexture name="idle0001" x="179.5" y="0"  width="179.5" height="122"/>
+	<SubTexture name="idle0002" x="0" y="122"  width="179.5" height="122"/>
+	<SubTexture name="idle0003" x="179.5" y="122"  width="179.5" height="122"/>
+	<SubTexture name="idle0004" x="0" y="244"  width="179.5" height="122"/>
+	<SubTexture name="idle0005" x="179.5" y="244"  width="179.5" height="122"/>
+</TextureAtlas>

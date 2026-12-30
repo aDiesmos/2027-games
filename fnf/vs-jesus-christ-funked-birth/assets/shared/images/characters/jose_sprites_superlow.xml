@@ -1,0 +1,76 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="jose_sprites.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="IDLE_Jose0000" x="0" y="0" width="151" height="190.25" frameX="0" frameY="-9.75" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0001" x="0" y="0" width="151" height="190.25" frameX="0" frameY="-9.75" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0002" x="151" y="0" width="153.25" height="191.5" frameX="-0.5" frameY="-8.5" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0003" x="151" y="0" width="153.25" height="191.5" frameX="-0.5" frameY="-8.5" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0004" x="304.25" y="0" width="145" height="195.25" frameX="-1.5" frameY="-4.75" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0005" x="304.25" y="0" width="145" height="195.25" frameX="-1.5" frameY="-4.75" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0006" x="449.25" y="0" width="140.75" height="199.5" frameX="-2" frameY="-0.5" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0007" x="449.25" y="0" width="140.75" height="199.5" frameX="-2" frameY="-0.5" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0008" x="590" y="0" width="138.25" height="200" frameX="-2" frameY="0" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0009" x="590" y="0" width="138.25" height="200" frameX="-2" frameY="0" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0010" x="590" y="0" width="138.25" height="200" frameX="-2" frameY="0" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0011" x="590" y="0" width="138.25" height="200" frameX="-2" frameY="0" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0012" x="590" y="0" width="138.25" height="200" frameX="-2" frameY="0" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="IDLE_Jose0013" x="590" y="0" width="138.25" height="200" frameX="-2" frameY="0" frameWidth="153.75" frameHeight="200"/>
+	<SubTexture name="down_jose0000" x="728.25" y="0" width="140" height="185.75" frameX="0" frameY="-9.75" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0001" x="728.25" y="0" width="140" height="185.75" frameX="0" frameY="-9.75" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0002" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0003" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0004" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0005" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0006" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0007" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0008" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0009" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0010" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0011" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0012" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="down_jose0013" x="868.25" y="0" width="135.25" height="195.75" frameX="-2.25" frameY="0" frameWidth="140" frameHeight="195.75"/>
+	<SubTexture name="left_jose0000" x="1003.5" y="0" width="166.25" height="201"/>
+	<SubTexture name="left_jose0001" x="1003.5" y="0" width="166.25" height="201"/>
+	<SubTexture name="left_jose0002" x="1169.75" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0003" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0004" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0005" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0006" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0007" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0008" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0009" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0010" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0011" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0012" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="left_jose0013" x="1325.25" y="0" width="155.5" height="201" frameX="-6.5" frameY="0" frameWidth="166.25" frameHeight="201"/>
+	<SubTexture name="right_jose0000" x="1480.75" y="0" width="154.5" height="200" frameX="-0.25" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0001" x="1480.75" y="0" width="154.5" height="200" frameX="-0.25" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0002" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0003" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0004" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0005" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0006" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0007" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0008" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0009" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0010" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0011" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0012" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="right_jose0013" x="1635.25" y="0" width="142.5" height="200" frameX="0" frameY="0" frameWidth="154.75" frameHeight="200"/>
+	<SubTexture name="up_jose0000" x="1777.75" y="0" width="151.25" height="222" frameX="0" frameY="0" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0001" x="1777.75" y="0" width="151.25" height="222" frameX="0" frameY="0" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0002" x="0" y="222" width="142.75" height="220.25" frameX="-2.5" frameY="-1.75" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0003" x="0" y="222" width="142.75" height="220.25" frameX="-2.5" frameY="-1.75" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0004" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0005" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0006" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0007" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0008" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0009" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0010" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0011" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0012" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0013" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+	<SubTexture name="up_jose0014" x="142.75" y="222" width="132.25" height="218.75" frameX="-5.25" frameY="-3.5" frameWidth="151.25" frameHeight="222.25"/>
+</TextureAtlas>

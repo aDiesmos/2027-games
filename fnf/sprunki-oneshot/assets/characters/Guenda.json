@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [-5, -296],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "wenda sing note left"
+		},
+		{
+			"offsets": [5, -398],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "wenda sing Note DOWN"
+		},
+		{
+			"offsets": [-6, -289],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "wenda Sing note UP"
+		},
+		{
+			"offsets": [-57, -313],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "wenda Sing Note right"
+		},
+		{
+			"offsets": [-11, -292],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "wenda idle dance"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/wenda",
+	"position": [0, 0],
+	"healthicon": "Guenda",
+	"flip_x": false,
+	"healthbar_colors": [255, 255, 255],
+	"camera_position": [20, 280],
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="error.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="error0000" x="0" y="0" width="303" height="913"/>
+	<SubTexture name="error0001" x="0" y="913" width="303" height="913"/>
+	<SubTexture name="error0002" x="303" y="0" width="303" height="913"/>
+	<SubTexture name="error0003" x="303" y="913" width="303" height="913"/>
+	<SubTexture name="error0004" x="606" y="0" width="303" height="913"/>
+	<SubTexture name="error0005" x="606" y="913" width="303" height="913"/>
+</TextureAtlas>
