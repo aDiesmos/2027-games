@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "fraudfly idle"
+		},
+		{
+			"offsets": [
+				40,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "fraudfly left"
+		},
+		{
+			"offsets": [
+				0,
+				-40
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "fraudfly down"
+		},
+		{
+			"offsets": [
+				0,
+				60
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "fraudfly up"
+		},
+		{
+			"offsets": [
+				-150,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "fraudfly right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/fraudfly",
+	"position": [
+		-50,
+		-90
+	],
+	"healthicon": "fraud",
+	"flip_x": false,
+	"healthbar_colors": [
+		107,
+		168,
+		184
+	],
+	"camera_position": [
+		-70,
+		150
+	],
+	"sing_duration": 6.1,
+	"scale": 0.9
+}

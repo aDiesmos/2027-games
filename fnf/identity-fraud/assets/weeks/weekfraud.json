@@ -1,0 +1,41 @@
+{
+	"storyName": "Identity Fraud X Friday Night Funkin': Deceiver",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "fraud",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Deceiver",
+			"fraud",
+			[
+				77,
+				88,
+				45
+			]
+		],
+		[
+			"Reflection",
+			"fraud",
+			[
+				77,
+				88,
+				45
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "FraudWeek",
+	"hiddenUntilUnlocked": false
+}

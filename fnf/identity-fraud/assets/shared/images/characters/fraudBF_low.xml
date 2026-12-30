@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fraudbf.png"><SubTexture name="fraudbf idle0000" x="0" y="0" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf idle0001" x="307.5" y="0" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf idle0002" x="615" y="0" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf idle0003" x="922.5" y="0" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf idle0004" x="0" y="297" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf left0000" x="307.5" y="297" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf left0001" x="615" y="297" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf down0000" x="922.5" y="297" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf down0001" x="0" y="594" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf up0000" x="307.5" y="594" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf up0001" x="615" y="594" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf right0000" x="922.5" y="594" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+<SubTexture name="fraudbf right0001" x="0" y="891" width="307.5" height="297" frameX="0" frameY="0" frameWidth="307.5" frameHeight="297" />
+</TextureAtlas>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fraudbf.png"><SubTexture name="fraudbf idle0000" x="0" y="0" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf idle0001" x="153.75" y="0" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf idle0002" x="307.5" y="0" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf idle0003" x="461.25" y="0" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf idle0004" x="0" y="148.5" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf left0000" x="153.75" y="148.5" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf left0001" x="307.5" y="148.5" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf down0000" x="461.25" y="148.5" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf down0001" x="0" y="297" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf up0000" x="153.75" y="297" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf up0001" x="307.5" y="297" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf right0000" x="461.25" y="297" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+<SubTexture name="fraudbf right0001" x="0" y="445.5" width="153.75" height="148.5" frameX="0" frameY="0" frameWidth="153.75" frameHeight="148.5" />
+</TextureAtlas>

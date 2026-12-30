@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fraudfly.png"><SubTexture name="fraudfly idle0000" x="0" y="0" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly idle0001" x="201" y="0" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly idle0002" x="402" y="0" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly idle0003" x="603" y="0" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly left0000" x="0" y="201" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly left0001" x="201" y="201" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly left0002" x="402" y="201" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly down0000" x="603" y="201" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly down0001" x="0" y="402" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly down0002" x="201" y="402" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly up0000" x="402" y="402" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly up0001" x="603" y="402" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly up0002" x="0" y="603" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly right0000" x="201" y="603" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly right0001" x="402" y="603" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+<SubTexture name="fraudfly right0002" x="603" y="603" width="201" height="201" frameX="0" frameY="0" frameWidth="201" frameHeight="201" />
+</TextureAtlas>

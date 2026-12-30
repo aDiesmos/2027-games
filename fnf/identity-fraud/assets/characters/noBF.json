@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "fraudBF idle"
+		},
+		{
+			"offsets": [
+				-11,
+				1
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "fraudBF left"
+		},
+		{
+			"offsets": [
+				3,
+				1
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "fraudBF down"
+		},
+		{
+			"offsets": [
+				1,
+				-5
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "fraudBF up"
+		},
+		{
+			"offsets": [
+				5,
+				3
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "fraudBF right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/noBF",
+	"position": [
+		-30,
+		210
+	],
+	"healthicon": "fraud",
+	"flip_x": false,
+	"healthbar_colors": [
+		107,
+		168,
+		184
+	],
+	"camera_position": [
+		-120,
+		60
+	],
+	"sing_duration": 6.1,
+	"scale": 0.9
+}

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="runbf.png"><SubTexture name="runbf idle0000" x="0" y="0" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf idle0001" x="579" y="0" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf idle0002" x="1158" y="0" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf idle0003" x="1737" y="0" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf idle0004" x="0" y="683" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf idle0005" x="579" y="683" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf left0000" x="1158" y="683" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf left0001" x="1737" y="683" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf left0002" x="0" y="1366" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf left0003" x="579" y="1366" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf left0004" x="1158" y="1366" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf left0005" x="1737" y="1366" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf down0000" x="0" y="2049" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf down0001" x="579" y="2049" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf down0002" x="1158" y="2049" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf down0003" x="1737" y="2049" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf down0004" x="0" y="2732" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf down0005" x="579" y="2732" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf up0000" x="1158" y="2732" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf up0001" x="1737" y="2732" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf up0002" x="0" y="3415" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf up0003" x="579" y="3415" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf up0004" x="1158" y="3415" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf up0005" x="1737" y="3415" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf right0000" x="0" y="4098" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf right0001" x="579" y="4098" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf right0002" x="1158" y="4098" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf right0003" x="1737" y="4098" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf right0004" x="0" y="4781" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf right0005" x="579" y="4781" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf miss left0000" x="1158" y="4781" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf miss down0000" x="1737" y="4781" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf miss up0000" x="0" y="5464" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+<SubTexture name="runbf miss right0000" x="579" y="5464" width="579" height="683" frameX="0" frameY="0" frameWidth="579" frameHeight="683" />
+</TextureAtlas>
