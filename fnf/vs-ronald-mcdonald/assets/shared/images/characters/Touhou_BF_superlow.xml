@@ -1,0 +1,131 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="Touhou BF.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TBF D miss0000" x="0" y="0" width="139.5" height="126.5" frameX="-1" frameY="-9.75" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0001" x="139.5" y="0" width="138" height="139.75" frameX="-2.5" frameY="0" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0002" x="139.5" y="0" width="138" height="139.75" frameX="-2.5" frameY="0" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0003" x="277.5" y="0" width="143.25" height="132.25" frameX="0" frameY="-5.25" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0004" x="277.5" y="0" width="143.25" height="132.25" frameX="0" frameY="-5.25" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0005" x="420.75" y="0" width="143.25" height="132.75" frameX="0" frameY="-4.75" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0006" x="420.75" y="0" width="143.25" height="132.75" frameX="0" frameY="-4.75" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0007" x="277.5" y="0" width="143.25" height="132.25" frameX="0" frameY="-5.25" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0008" x="277.5" y="0" width="143.25" height="132.25" frameX="0" frameY="-5.25" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0009" x="420.75" y="0" width="143.25" height="132.75" frameX="0" frameY="-4.75" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0010" x="420.75" y="0" width="143.25" height="132.75" frameX="0" frameY="-4.75" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0011" x="277.5" y="0" width="143.25" height="132.25" frameX="0" frameY="-5.25" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0012" x="277.5" y="0" width="143.25" height="132.25" frameX="0" frameY="-5.25" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF D miss0013" x="420.75" y="0" width="143.25" height="132.75" frameX="0" frameY="-4.75" frameWidth="143.25" frameHeight="139.75"/>
+	<SubTexture name="TBF L miss0000" x="564" y="0" width="135.75" height="122.5" frameX="-10.75" frameY="-11.5" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0001" x="699.75" y="0" width="156.75" height="110" frameX="0" frameY="-20.25" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0002" x="699.75" y="0" width="156.75" height="110" frameX="0" frameY="-20.25" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0003" x="856.5" y="0" width="140.25" height="133.5" frameX="-8.25" frameY="-0.75" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0004" x="856.5" y="0" width="140.25" height="133.5" frameX="-8.25" frameY="-0.75" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0005" x="0" y="139.75" width="140.25" height="134.25" frameX="-8.25" frameY="0" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0006" x="0" y="139.75" width="140.25" height="134.25" frameX="-8.25" frameY="0" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0007" x="856.5" y="0" width="140.25" height="133.5" frameX="-8.25" frameY="-0.75" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0008" x="856.5" y="0" width="140.25" height="133.5" frameX="-8.25" frameY="-0.75" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0009" x="0" y="139.75" width="140.25" height="134.25" frameX="-8.25" frameY="0" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0010" x="0" y="139.75" width="140.25" height="134.25" frameX="-8.25" frameY="0" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0011" x="856.5" y="0" width="140.25" height="133.5" frameX="-8.25" frameY="-0.75" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0012" x="856.5" y="0" width="140.25" height="133.5" frameX="-8.25" frameY="-0.75" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF L miss0013" x="0" y="139.75" width="140.25" height="134.25" frameX="-8.25" frameY="0" frameWidth="156.75" frameHeight="134.25"/>
+	<SubTexture name="TBF R miss0000" x="140.25" y="139.75" width="132.75" height="136.5" frameX="-12.25" frameY="-14" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0001" x="273" y="139.75" width="158.75" height="121.5" frameX="0" frameY="-24.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0002" x="273" y="139.75" width="158.75" height="121.5" frameX="0" frameY="-24.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0003" x="431.75" y="139.75" width="138.5" height="148.75" frameX="-10" frameY="-0.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0004" x="431.75" y="139.75" width="138.5" height="148.75" frameX="-10" frameY="-0.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0005" x="570.25" y="139.75" width="138.5" height="149.25" frameX="-10" frameY="0" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0006" x="570.25" y="139.75" width="138.5" height="149.25" frameX="-10" frameY="0" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0007" x="431.75" y="139.75" width="138.5" height="148.75" frameX="-10" frameY="-0.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0008" x="431.75" y="139.75" width="138.5" height="148.75" frameX="-10" frameY="-0.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0009" x="570.25" y="139.75" width="138.5" height="149.25" frameX="-10" frameY="0" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0010" x="570.25" y="139.75" width="138.5" height="149.25" frameX="-10" frameY="0" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0011" x="431.75" y="139.75" width="138.5" height="148.75" frameX="-10" frameY="-0.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0012" x="431.75" y="139.75" width="138.5" height="148.75" frameX="-10" frameY="-0.5" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF R miss0013" x="570.25" y="139.75" width="138.5" height="149.25" frameX="-10" frameY="0" frameWidth="158.75" frameHeight="150.5"/>
+	<SubTexture name="TBF U miss0000" x="708.75" y="139.75" width="134.25" height="141" frameX="-2.25" frameY="-10.25" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0001" x="843" y="139.75" width="127.5" height="157.25" frameX="-5.75" frameY="0" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0002" x="843" y="139.75" width="127.5" height="157.25" frameX="-5.75" frameY="0" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0003" x="0" y="297" width="139.25" height="149" frameX="0" frameY="-5.25" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0004" x="0" y="297" width="139.25" height="149" frameX="0" frameY="-5.25" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0005" x="139.25" y="297" width="139.25" height="149.5" frameX="0" frameY="-4.75" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0006" x="139.25" y="297" width="139.25" height="149.5" frameX="0" frameY="-4.75" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0007" x="0" y="297" width="139.25" height="149" frameX="0" frameY="-5.25" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0008" x="0" y="297" width="139.25" height="149" frameX="0" frameY="-5.25" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0009" x="139.25" y="297" width="139.25" height="149.5" frameX="0" frameY="-4.75" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0010" x="139.25" y="297" width="139.25" height="149.5" frameX="0" frameY="-4.75" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0011" x="0" y="297" width="139.25" height="149" frameX="0" frameY="-5.25" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0012" x="0" y="297" width="139.25" height="149" frameX="0" frameY="-5.25" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF U miss0013" x="139.25" y="297" width="139.25" height="149.5" frameX="0" frameY="-4.75" frameWidth="139.25" frameHeight="157.25"/>
+	<SubTexture name="TBF down0000" x="278.5" y="297" width="139.5" height="126.5" frameX="-1" frameY="0" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0001" x="278.5" y="297" width="139.5" height="126.5" frameX="-1" frameY="0" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0002" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0003" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0004" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0005" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0006" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0007" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0008" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0009" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0010" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0011" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0012" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF down0013" x="418" y="297" width="142" height="126" frameX="0" frameY="-0.5" frameWidth="142" frameHeight="126.5"/>
+	<SubTexture name="TBF idle0000" x="560" y="297" width="144.5" height="128.25" frameX="0" frameY="-1.75" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0001" x="560" y="297" width="144.5" height="128.25" frameX="0" frameY="-1.75" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0002" x="704.5" y="297" width="144" height="129.75" frameX="-0.5" frameY="0" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0003" x="704.5" y="297" width="144" height="129.75" frameX="-0.5" frameY="0" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0004" x="848.5" y="297" width="142.5" height="124.25" frameX="-1.25" frameY="-4.75" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0005" x="848.5" y="297" width="142.5" height="124.25" frameX="-1.25" frameY="-4.75" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0006" x="0" y="446.5" width="141.75" height="125.25" frameX="-1.5" frameY="-3.5" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0007" x="0" y="446.5" width="141.75" height="125.25" frameX="-1.5" frameY="-3.5" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0008" x="141.75" y="446.5" width="143.25" height="121" frameX="-0.75" frameY="-7.25" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0009" x="141.75" y="446.5" width="143.25" height="121" frameX="-0.75" frameY="-7.25" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0010" x="141.75" y="446.5" width="143.25" height="121" frameX="-0.75" frameY="-7.25" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0011" x="141.75" y="446.5" width="143.25" height="121" frameX="-0.75" frameY="-7.25" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0012" x="141.75" y="446.5" width="143.25" height="121" frameX="-0.75" frameY="-7.25" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF idle0013" x="141.75" y="446.5" width="143.25" height="121" frameX="-0.75" frameY="-7.25" frameWidth="144.5" frameHeight="130"/>
+	<SubTexture name="TBF left0000" x="285" y="446.5" width="135.75" height="122.5" frameX="-2.5" frameY="-1.25" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0001" x="285" y="446.5" width="135.75" height="122.5" frameX="-2.5" frameY="-1.25" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0002" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0003" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0004" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0005" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0006" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0007" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0008" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0009" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0010" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0011" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0012" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF left0013" x="420.75" y="446.5" width="139.25" height="123" frameX="0" frameY="0" frameWidth="139.25" frameHeight="123.75"/>
+	<SubTexture name="TBF right0000" x="560" y="446.5" width="132.75" height="136.5" frameX="-2.25" frameY="0" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0001" x="560" y="446.5" width="132.75" height="136.5" frameX="-2.25" frameY="0" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0002" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0003" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0004" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0005" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0006" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0007" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0008" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0009" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0010" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0011" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0012" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF right0013" x="692.75" y="446.5" width="137.5" height="130" frameX="0" frameY="-4.25" frameWidth="137.5" frameHeight="136.5"/>
+	<SubTexture name="TBF up0000" x="830.25" y="446.5" width="134.25" height="141" frameX="-2.25" frameY="0" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0001" x="830.25" y="446.5" width="134.25" height="141" frameX="-2.25" frameY="0" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0002" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0003" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0004" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0005" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0006" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0007" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0008" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0009" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0010" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0011" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0012" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+	<SubTexture name="TBF up0013" x="0" y="587.5" width="138.25" height="136.25" frameX="0" frameY="-6.75" frameWidth="138.25" frameHeight="143"/>
+</TextureAtlas>

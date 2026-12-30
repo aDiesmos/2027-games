@@ -1,0 +1,131 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="Touhou XO.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TXO D miss0000" x="2.5" y="2.5" width="219.25" height="262.25" frameX="-17.25" frameY="-4.25" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0001" x="224.25" y="2.5" width="262.5" height="241.75" frameX="0" frameY="-19.5" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0002" x="489.25" y="2.5" width="262.5" height="239.25" frameX="0" frameY="-22" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0003" x="754.25" y="2.5" width="237" height="265.25" frameX="-14" frameY="0" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0004" x="993.75" y="2.5" width="237" height="263" frameX="-14" frameY="-2.25" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0005" x="754.25" y="2.5" width="237" height="265.25" frameX="-14" frameY="0" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0006" x="993.75" y="2.5" width="237" height="263" frameX="-14" frameY="-2.25" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0007" x="754.25" y="2.5" width="237" height="265.25" frameX="-14" frameY="0" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0008" x="993.75" y="2.5" width="237" height="263" frameX="-14" frameY="-2.25" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0009" x="754.25" y="2.5" width="237" height="265.25" frameX="-14" frameY="0" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0010" x="993.75" y="2.5" width="237" height="263" frameX="-14" frameY="-2.25" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0011" x="754.25" y="2.5" width="237" height="265.25" frameX="-14" frameY="0" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0012" x="993.75" y="2.5" width="237" height="263" frameX="-14" frameY="-2.25" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO D miss0013" x="754.25" y="2.5" width="237" height="265.25" frameX="-14" frameY="0" frameWidth="262.5" frameHeight="266.5"/>
+	<SubTexture name="TXO L miss0000" x="519.5" y="810.75" width="289" height="232.75" frameX="-7" frameY="-5.75" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO L miss0001" x="1233.25" y="2.5" width="267.5" height="236.5" frameX="-17.25" frameY="0" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0002" x="1503.25" y="2.5" width="267.5" height="236.5" frameX="-17.25" frameY="0" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0003" x="2.5" y="270.25" width="299.5" height="216" frameX="0" frameY="-9" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0004" x="304.5" y="270.25" width="299.5" height="219.5" frameX="0" frameY="-5.5" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0005" x="2.5" y="270.25" width="299.5" height="216" frameX="0" frameY="-9" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0006" x="304.5" y="270.25" width="299.5" height="219.5" frameX="0" frameY="-5.5" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0007" x="2.5" y="270.25" width="299.5" height="216" frameX="0" frameY="-9" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0008" x="304.5" y="270.25" width="299.5" height="219.5" frameX="0" frameY="-5.5" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0009" x="2.5" y="270.25" width="299.5" height="216" frameX="0" frameY="-9" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0010" x="304.5" y="270.25" width="299.5" height="219.5" frameX="0" frameY="-5.5" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0011" x="2.5" y="270.25" width="299.5" height="216" frameX="0" frameY="-9" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0012" x="304.5" y="270.25" width="299.5" height="219.5" frameX="0" frameY="-5.5" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO L miss0013" x="2.5" y="270.25" width="299.5" height="216" frameX="0" frameY="-9" frameWidth="299.5" frameHeight="238.5"/>
+	<SubTexture name="TXO R miss0000" x="1391.75" y="810.75" width="274.5" height="274.25" frameX="-13.5" frameY="0" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0001" x="606.5" y="270.25" width="262.25" height="270.5" frameX="-23.25" frameY="-2.25" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0002" x="871.25" y="270.25" width="262.25" height="270.5" frameX="-23.25" frameY="-2.25" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0003" x="1136" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0004" x="1447.25" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0005" x="1136" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0006" x="1447.25" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0007" x="1136" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0008" x="1447.25" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0009" x="1136" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0010" x="1447.25" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0011" x="1136" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0012" x="1447.25" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO R miss0013" x="1136" y="270.25" width="308.75" height="242" frameX="0" frameY="-16.5" frameWidth="308.75" frameHeight="274.25"/>
+	<SubTexture name="TXO U miss0000" x="1758.5" y="270.25" width="162.75" height="270" frameX="-14.5" frameY="0" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0001" x="2.5" y="543.25" width="198.75" height="243.25" frameX="0" frameY="-11.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0002" x="203.75" y="543.25" width="198.75" height="243.25" frameX="0" frameY="-11.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0003" x="405" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0004" x="571.5" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0005" x="405" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0006" x="571.5" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0007" x="405" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0008" x="571.5" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0009" x="405" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0010" x="571.5" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0011" x="405" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0012" x="571.5" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO U miss0013" x="405" y="543.25" width="164" height="265" frameX="-17.25" frameY="-0.25" frameWidth="198.75" frameHeight="270"/>
+	<SubTexture name="TXO down0000" x="738" y="543.25" width="219.25" height="262.25" frameX="-8.5" frameY="0" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0001" x="738" y="543.25" width="219.25" height="262.25" frameX="-8.5" frameY="0" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0002" x="959.75" y="543.25" width="236.25" height="246.75" frameX="-3.5" frameY="-15" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0003" x="959.75" y="543.25" width="236.25" height="246.75" frameX="-3.5" frameY="-15" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0004" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0005" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0006" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0007" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0008" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0009" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0010" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0011" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0012" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO down0013" x="1198.5" y="543.25" width="243.75" height="242" frameX="0" frameY="-18.75" frameWidth="243.75" frameHeight="262.25"/>
+	<SubTexture name="TXO idle0000" x="1444.75" y="543.25" width="260" height="228.25" frameX="-24.5" frameY="-4.5" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0001" x="1707.25" y="543.25" width="177.75" height="227.5" frameX="-70.5" frameY="0" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0002" x="1707.25" y="543.25" width="177.75" height="227.5" frameX="-70.5" frameY="0" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0003" x="2.5" y="810.75" width="213.25" height="224.75" frameX="-51.25" frameY="-7" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0004" x="2.5" y="810.75" width="213.25" height="224.75" frameX="-51.25" frameY="-7" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0005" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0006" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0007" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0008" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0009" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0010" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0011" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0012" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO idle0013" x="218.25" y="810.75" width="298.75" height="222.75" frameX="0" frameY="-13.25" frameWidth="298.75" frameHeight="236"/>
+	<SubTexture name="TXO left0000" x="519.5" y="810.75" width="289" height="232.75" frameX="0" frameY="0" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0001" x="519.5" y="810.75" width="289" height="232.75" frameX="0" frameY="0" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0002" x="811" y="810.75" width="288.25" height="222.25" frameX="-5.5" frameY="-10.5" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0003" x="811" y="810.75" width="288.25" height="222.25" frameX="-5.5" frameY="-10.5" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0004" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0005" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0006" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0007" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0008" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0009" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0010" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0011" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0012" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO left0013" x="1101.75" y="810.75" width="287.5" height="221" frameX="-6.75" frameY="-12" frameWidth="294.25" frameHeight="233"/>
+	<SubTexture name="TXO right0000" x="1391.75" y="810.75" width="274.5" height="274.25" frameX="-8.75" frameY="0" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0001" x="1391.75" y="810.75" width="274.5" height="274.25" frameX="-8.75" frameY="0" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0002" x="1668.75" y="810.75" width="277.5" height="260.5" frameX="-2" frameY="-13.5" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0003" x="1668.75" y="810.75" width="277.5" height="260.5" frameX="-2" frameY="-13.5" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0004" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0005" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0006" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0007" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0008" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0009" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0010" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0011" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0012" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO right0013" x="2.5" y="1087.5" width="277" height="255.75" frameX="0" frameY="-18.25" frameWidth="283.25" frameHeight="274.25"/>
+	<SubTexture name="TXO up0000" x="282" y="1087.5" width="162.75" height="270" frameX="-4.5" frameY="0" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0001" x="282" y="1087.5" width="162.75" height="270" frameX="-4.5" frameY="0" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0002" x="447.25" y="1087.5" width="169.5" height="257" frameX="-2" frameY="-14.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0003" x="447.25" y="1087.5" width="169.5" height="257" frameX="-2" frameY="-14.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0004" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0005" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0006" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0007" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0008" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0009" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0010" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0011" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0012" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+	<SubTexture name="TXO up0013" x="619.25" y="1087.5" width="174.75" height="254" frameX="0" frameY="-18.25" frameWidth="174.75" frameHeight="272.25"/>
+</TextureAtlas>
