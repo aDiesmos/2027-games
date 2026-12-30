@@ -1,0 +1,3951 @@
+{
+  "frames": {
+    "leaker angry0006.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 234.8,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 234.8,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0021.png": {
+      "frame": {
+        "x": 0,
+        "y": 210,
+        "w": 234.4,
+        "h": 211.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 234.4,
+        "h": 211.2
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0017.png": {
+      "frame": {
+        "x": 234.8,
+        "y": 0,
+        "w": 234.4,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 234.4,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0015.png": {
+      "frame": {
+        "x": 234.4,
+        "y": 210,
+        "w": 234.4,
+        "h": 211.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 234.4,
+        "h": 211.2
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0013.png": {
+      "frame": {
+        "x": 0,
+        "y": 421.2,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0001.png": {
+      "frame": {
+        "x": 234.4,
+        "y": 421.2,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0008.png": {
+      "frame": {
+        "x": 469.2,
+        "y": 0,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0007.png": {
+      "frame": {
+        "x": 469.2,
+        "y": 208.8,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0020.png": {
+      "frame": {
+        "x": 468.8,
+        "y": 417.6,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0016.png": {
+      "frame": {
+        "x": 0,
+        "y": 630,
+        "w": 234,
+        "h": 211.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 234,
+        "h": 211.2
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0003.png": {
+      "frame": {
+        "x": 234,
+        "y": 630,
+        "w": 234,
+        "h": 211.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 234,
+        "h": 211.2
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0002.png": {
+      "frame": {
+        "x": 468.8,
+        "y": 626.4,
+        "w": 234,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 234,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0009.png": {
+      "frame": {
+        "x": 703.6,
+        "y": 0,
+        "w": 234,
+        "h": 211.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 234,
+        "h": 211.2
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0018.png": {
+      "frame": {
+        "x": 703.6,
+        "y": 211.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0011.png": {
+      "frame": {
+        "x": 703.2,
+        "y": 421.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0005.png": {
+      "frame": {
+        "x": 702.8,
+        "y": 631.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0004.png": {
+      "frame": {
+        "x": 0,
+        "y": 841.2,
+        "w": 233.2,
+        "h": 211.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 233.2,
+        "h": 211.2
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0019.png": {
+      "frame": {
+        "x": 468,
+        "y": 835.2,
+        "w": 233.2,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 233.2,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0009.png": {
+      "frame": {
+        "x": 233.2,
+        "y": 841.2,
+        "w": 200,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 8,
+        "w": 200,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0005.png": {
+      "frame": {
+        "x": 701.2,
+        "y": 841.2,
+        "w": 146.8,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 146.8,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0006.png": {
+      "frame": {
+        "x": 937.6,
+        "y": 0,
+        "w": 146.8,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 146.8,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0003.png": {
+      "frame": {
+        "x": 936.4,
+        "y": 631.2,
+        "w": 148,
+        "h": 191.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 0.4,
+        "w": 148,
+        "h": 191.2
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0008.png": {
+      "frame": {
+        "x": 848,
+        "y": 841.2,
+        "w": 190.4,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22.4,
+        "y": 4,
+        "w": 190.4,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0009.png": {
+      "frame": {
+        "x": 0,
+        "y": 1052.4,
+        "w": 188,
+        "h": 146.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18.8,
+        "y": 13.2,
+        "w": 188,
+        "h": 146.8
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0008.png": {
+      "frame": {
+        "x": 936.8,
+        "y": 421.2,
+        "w": 118,
+        "h": 186
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6,
+        "w": 118,
+        "h": 186
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0001.png": {
+      "frame": {
+        "x": 937.2,
+        "y": 211.2,
+        "w": 147.2,
+        "h": 183.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 8,
+        "w": 147.2,
+        "h": 183.2
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0009.png": {
+      "frame": {
+        "x": 848,
+        "y": 981.2,
+        "w": 105.2,
+        "h": 178.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 13.2,
+        "w": 105.2,
+        "h": 178.8
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0002.png": {
+      "frame": {
+        "x": 188,
+        "y": 1052.4,
+        "w": 176.8,
+        "h": 139.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 16.4,
+        "w": 176.8,
+        "h": 139.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0001.png": {
+      "frame": {
+        "x": 364.8,
+        "y": 1044,
+        "w": 176.8,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 13.2,
+        "w": 176.8,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0001.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 0,
+        "w": 172.8,
+        "h": 158.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.8,
+        "w": 172.8,
+        "h": 158.8
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0008.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 158.8,
+        "w": 172,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0005.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 292.8,
+        "w": 171.2,
+        "h": 149.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 16,
+        "w": 171.2,
+        "h": 149.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0005.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 442.4,
+        "w": 170.4,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 170.4,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0003.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 602.4,
+        "w": 170.4,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 0.4,
+        "w": 170.4,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0006.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 761.6,
+        "w": 170.4,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 170.4,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0003.png": {
+      "frame": {
+        "x": 541.6,
+        "y": 1044,
+        "w": 169.2,
+        "h": 152.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.6,
+        "y": 13.2,
+        "w": 169.2,
+        "h": 152.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0057.png": {
+      "frame": {
+        "x": 953.2,
+        "y": 981.2,
+        "w": 150.8,
+        "h": 169.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 0,
+        "w": 150.8,
+        "h": 169.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0005.png": {
+      "frame": {
+        "x": 0,
+        "y": 1199.2,
+        "w": 168.4,
+        "h": 150.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 4.8,
+        "w": 168.4,
+        "h": 150.4
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0013.png": {
+      "frame": {
+        "x": 188,
+        "y": 1191.6,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0009.png": {
+      "frame": {
+        "x": 356,
+        "y": 1191.6,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0011.png": {
+      "frame": {
+        "x": 710.8,
+        "y": 1160,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0001.png": {
+      "frame": {
+        "x": 878.8,
+        "y": 1160,
+        "w": 167.6,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.6,
+        "y": 10.4,
+        "w": 167.6,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0007.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1150.4,
+        "w": 167.6,
+        "h": 154.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 0.4,
+        "w": 167.6,
+        "h": 154.4
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0058.png": {
+      "frame": {
+        "x": 1104,
+        "y": 921.6,
+        "w": 150.8,
+        "h": 166.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 0,
+        "w": 150.8,
+        "h": 166.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0055.png": {
+      "frame": {
+        "x": 1257.2,
+        "y": 0,
+        "w": 143.6,
+        "h": 166.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22.8,
+        "y": 8,
+        "w": 143.6,
+        "h": 166.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0056.png": {
+      "frame": {
+        "x": 1256.4,
+        "y": 166.8,
+        "w": 143.6,
+        "h": 166.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22.8,
+        "y": 8,
+        "w": 143.6,
+        "h": 166.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0061.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0059.png": {
+      "frame": {
+        "x": 0,
+        "y": 1349.6,
+        "w": 150.8,
+        "h": 165.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.4,
+        "w": 150.8,
+        "h": 165.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0083.png": {
+      "frame": {
+        "x": 150.8,
+        "y": 1349.6,
+        "w": 146.4,
+        "h": 164.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.4,
+        "y": 1.6,
+        "w": 146.4,
+        "h": 164.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0016.png": {
+      "frame": {
+        "x": 297.2,
+        "y": 1346.8,
+        "w": 137.6,
+        "h": 162.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 2.8,
+        "w": 137.6,
+        "h": 162.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0017.png": {
+      "frame": {
+        "x": 1255.6,
+        "y": 333.6,
+        "w": 144,
+        "h": 162.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 2.8,
+        "w": 144,
+        "h": 162.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0035.png": {
+      "frame": {
+        "x": 434.8,
+        "y": 1346.8,
+        "w": 156,
+        "h": 162.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 7.2,
+        "w": 156,
+        "h": 162.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0085.png": {
+      "frame": {
+        "x": 1254.8,
+        "y": 496.4,
+        "w": 146,
+        "h": 162.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 3.2,
+        "w": 146,
+        "h": 162.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0019.png": {
+      "frame": {
+        "x": 1254.8,
+        "y": 658.8,
+        "w": 146,
+        "h": 162.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3.2,
+        "w": 146,
+        "h": 162.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0037.png": {
+      "frame": {
+        "x": 1254.8,
+        "y": 821.2,
+        "w": 133.6,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 8,
+        "w": 133.6,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0087.png": {
+      "frame": {
+        "x": 590.8,
+        "y": 1315.2,
+        "w": 146,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 4,
+        "w": 146,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0003.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1254,
+        "w": 161.6,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 19.6,
+        "w": 161.6,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0021.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1304.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0001.png": {
+      "frame": {
+        "x": 736.8,
+        "y": 1315.2,
+        "w": 160.4,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49.6,
+        "y": 0.4,
+        "w": 160.4,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0081.png": {
+      "frame": {
+        "x": 1400.8,
+        "y": 0,
+        "w": 158.4,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10.8,
+        "y": 5.6,
+        "w": 158.4,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0027.png": {
+      "frame": {
+        "x": 897.2,
+        "y": 1315.2,
+        "w": 146.4,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6.4,
+        "w": 146.4,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0029.png": {
+      "frame": {
+        "x": 1399.6,
+        "y": 333.6,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 6.4,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0031.png": {
+      "frame": {
+        "x": 1400,
+        "y": 166.8,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 6.4,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0033.png": {
+      "frame": {
+        "x": 1400.8,
+        "y": 492.8,
+        "w": 145.2,
+        "h": 158.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 6.8,
+        "w": 145.2,
+        "h": 158.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0006.png": {
+      "frame": {
+        "x": 1400.8,
+        "y": 651.6,
+        "w": 158,
+        "h": 139.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56.8,
+        "y": 0,
+        "w": 158,
+        "h": 139.2
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0005.png": {
+      "frame": {
+        "x": 1400.8,
+        "y": 790.8,
+        "w": 158,
+        "h": 139.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56.8,
+        "y": 0,
+        "w": 158,
+        "h": 139.2
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0003.png": {
+      "frame": {
+        "x": 1388.4,
+        "y": 930,
+        "w": 157.6,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56.4,
+        "y": 0.8,
+        "w": 157.6,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0008.png": {
+      "frame": {
+        "x": 1375.6,
+        "y": 1068.4,
+        "w": 157.2,
+        "h": 150
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12.4,
+        "y": 10,
+        "w": 157.2,
+        "h": 150
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0039.png": {
+      "frame": {
+        "x": 1375.6,
+        "y": 1218.4,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0045.png": {
+      "frame": {
+        "x": 0,
+        "y": 1514.8,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0047.png": {
+      "frame": {
+        "x": 134.8,
+        "y": 1514.8,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0049.png": {
+      "frame": {
+        "x": 269.6,
+        "y": 1514,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0051.png": {
+      "frame": {
+        "x": 404.4,
+        "y": 1509.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0053.png": {
+      "frame": {
+        "x": 539.2,
+        "y": 1509.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0041.png": {
+      "frame": {
+        "x": 736.8,
+        "y": 1453.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0043.png": {
+      "frame": {
+        "x": 871.6,
+        "y": 1474.4,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0001.png": {
+      "frame": {
+        "x": 524,
+        "y": 1196.4,
+        "w": 155.2,
+        "h": 116.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 16,
+        "w": 155.2,
+        "h": 116.4
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0003.png": {
+      "frame": {
+        "x": 1375.6,
+        "y": 1374.8,
+        "w": 155.2,
+        "h": 114.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 18,
+        "w": 155.2,
+        "h": 114.4
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0006.png": {
+      "frame": {
+        "x": 1192.4,
+        "y": 1390,
+        "w": 154.8,
+        "h": 113.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 18.4,
+        "w": 154.8,
+        "h": 113.6
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0005.png": {
+      "frame": {
+        "x": 1006.4,
+        "y": 1474.4,
+        "w": 154.8,
+        "h": 113.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 18.4,
+        "w": 154.8,
+        "h": 113.6
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0010.png": {
+      "frame": {
+        "x": 1161.2,
+        "y": 1503.6,
+        "w": 144,
+        "h": 133.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19.2,
+        "y": 30.4,
+        "w": 144,
+        "h": 133.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0014.png": {
+      "frame": {
+        "x": 1305.2,
+        "y": 1503.6,
+        "w": 143.6,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 31.6,
+        "w": 143.6,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0012.png": {
+      "frame": {
+        "x": 1559.2,
+        "y": 0,
+        "w": 143.6,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 31.6,
+        "w": 143.6,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0008.png": {
+      "frame": {
+        "x": 1559.2,
+        "y": 132,
+        "w": 143.6,
+        "h": 133.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18.8,
+        "y": 30,
+        "w": 143.6,
+        "h": 133.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0007.png": {
+      "frame": {
+        "x": 1558.8,
+        "y": 265.6,
+        "w": 142.8,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18.8,
+        "y": 29.6,
+        "w": 142.8,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0002.png": {
+      "frame": {
+        "x": 878.8,
+        "y": 1160,
+        "w": 167.6,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.6,
+        "y": 10.4,
+        "w": 167.6,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0004.png": {
+      "frame": {
+        "x": 541.6,
+        "y": 1044,
+        "w": 169.2,
+        "h": 152.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.6,
+        "y": 13.2,
+        "w": 169.2,
+        "h": 152.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0006.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 292.8,
+        "w": 171.2,
+        "h": 149.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 16,
+        "w": 171.2,
+        "h": 149.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0009.png": {
+      "frame": {
+        "x": 1559.2,
+        "y": 132,
+        "w": 143.6,
+        "h": 133.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18.8,
+        "y": 30,
+        "w": 143.6,
+        "h": 133.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0011.png": {
+      "frame": {
+        "x": 1161.2,
+        "y": 1503.6,
+        "w": 144,
+        "h": 133.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19.2,
+        "y": 30.4,
+        "w": 144,
+        "h": 133.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0013.png": {
+      "frame": {
+        "x": 1559.2,
+        "y": 0,
+        "w": 143.6,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 31.6,
+        "w": 143.6,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0015.png": {
+      "frame": {
+        "x": 1305.2,
+        "y": 1503.6,
+        "w": 143.6,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 31.6,
+        "w": 143.6,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0018.png": {
+      "frame": {
+        "x": 1255.6,
+        "y": 333.6,
+        "w": 144,
+        "h": 162.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 2.8,
+        "w": 144,
+        "h": 162.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0020.png": {
+      "frame": {
+        "x": 1254.8,
+        "y": 658.8,
+        "w": 146,
+        "h": 162.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3.2,
+        "w": 146,
+        "h": 162.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0022.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1304.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0023.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1304.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0024.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1304.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0025.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1304.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0026.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1304.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.8,
+        "w": 146,
+        "h": 160.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0028.png": {
+      "frame": {
+        "x": 897.2,
+        "y": 1315.2,
+        "w": 146.4,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6.4,
+        "w": 146.4,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0030.png": {
+      "frame": {
+        "x": 1399.6,
+        "y": 333.6,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 6.4,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0032.png": {
+      "frame": {
+        "x": 1400,
+        "y": 166.8,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 6.4,
+        "w": 145.6,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0034.png": {
+      "frame": {
+        "x": 1400.8,
+        "y": 492.8,
+        "w": 145.2,
+        "h": 158.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 6.8,
+        "w": 145.2,
+        "h": 158.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0036.png": {
+      "frame": {
+        "x": 434.8,
+        "y": 1346.8,
+        "w": 156,
+        "h": 162.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 7.2,
+        "w": 156,
+        "h": 162.8
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0038.png": {
+      "frame": {
+        "x": 1254.8,
+        "y": 821.2,
+        "w": 133.6,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 8,
+        "w": 133.6,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0040.png": {
+      "frame": {
+        "x": 1375.6,
+        "y": 1218.4,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0042.png": {
+      "frame": {
+        "x": 736.8,
+        "y": 1453.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0044.png": {
+      "frame": {
+        "x": 871.6,
+        "y": 1474.4,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0046.png": {
+      "frame": {
+        "x": 0,
+        "y": 1514.8,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0048.png": {
+      "frame": {
+        "x": 134.8,
+        "y": 1514.8,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0050.png": {
+      "frame": {
+        "x": 269.6,
+        "y": 1514,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0052.png": {
+      "frame": {
+        "x": 404.4,
+        "y": 1509.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0054.png": {
+      "frame": {
+        "x": 539.2,
+        "y": 1509.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26.4,
+        "y": 13.6,
+        "w": 134.8,
+        "h": 156.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0060.png": {
+      "frame": {
+        "x": 0,
+        "y": 1349.6,
+        "w": 150.8,
+        "h": 165.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.4,
+        "w": 150.8,
+        "h": 165.2
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0062.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0063.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0064.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0065.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0066.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0067.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0068.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0069.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0070.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0071.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0072.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0073.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0074.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0075.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0076.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0077.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0078.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0079.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0080.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1088.4,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.6,
+        "y": 2.8,
+        "w": 150.8,
+        "h": 165.6
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0082.png": {
+      "frame": {
+        "x": 1400.8,
+        "y": 0,
+        "w": 158.4,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10.8,
+        "y": 5.6,
+        "w": 158.4,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0084.png": {
+      "frame": {
+        "x": 150.8,
+        "y": 1349.6,
+        "w": 146.4,
+        "h": 164.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.4,
+        "y": 1.6,
+        "w": 146.4,
+        "h": 164.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0086.png": {
+      "frame": {
+        "x": 1254.8,
+        "y": 496.4,
+        "w": 146,
+        "h": 162.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 3.2,
+        "w": 146,
+        "h": 162.4
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0088.png": {
+      "frame": {
+        "x": 590.8,
+        "y": 1315.2,
+        "w": 146,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 4,
+        "w": 146,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0089.png": {
+      "frame": {
+        "x": 590.8,
+        "y": 1315.2,
+        "w": 146,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 4,
+        "w": 146,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0090.png": {
+      "frame": {
+        "x": 590.8,
+        "y": 1315.2,
+        "w": 146,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 4,
+        "w": 146,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0091.png": {
+      "frame": {
+        "x": 590.8,
+        "y": 1315.2,
+        "w": 146,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 4,
+        "w": 146,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "CELPHONE0092.png": {
+      "frame": {
+        "x": 590.8,
+        "y": 1315.2,
+        "w": 146,
+        "h": 162
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 4,
+        "w": 146,
+        "h": 162
+      },
+      "sourceSize": {
+        "w": 182.4,
+        "h": 174.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0002.png": {
+      "frame": {
+        "x": 524,
+        "y": 1196.4,
+        "w": 155.2,
+        "h": 116.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 16,
+        "w": 155.2,
+        "h": 116.4
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0004.png": {
+      "frame": {
+        "x": 1375.6,
+        "y": 1374.8,
+        "w": 155.2,
+        "h": 114.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 18,
+        "w": 155.2,
+        "h": 114.4
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER DOWN0007.png": {
+      "frame": {
+        "x": 1192.4,
+        "y": 1390,
+        "w": 154.8,
+        "h": 113.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 18.4,
+        "w": 154.8,
+        "h": 113.6
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0004.png": {
+      "frame": {
+        "x": 1214,
+        "y": 1254,
+        "w": 161.6,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 19.6,
+        "w": 161.6,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0006.png": {
+      "frame": {
+        "x": 0,
+        "y": 1199.2,
+        "w": 168.4,
+        "h": 150.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 4.8,
+        "w": 168.4,
+        "h": 150.4
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0008.png": {
+      "frame": {
+        "x": 1046.4,
+        "y": 1150.4,
+        "w": 167.6,
+        "h": 154.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 0.4,
+        "w": 167.6,
+        "h": 154.4
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0010.png": {
+      "frame": {
+        "x": 356,
+        "y": 1191.6,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0012.png": {
+      "frame": {
+        "x": 710.8,
+        "y": 1160,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0014.png": {
+      "frame": {
+        "x": 188,
+        "y": 1191.6,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0015.png": {
+      "frame": {
+        "x": 188,
+        "y": 1191.6,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER IDLE0016.png": {
+      "frame": {
+        "x": 188,
+        "y": 1191.6,
+        "w": 168,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 168,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 176.8,
+        "h": 155.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0002.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 0,
+        "w": 172.8,
+        "h": 158.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.8,
+        "w": 172.8,
+        "h": 158.8
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0004.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 602.4,
+        "w": 170.4,
+        "h": 159.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 0.4,
+        "w": 170.4,
+        "h": 159.2
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER LEFT0007.png": {
+      "frame": {
+        "x": 1084.4,
+        "y": 761.6,
+        "w": 170.4,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 170.4,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 206.8,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0002.png": {
+      "frame": {
+        "x": 736.8,
+        "y": 1315.2,
+        "w": 160.4,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49.6,
+        "y": 0.4,
+        "w": 160.4,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0004.png": {
+      "frame": {
+        "x": 1388.4,
+        "y": 930,
+        "w": 157.6,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56.4,
+        "y": 0.8,
+        "w": 157.6,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER RIGHT0007.png": {
+      "frame": {
+        "x": 1400.8,
+        "y": 651.6,
+        "w": 158,
+        "h": 139.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56.8,
+        "y": 0,
+        "w": 158,
+        "h": 139.2
+      },
+      "sourceSize": {
+        "w": 214.8,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0002.png": {
+      "frame": {
+        "x": 937.2,
+        "y": 211.2,
+        "w": 147.2,
+        "h": 183.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 8,
+        "w": 147.2,
+        "h": 183.2
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0004.png": {
+      "frame": {
+        "x": 936.4,
+        "y": 631.2,
+        "w": 148,
+        "h": 191.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 0.4,
+        "w": 148,
+        "h": 191.2
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER UP0007.png": {
+      "frame": {
+        "x": 937.6,
+        "y": 0,
+        "w": 146.8,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 146.8,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 151.2,
+        "h": 192
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0010.png": {
+      "frame": {
+        "x": 703.6,
+        "y": 0,
+        "w": 234,
+        "h": 211.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 234,
+        "h": 211.2
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0012.png": {
+      "frame": {
+        "x": 703.2,
+        "y": 421.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 233.6,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker angry0014.png": {
+      "frame": {
+        "x": 0,
+        "y": 421.2,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 208.8
+      },
+      "sourceSize": {
+        "w": 234.8,
+        "h": 211.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "LEAKER 1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1703,
+      "h": 1671
+    },
+    "scale": 0.8
+  }
+}

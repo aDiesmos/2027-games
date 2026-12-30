@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Weed-Mickey.png"><SubTexture name="Weed-Mickey idle0000" x="0" y="0" width="191.75" height="199.75" frameX="0" frameY="0" frameWidth="191.75" frameHeight="199.75" />
+<SubTexture name="Weed-Mickey idle0001" x="191.75" y="0" width="191.75" height="199.75" frameX="0" frameY="0" frameWidth="191.75" frameHeight="199.75" />
+<SubTexture name="Weed-Mickey idle0002" x="383.5" y="0" width="191.75" height="199.75" frameX="0" frameY="0" frameWidth="191.75" frameHeight="199.75" />
+<SubTexture name="Weed-Mickey idle0003" x="575.25" y="0" width="191.75" height="199.75" frameX="0" frameY="0" frameWidth="191.75" frameHeight="199.75" />
+<SubTexture name="Weed-Mickey idle0004" x="0" y="199.75" width="191.75" height="199.75" frameX="0" frameY="0" frameWidth="191.75" frameHeight="199.75" />
+<SubTexture name="Weed-Mickey idle0005" x="191.75" y="199.75" width="191.75" height="199.75" frameX="0" frameY="0" frameWidth="191.75" frameHeight="199.75" />
+<SubTexture name="Weed-Mickey left0000" x="383.5" y="199.75" width="171.75" height="183.25" frameX="0" frameY="0" frameWidth="171.75" frameHeight="183.25" />
+<SubTexture name="Weed-Mickey left0001" x="555.25" y="199.75" width="171.75" height="183.25" frameX="0" frameY="0" frameWidth="171.75" frameHeight="183.25" />
+<SubTexture name="Weed-Mickey left0002" x="0" y="399.5" width="171.75" height="183.25" frameX="0" frameY="0" frameWidth="171.75" frameHeight="183.25" />
+<SubTexture name="Weed-Mickey right0000" x="171.75" y="399.5" width="217.5" height="195.25" frameX="0" frameY="0" frameWidth="217.5" frameHeight="195.25" />
+<SubTexture name="Weed-Mickey right0001" x="389.25" y="399.5" width="217.5" height="195.25" frameX="0" frameY="0" frameWidth="217.5" frameHeight="195.25" />
+<SubTexture name="Weed-Mickey right0002" x="606.75" y="399.5" width="217.5" height="195.25" frameX="0" frameY="0" frameWidth="217.5" frameHeight="195.25" />
+<SubTexture name="Weed-Mickey up0000" x="0" y="594.75" width="160.5" height="199.5" frameX="0" frameY="0" frameWidth="160.5" frameHeight="199.5" />
+<SubTexture name="Weed-Mickey up0001" x="160.5" y="594.75" width="160.5" height="199.5" frameX="0" frameY="0" frameWidth="160.5" frameHeight="199.5" />
+<SubTexture name="Weed-Mickey up0002" x="321" y="594.75" width="160.5" height="199.5" frameX="0" frameY="0" frameWidth="160.5" frameHeight="199.5" />
+<SubTexture name="Weed-Mickey down0000" x="481.5" y="594.75" width="168" height="168" frameX="0" frameY="0" frameWidth="168" frameHeight="168" />
+<SubTexture name="Weed-Mickey down0001" x="0" y="794.25" width="168" height="168" frameX="0" frameY="0" frameWidth="168" frameHeight="168" />
+<SubTexture name="Weed-Mickey down0002" x="168" y="794.25" width="168" height="168" frameX="0" frameY="0" frameWidth="168" frameHeight="168" />
+</TextureAtlas>

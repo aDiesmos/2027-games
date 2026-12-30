@@ -1,0 +1,3303 @@
+{
+  "frames": {
+    "SATAN APARICION0002": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 179.4,
+        "h": 93.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 44.2,
+        "y": 123.2,
+        "w": 179.4,
+        "h": 93.2
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0001": {
+      "frame": {
+        "x": 185.4,
+        "y": 2,
+        "w": 308,
+        "h": 133.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.8,
+        "y": 7,
+        "w": 308,
+        "h": 133.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0003": {
+      "frame": {
+        "x": 497.4,
+        "y": 2,
+        "w": 161,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 85,
+        "w": 161,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0003": {
+      "frame": {
+        "x": 662.4,
+        "y": 2,
+        "w": 310,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 1.8,
+        "w": 310,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0005": {
+      "frame": {
+        "x": 976.4,
+        "y": 2,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0004": {
+      "frame": {
+        "x": 1291.2,
+        "y": 2,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 56.8,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0012": {
+      "frame": {
+        "x": 1568.6,
+        "y": 2,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 56.8,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0019": {
+      "frame": {
+        "x": 2,
+        "y": 139.8,
+        "w": 274.6,
+        "h": 151.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 7.8,
+        "w": 274.6,
+        "h": 151.6
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0007": {
+      "frame": {
+        "x": 280.6,
+        "y": 145,
+        "w": 274.6,
+        "h": 152.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 7.2,
+        "w": 274.6,
+        "h": 152.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0008": {
+      "frame": {
+        "x": 559.2,
+        "y": 145,
+        "w": 274.6,
+        "h": 152.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 6.8,
+        "w": 274.6,
+        "h": 152.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0020": {
+      "frame": {
+        "x": 837.8,
+        "y": 145.8,
+        "w": 274.6,
+        "h": 152.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 6.8,
+        "w": 274.6,
+        "h": 152.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0001": {
+      "frame": {
+        "x": 1116.4,
+        "y": 150.8,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 6.8,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0002": {
+      "frame": {
+        "x": 1395,
+        "y": 150.8,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 6.4,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0013": {
+      "frame": {
+        "x": 1673.6,
+        "y": 150.8,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 6.8,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0014": {
+      "frame": {
+        "x": 2,
+        "y": 295.4,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 6.4,
+        "w": 274.6,
+        "h": 152.6
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0001": {
+      "frame": {
+        "x": 280.6,
+        "y": 301.2,
+        "w": 280.6,
+        "h": 152.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 8.8,
+        "w": 280.6,
+        "h": 152.8
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0015": {
+      "frame": {
+        "x": 565.2,
+        "y": 302,
+        "w": 274.6,
+        "h": 153.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 5.6,
+        "w": 274.6,
+        "h": 153.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0003": {
+      "frame": {
+        "x": 843.8,
+        "y": 302,
+        "w": 266.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.2,
+        "y": 7.4,
+        "w": 266.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0021": {
+      "frame": {
+        "x": 1114.4,
+        "y": 307.4,
+        "w": 274.6,
+        "h": 153.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 5.6,
+        "w": 274.6,
+        "h": 153.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0003": {
+      "frame": {
+        "x": 1393,
+        "y": 307.4,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 5,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0009": {
+      "frame": {
+        "x": 1671.6,
+        "y": 307.4,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 5,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0005": {
+      "frame": {
+        "x": 2,
+        "y": 452,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 4.6,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0011": {
+      "frame": {
+        "x": 280.6,
+        "y": 458,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 4.6,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0017": {
+      "frame": {
+        "x": 559.2,
+        "y": 459.2,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 4.6,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0005": {
+      "frame": {
+        "x": 837.8,
+        "y": 460.2,
+        "w": 261.8,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9.6,
+        "y": 4.6,
+        "w": 261.8,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0006": {
+      "frame": {
+        "x": 1103.6,
+        "y": 464.6,
+        "w": 258,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.4,
+        "y": 4.6,
+        "w": 258,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0022": {
+      "frame": {
+        "x": 1365.6,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1.6,
+        "w": 274.6,
+        "h": 157.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0024": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0007": {
+      "frame": {
+        "x": 2,
+        "y": 610.2,
+        "w": 253.4,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.8,
+        "y": 1.6,
+        "w": 253.4,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0009": {
+      "frame": {
+        "x": 259.4,
+        "y": 616.2,
+        "w": 251.6,
+        "h": 160.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14.6,
+        "y": 1,
+        "w": 251.6,
+        "h": 160.6
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0011": {
+      "frame": {
+        "x": 515,
+        "y": 617.4,
+        "w": 252.6,
+        "h": 160.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14.2,
+        "y": 1,
+        "w": 252.6,
+        "h": 160.6
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0013": {
+      "frame": {
+        "x": 771.6,
+        "y": 621.2,
+        "w": 253.4,
+        "h": 160.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.8,
+        "y": 1,
+        "w": 253.4,
+        "h": 160.6
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0012": {
+      "frame": {
+        "x": 1029,
+        "y": 625.6,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 47.4,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0004": {
+      "frame": {
+        "x": 1295.6,
+        "y": 626.4,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 47.4,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0014": {
+      "frame": {
+        "x": 1562.2,
+        "y": 627,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 45.4,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0003": {
+      "frame": {
+        "x": 2,
+        "y": 774.2,
+        "w": 234.4,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0001": {
+      "frame": {
+        "x": 240.4,
+        "y": 780.8,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 45.4,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0005": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0005": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0003": {
+      "frame": {
+        "x": 1007.4,
+        "y": 796.2,
+        "w": 258.6,
+        "h": 175
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 258.6,
+        "h": 175
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0001": {
+      "frame": {
+        "x": 1270,
+        "y": 797,
+        "w": 261.4,
+        "h": 175.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 0.8,
+        "w": 261.4,
+        "h": 175.2
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0001": {
+      "frame": {
+        "x": 1535.4,
+        "y": 799.6,
+        "w": 229.6,
+        "h": 175.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 1.6,
+        "w": 229.6,
+        "h": 175.2
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0010": {
+      "frame": {
+        "x": 2,
+        "y": 953.4,
+        "w": 238.8,
+        "h": 179
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.8,
+        "y": 22.6,
+        "w": 238.8,
+        "h": 179
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0006": {
+      "frame": {
+        "x": 244.8,
+        "y": 953.4,
+        "w": 238.8,
+        "h": 179
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.8,
+        "y": 22.6,
+        "w": 238.8,
+        "h": 179
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0003": {
+      "frame": {
+        "x": 487.6,
+        "y": 960.4,
+        "w": 253.8,
+        "h": 184.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 4.6,
+        "w": 253.8,
+        "h": 184.4
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0005": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0001": {
+      "frame": {
+        "x": 1004.2,
+        "y": 975.2,
+        "w": 247,
+        "h": 187.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.2,
+        "y": 1.4,
+        "w": 247,
+        "h": 187.6
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0010": {
+      "frame": {
+        "x": 1255.2,
+        "y": 976.2,
+        "w": 271.6,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 2.6,
+        "w": 271.6,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0006": {
+      "frame": {
+        "x": 1530.8,
+        "y": 978.8,
+        "w": 271.6,
+        "h": 199.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 2.6,
+        "w": 271.6,
+        "h": 199.2
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0008": {
+      "frame": {
+        "x": 2,
+        "y": 1136.4,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.8,
+        "y": 0.2,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0008": {
+      "frame": {
+        "x": 278.2,
+        "y": 1148.8,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.8,
+        "y": 0.2,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0004": {
+      "frame": {
+        "x": 1393,
+        "y": 307.4,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 5,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0006": {
+      "frame": {
+        "x": 2,
+        "y": 452,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 4.6,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0010": {
+      "frame": {
+        "x": 1671.6,
+        "y": 307.4,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 5,
+        "w": 274.6,
+        "h": 153.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0012": {
+      "frame": {
+        "x": 280.6,
+        "y": 458,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 4.6,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0016": {
+      "frame": {
+        "x": 565.2,
+        "y": 302,
+        "w": 274.6,
+        "h": 153.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 5.6,
+        "w": 274.6,
+        "h": 153.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0018": {
+      "frame": {
+        "x": 559.2,
+        "y": 459.2,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 4.6,
+        "w": 274.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0023": {
+      "frame": {
+        "x": 1365.6,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1.6,
+        "w": 274.6,
+        "h": 157.2
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0025": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0026": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0027": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0028": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0029": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0030": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0031": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0032": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0033": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0034": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0035": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0036": {
+      "frame": {
+        "x": 1644.2,
+        "y": 465.2,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 274.6,
+        "h": 157.8
+      },
+      "sourceSize": {
+        "w": 275.8,
+        "h": 160.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0015": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 179.4,
+        "h": 93.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 44.2,
+        "y": 123.2,
+        "w": 179.4,
+        "h": 93.2
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0014": {
+      "frame": {
+        "x": 497.4,
+        "y": 2,
+        "w": 161,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 85,
+        "w": 161,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0005": {
+      "frame": {
+        "x": 1291.2,
+        "y": 2,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 56.8,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0007": {
+      "frame": {
+        "x": 1530.8,
+        "y": 978.8,
+        "w": 271.6,
+        "h": 199.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 2.6,
+        "w": 271.6,
+        "h": 199.2
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0009": {
+      "frame": {
+        "x": 2,
+        "y": 1136.4,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.8,
+        "y": 0.2,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0011": {
+      "frame": {
+        "x": 2,
+        "y": 953.4,
+        "w": 238.8,
+        "h": 179
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.8,
+        "y": 22.6,
+        "w": 238.8,
+        "h": 179
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0013": {
+      "frame": {
+        "x": 1029,
+        "y": 625.6,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 47.4,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0015": {
+      "frame": {
+        "x": 1562.2,
+        "y": 627,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 45.4,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN APARICION0016": {
+      "frame": {
+        "x": 1562.2,
+        "y": 627,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 45.4,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0002": {
+      "frame": {
+        "x": 240.4,
+        "y": 780.8,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 45.4,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0003": {
+      "frame": {
+        "x": 240.4,
+        "y": 780.8,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 45.4,
+        "w": 262.6,
+        "h": 168.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0005": {
+      "frame": {
+        "x": 1295.6,
+        "y": 626.4,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 47.4,
+        "w": 262.6,
+        "h": 166.6
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0007": {
+      "frame": {
+        "x": 244.8,
+        "y": 953.4,
+        "w": 238.8,
+        "h": 179
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.8,
+        "y": 22.6,
+        "w": 238.8,
+        "h": 179
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0009": {
+      "frame": {
+        "x": 278.2,
+        "y": 1148.8,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.8,
+        "y": 0.2,
+        "w": 272.2,
+        "h": 201.4
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0011": {
+      "frame": {
+        "x": 1255.2,
+        "y": 976.2,
+        "w": 271.6,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 2.6,
+        "w": 271.6,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DISAPAIR0013": {
+      "frame": {
+        "x": 1568.6,
+        "y": 2,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 56.8,
+        "w": 273.4,
+        "h": 144.8
+      },
+      "sourceSize": {
+        "w": 277,
+        "h": 225.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0002": {
+      "frame": {
+        "x": 185.4,
+        "y": 2,
+        "w": 308,
+        "h": 133.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.8,
+        "y": 7,
+        "w": 308,
+        "h": 133.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0004": {
+      "frame": {
+        "x": 662.4,
+        "y": 2,
+        "w": 310,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 1.8,
+        "w": 310,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0006": {
+      "frame": {
+        "x": 976.4,
+        "y": 2,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0007": {
+      "frame": {
+        "x": 976.4,
+        "y": 2,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0008": {
+      "frame": {
+        "x": 976.4,
+        "y": 2,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0009": {
+      "frame": {
+        "x": 976.4,
+        "y": 2,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN DOWN0010": {
+      "frame": {
+        "x": 976.4,
+        "y": 2,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 1,
+        "w": 310.8,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 312.2,
+        "h": 142
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0002": {
+      "frame": {
+        "x": 280.6,
+        "y": 301.2,
+        "w": 280.6,
+        "h": 152.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 8.8,
+        "w": 280.6,
+        "h": 152.8
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0004": {
+      "frame": {
+        "x": 843.8,
+        "y": 302,
+        "w": 266.6,
+        "h": 154.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.2,
+        "y": 7.4,
+        "w": 266.6,
+        "h": 154.2
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0008": {
+      "frame": {
+        "x": 2,
+        "y": 610.2,
+        "w": 253.4,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.8,
+        "y": 1.6,
+        "w": 253.4,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0010": {
+      "frame": {
+        "x": 259.4,
+        "y": 616.2,
+        "w": 251.6,
+        "h": 160.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14.6,
+        "y": 1,
+        "w": 251.6,
+        "h": 160.6
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0012": {
+      "frame": {
+        "x": 515,
+        "y": 617.4,
+        "w": 252.6,
+        "h": 160.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14.2,
+        "y": 1,
+        "w": 252.6,
+        "h": 160.6
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0014": {
+      "frame": {
+        "x": 771.6,
+        "y": 621.2,
+        "w": 253.4,
+        "h": 160.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.8,
+        "y": 1,
+        "w": 253.4,
+        "h": 160.6
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN IDLE0015": {
+      "frame": {
+        "x": 771.6,
+        "y": 621.2,
+        "w": 253.4,
+        "h": 160.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.8,
+        "y": 1,
+        "w": 253.4,
+        "h": 160.6
+      },
+      "sourceSize": {
+        "w": 281.8,
+        "h": 162.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0002": {
+      "frame": {
+        "x": 1270,
+        "y": 797,
+        "w": 261.4,
+        "h": 175.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 0.8,
+        "w": 261.4,
+        "h": 175.2
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0004": {
+      "frame": {
+        "x": 1007.4,
+        "y": 796.2,
+        "w": 258.6,
+        "h": 175
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 258.6,
+        "h": 175
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0006": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0007": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0008": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0009": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0010": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0011": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0012": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0013": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0014": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0015": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN LEFT0016": {
+      "frame": {
+        "x": 746,
+        "y": 785.8,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 1.4,
+        "w": 257.4,
+        "h": 174.6
+      },
+      "sourceSize": {
+        "w": 262.8,
+        "h": 177.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0002": {
+      "frame": {
+        "x": 1535.4,
+        "y": 799.6,
+        "w": 229.6,
+        "h": 175.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 1.6,
+        "w": 229.6,
+        "h": 175.2
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0004": {
+      "frame": {
+        "x": 2,
+        "y": 774.2,
+        "w": 234.4,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 2.4,
+        "w": 234.4,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0006": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0007": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0008": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0009": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0010": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0011": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0012": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0013": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0014": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN RIGHT0015": {
+      "frame": {
+        "x": 507,
+        "y": 782,
+        "w": 235,
+        "h": 174.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 2.4,
+        "w": 235,
+        "h": 174.4
+      },
+      "sourceSize": {
+        "w": 236.2,
+        "h": 178
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0002": {
+      "frame": {
+        "x": 1004.2,
+        "y": 975.2,
+        "w": 247,
+        "h": 187.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.2,
+        "y": 1.4,
+        "w": 247,
+        "h": 187.6
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0004": {
+      "frame": {
+        "x": 487.6,
+        "y": 960.4,
+        "w": 253.8,
+        "h": 184.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 4.6,
+        "w": 253.8,
+        "h": 184.4
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0006": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0007": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0008": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0009": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0010": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0011": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0012": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0013": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0014": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN UP0015": {
+      "frame": {
+        "x": 745.4,
+        "y": 964.4,
+        "w": 254.8,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6,
+        "w": 254.8,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 256.2,
+        "h": 190.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "SATAN ASSETS.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1950.25,
+      "h": 1352.25
+    },
+    "scale": 0.8
+  }
+}

@@ -1,0 +1,1647 @@
+{
+  "frames": {
+    "Hit Mouse0010": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 528,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 33.2,
+        "w": 528,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0009": {
+      "frame": {
+        "x": 4,
+        "y": 304.4,
+        "w": 402,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 33.2,
+        "w": 402,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0005": {
+      "frame": {
+        "x": 540,
+        "y": 4,
+        "w": 370,
+        "h": 330.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 370,
+        "h": 330.8
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0003": {
+      "frame": {
+        "x": 4,
+        "y": 604.8,
+        "w": 368,
+        "h": 332
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 368,
+        "h": 332
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0001": {
+      "frame": {
+        "x": 414,
+        "y": 342.8,
+        "w": 360.8,
+        "h": 333.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 0,
+        "w": 360.8,
+        "h": 333.2
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0007": {
+      "frame": {
+        "x": 918,
+        "y": 4,
+        "w": 274.4,
+        "h": 350.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12.4,
+        "y": 0,
+        "w": 274.4,
+        "h": 350.4
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0005": {
+      "frame": {
+        "x": 782.8,
+        "y": 362.4,
+        "w": 329.6,
+        "h": 343.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7.2,
+        "w": 329.6,
+        "h": 343.2
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0001": {
+      "frame": {
+        "x": 4,
+        "y": 944.8,
+        "w": 330.8,
+        "h": 342
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8.4,
+        "w": 330.8,
+        "h": 342
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0003": {
+      "frame": {
+        "x": 342.8,
+        "y": 944.8,
+        "w": 330.8,
+        "h": 340.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 9.6,
+        "w": 330.8,
+        "h": 340.8
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0007": {
+      "frame": {
+        "x": 681.6,
+        "y": 713.6,
+        "w": 266.4,
+        "h": 339.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 14,
+        "w": 266.4,
+        "h": 339.2
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0007": {
+      "frame": {
+        "x": 1200.4,
+        "y": 4,
+        "w": 286.8,
+        "h": 339.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30.4,
+        "y": 0,
+        "w": 286.8,
+        "h": 339.2
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0005": {
+      "frame": {
+        "x": 1200.4,
+        "y": 351.2,
+        "w": 266,
+        "h": 338
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 13.6,
+        "w": 266,
+        "h": 338
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0005": {
+      "frame": {
+        "x": 1120.4,
+        "y": 697.2,
+        "w": 296.4,
+        "h": 336.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 296.4,
+        "h": 336.8
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0003": {
+      "frame": {
+        "x": 4,
+        "y": 1294.8,
+        "w": 282.8,
+        "h": 335.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 3.2,
+        "w": 282.8,
+        "h": 335.6
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0001": {
+      "frame": {
+        "x": 294.8,
+        "y": 1294.8,
+        "w": 274.8,
+        "h": 335.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 3.6,
+        "w": 274.8,
+        "h": 335.2
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0008": {
+      "frame": {
+        "x": 577.6,
+        "y": 1293.6,
+        "w": 253.6,
+        "h": 334.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 15.6,
+        "w": 253.6,
+        "h": 334.8
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0008": {
+      "frame": {
+        "x": 956,
+        "y": 1042,
+        "w": 297.2,
+        "h": 332.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9.2,
+        "y": 3.6,
+        "w": 297.2,
+        "h": 332.4
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0008": {
+      "frame": {
+        "x": 1495.2,
+        "y": 4,
+        "w": 263.6,
+        "h": 330.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42.8,
+        "y": 8.8,
+        "w": 263.6,
+        "h": 330.4
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0007": {
+      "frame": {
+        "x": 1424.8,
+        "y": 697.2,
+        "w": 328.4,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.4,
+        "y": 3.6,
+        "w": 328.4,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0008": {
+      "frame": {
+        "x": 1474.4,
+        "y": 351.2,
+        "w": 224.8,
+        "h": 325.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.2,
+        "y": 0.4,
+        "w": 224.8,
+        "h": 325.2
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0006": {
+      "frame": {
+        "x": 1424.8,
+        "y": 1035.2,
+        "w": 220,
+        "h": 322
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 3.2,
+        "w": 220,
+        "h": 322
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0003": {
+      "frame": {
+        "x": 4,
+        "y": 1638.4,
+        "w": 267.6,
+        "h": 321.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 8.8,
+        "w": 267.6,
+        "h": 321.6
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0004": {
+      "frame": {
+        "x": 279.6,
+        "y": 1638.4,
+        "w": 217.6,
+        "h": 320.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.2,
+        "y": 4.4,
+        "w": 217.6,
+        "h": 320.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0003": {
+      "frame": {
+        "x": 505.2,
+        "y": 1638,
+        "w": 234.8,
+        "h": 320.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.2,
+        "y": 4.4,
+        "w": 234.8,
+        "h": 320.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0014": {
+      "frame": {
+        "x": 748,
+        "y": 1636.4,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0.4,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0001": {
+      "frame": {
+        "x": 1261.2,
+        "y": 1365.2,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 8.8,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0013": {
+      "frame": {
+        "x": 1766.8,
+        "y": 4,
+        "w": 293.2,
+        "h": 316.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 1.2,
+        "w": 293.2,
+        "h": 316.4
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0011": {
+      "frame": {
+        "x": 1766.8,
+        "y": 328.4,
+        "w": 293.2,
+        "h": 315.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 2,
+        "w": 293.2,
+        "h": 315.6
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0009": {
+      "frame": {
+        "x": 1761.2,
+        "y": 652,
+        "w": 266.4,
+        "h": 315.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 14,
+        "w": 266.4,
+        "h": 315.2
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0001": {
+      "frame": {
+        "x": 1761.2,
+        "y": 975.2,
+        "w": 264.8,
+        "h": 312.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 5.2,
+        "w": 264.8,
+        "h": 312.4
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0005": {
+      "frame": {
+        "x": 1041.6,
+        "y": 1690.4,
+        "w": 294,
+        "h": 261.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 29.6,
+        "w": 294,
+        "h": 261.6
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0015": {
+      "frame": {
+        "x": 1652.8,
+        "y": 1295.6,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 32.8,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0013": {
+      "frame": {
+        "x": 1554.8,
+        "y": 1596.4,
+        "w": 284.4,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 33.2,
+        "w": 284.4,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0011": {
+      "frame": {
+        "x": 4,
+        "y": 1968,
+        "w": 289.2,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 33.2,
+        "w": 289.2,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0008": {
+      "frame": {
+        "x": 301.2,
+        "y": 1967.2,
+        "w": 226.4,
+        "h": 291.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 38.8,
+        "y": 0,
+        "w": 226.4,
+        "h": 291.2
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0003": {
+      "frame": {
+        "x": 535.6,
+        "y": 1966.8,
+        "w": 287.2,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 24,
+        "w": 287.2,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0001": {
+      "frame": {
+        "x": 830.8,
+        "y": 1961.6,
+        "w": 276.8,
+        "h": 272.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9.2,
+        "y": 18.4,
+        "w": 276.8,
+        "h": 272.8
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0007": {
+      "frame": {
+        "x": 1115.6,
+        "y": 1960,
+        "w": 263.6,
+        "h": 272.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14.8,
+        "y": 18.4,
+        "w": 263.6,
+        "h": 272.8
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0002": {
+      "frame": {
+        "x": 1261.2,
+        "y": 1365.2,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 8.8,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0005": {
+      "frame": {
+        "x": 279.6,
+        "y": 1638.4,
+        "w": 217.6,
+        "h": 320.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.2,
+        "y": 4.4,
+        "w": 217.6,
+        "h": 320.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0007": {
+      "frame": {
+        "x": 1424.8,
+        "y": 1035.2,
+        "w": 220,
+        "h": 322
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 3.2,
+        "w": 220,
+        "h": 322
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0012": {
+      "frame": {
+        "x": 4,
+        "y": 1968,
+        "w": 289.2,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 33.2,
+        "w": 289.2,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0014": {
+      "frame": {
+        "x": 1554.8,
+        "y": 1596.4,
+        "w": 284.4,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 33.2,
+        "w": 284.4,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0016": {
+      "frame": {
+        "x": 1652.8,
+        "y": 1295.6,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 32.8,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0017": {
+      "frame": {
+        "x": 1652.8,
+        "y": 1295.6,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 32.8,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0018": {
+      "frame": {
+        "x": 1652.8,
+        "y": 1295.6,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 32.8,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0019": {
+      "frame": {
+        "x": 1652.8,
+        "y": 1295.6,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 32.8,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0020": {
+      "frame": {
+        "x": 1652.8,
+        "y": 1295.6,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 32.8,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Hit Mouse0021": {
+      "frame": {
+        "x": 1652.8,
+        "y": 1295.6,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 32.8,
+        "w": 286.4,
+        "h": 292.8
+      },
+      "sourceSize": {
+        "w": 536,
+        "h": 327.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0002": {
+      "frame": {
+        "x": 830.8,
+        "y": 1961.6,
+        "w": 276.8,
+        "h": 272.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9.2,
+        "y": 18.4,
+        "w": 276.8,
+        "h": 272.8
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0004": {
+      "frame": {
+        "x": 535.6,
+        "y": 1966.8,
+        "w": 287.2,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 24,
+        "w": 287.2,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Down0006": {
+      "frame": {
+        "x": 1041.6,
+        "y": 1690.4,
+        "w": 294,
+        "h": 261.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 29.6,
+        "w": 294,
+        "h": 261.6
+      },
+      "sourceSize": {
+        "w": 295.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0002": {
+      "frame": {
+        "x": 1761.2,
+        "y": 975.2,
+        "w": 264.8,
+        "h": 312.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 5.2,
+        "w": 264.8,
+        "h": 312.4
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0004": {
+      "frame": {
+        "x": 4,
+        "y": 1638.4,
+        "w": 267.6,
+        "h": 321.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 8.8,
+        "w": 267.6,
+        "h": 321.6
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0006": {
+      "frame": {
+        "x": 1200.4,
+        "y": 351.2,
+        "w": 266,
+        "h": 338
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 13.6,
+        "w": 266,
+        "h": 338
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0008": {
+      "frame": {
+        "x": 681.6,
+        "y": 713.6,
+        "w": 266.4,
+        "h": 339.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 14,
+        "w": 266.4,
+        "h": 339.2
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0010": {
+      "frame": {
+        "x": 1761.2,
+        "y": 652,
+        "w": 266.4,
+        "h": 315.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 14,
+        "w": 266.4,
+        "h": 315.2
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0012": {
+      "frame": {
+        "x": 1766.8,
+        "y": 328.4,
+        "w": 293.2,
+        "h": 315.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 2,
+        "w": 293.2,
+        "h": 315.6
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Idle0015": {
+      "frame": {
+        "x": 748,
+        "y": 1636.4,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0.4,
+        "w": 285.6,
+        "h": 317.2
+      },
+      "sourceSize": {
+        "w": 298.8,
+        "h": 355.6
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0002": {
+      "frame": {
+        "x": 294.8,
+        "y": 1294.8,
+        "w": 274.8,
+        "h": 335.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 3.6,
+        "w": 274.8,
+        "h": 335.2
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0004": {
+      "frame": {
+        "x": 4,
+        "y": 1294.8,
+        "w": 282.8,
+        "h": 335.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 3.2,
+        "w": 282.8,
+        "h": 335.6
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Left0006": {
+      "frame": {
+        "x": 1120.4,
+        "y": 697.2,
+        "w": 296.4,
+        "h": 336.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 296.4,
+        "h": 336.8
+      },
+      "sourceSize": {
+        "w": 319.2,
+        "h": 341.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0002": {
+      "frame": {
+        "x": 414,
+        "y": 342.8,
+        "w": 360.8,
+        "h": 333.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 0,
+        "w": 360.8,
+        "h": 333.2
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0004": {
+      "frame": {
+        "x": 4,
+        "y": 604.8,
+        "w": 368,
+        "h": 332
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 368,
+        "h": 332
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Rigth0006": {
+      "frame": {
+        "x": 540,
+        "y": 4,
+        "w": 370,
+        "h": 330.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 2.4,
+        "w": 370,
+        "h": 330.8
+      },
+      "sourceSize": {
+        "w": 372.8,
+        "h": 337.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0002": {
+      "frame": {
+        "x": 4,
+        "y": 944.8,
+        "w": 330.8,
+        "h": 342
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8.4,
+        "w": 330.8,
+        "h": 342
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0004": {
+      "frame": {
+        "x": 342.8,
+        "y": 944.8,
+        "w": 330.8,
+        "h": 340.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 9.6,
+        "w": 330.8,
+        "h": 340.8
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Suicide Up0006": {
+      "frame": {
+        "x": 782.8,
+        "y": 362.4,
+        "w": 329.6,
+        "h": 343.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7.2,
+        "w": 329.6,
+        "h": 343.2
+      },
+      "sourceSize": {
+        "w": 339.2,
+        "h": 352.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "Suicide.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2064,
+      "h": 2264.5
+    },
+    "scale": 0.8
+  }
+}

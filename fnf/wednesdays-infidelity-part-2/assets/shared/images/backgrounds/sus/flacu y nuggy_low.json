@@ -1,0 +1,831 @@
+{
+  "frames": {
+    "flacu y nuggy0007": {
+      "frame": {
+        "x": 5,
+        "y": 5,
+        "w": 339,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 602,
+        "y": 1,
+        "w": 339,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0008": {
+      "frame": {
+        "x": 5,
+        "y": 173,
+        "w": 339,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 592.5,
+        "y": 1,
+        "w": 339,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0016": {
+      "frame": {
+        "x": 5,
+        "y": 341,
+        "w": 338,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 414,
+        "y": 1,
+        "w": 338,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0015": {
+      "frame": {
+        "x": 353,
+        "y": 341,
+        "w": 337.5,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 424,
+        "y": 1,
+        "w": 337.5,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0024": {
+      "frame": {
+        "x": 354,
+        "y": 5,
+        "w": 337,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 236,
+        "y": 1,
+        "w": 337,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0023": {
+      "frame": {
+        "x": 354,
+        "y": 173,
+        "w": 337,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 245.5,
+        "y": 1,
+        "w": 337,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0032": {
+      "frame": {
+        "x": 5,
+        "y": 509,
+        "w": 333.5,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 1,
+        "w": 333.5,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0031": {
+      "frame": {
+        "x": 348.5,
+        "y": 509,
+        "w": 333.5,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64.5,
+        "y": 1,
+        "w": 333.5,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0003": {
+      "frame": {
+        "x": 5,
+        "y": 677,
+        "w": 340,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 683.5,
+        "y": 0.5,
+        "w": 340,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0004": {
+      "frame": {
+        "x": 355,
+        "y": 677,
+        "w": 340,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 673.5,
+        "y": 0.5,
+        "w": 340,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0010": {
+      "frame": {
+        "x": 692,
+        "y": 509,
+        "w": 337.5,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 540,
+        "y": 9,
+        "w": 337.5,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0009": {
+      "frame": {
+        "x": 700.5,
+        "y": 341,
+        "w": 337.5,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 549.5,
+        "y": 9,
+        "w": 337.5,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0012": {
+      "frame": {
+        "x": 701,
+        "y": 5,
+        "w": 339,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 495.5,
+        "y": 0.5,
+        "w": 339,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0011": {
+      "frame": {
+        "x": 701,
+        "y": 169.5,
+        "w": 339,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 505,
+        "y": 0.5,
+        "w": 339,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0020": {
+      "frame": {
+        "x": 5,
+        "y": 841.5,
+        "w": 338,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 317.5,
+        "y": 0.5,
+        "w": 338,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0019": {
+      "frame": {
+        "x": 353,
+        "y": 841.5,
+        "w": 338,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 327,
+        "y": 0.5,
+        "w": 338,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0018": {
+      "frame": {
+        "x": 705,
+        "y": 674.5,
+        "w": 335.5,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 362,
+        "y": 9,
+        "w": 335.5,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0017": {
+      "frame": {
+        "x": 705,
+        "y": 840,
+        "w": 335.5,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 371.5,
+        "y": 9,
+        "w": 335.5,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0026": {
+      "frame": {
+        "x": 701,
+        "y": 1005.5,
+        "w": 335,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 181.5,
+        "y": 9,
+        "w": 335,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0025": {
+      "frame": {
+        "x": 5,
+        "y": 1006,
+        "w": 335,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 191,
+        "y": 9,
+        "w": 335,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0005": {
+      "frame": {
+        "x": 350,
+        "y": 1006,
+        "w": 339.5,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 644.5,
+        "y": 8.5,
+        "w": 339.5,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0006": {
+      "frame": {
+        "x": 1046,
+        "y": 1005.5,
+        "w": 339.5,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 635,
+        "y": 8.5,
+        "w": 339.5,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0002": {
+      "frame": {
+        "x": 1039.5,
+        "y": 506.5,
+        "w": 339,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 706,
+        "y": 8.5,
+        "w": 339,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0001": {
+      "frame": {
+        "x": 1048,
+        "y": 334,
+        "w": 338.5,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 716,
+        "y": 8.5,
+        "w": 338.5,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0014": {
+      "frame": {
+        "x": 1050,
+        "y": 5,
+        "w": 338,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 457,
+        "y": 8.5,
+        "w": 338,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0013": {
+      "frame": {
+        "x": 1050,
+        "y": 168,
+        "w": 338,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 466.5,
+        "y": 8.5,
+        "w": 338,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0027": {
+      "frame": {
+        "x": 1050.5,
+        "y": 669.5,
+        "w": 334.5,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 146,
+        "y": 0.5,
+        "w": 334.5,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0028": {
+      "frame": {
+        "x": 1050.5,
+        "y": 834,
+        "w": 334.5,
+        "h": 154.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 136.5,
+        "y": 0.5,
+        "w": 334.5,
+        "h": 154.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0022": {
+      "frame": {
+        "x": 350,
+        "y": 1169,
+        "w": 337,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 279,
+        "y": 8.5,
+        "w": 337,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0021": {
+      "frame": {
+        "x": 1046,
+        "y": 1168.5,
+        "w": 337,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 288.5,
+        "y": 8.5,
+        "w": 337,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0033": {
+      "frame": {
+        "x": 5,
+        "y": 1171.5,
+        "w": 331.5,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 9,
+        "w": 331.5,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0034": {
+      "frame": {
+        "x": 697,
+        "y": 1171,
+        "w": 331.5,
+        "h": 155.5
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.5,
+        "y": 9,
+        "w": 331.5,
+        "h": 155.5
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0029": {
+      "frame": {
+        "x": 346.5,
+        "y": 1332,
+        "w": 334,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 107.5,
+        "y": 8.5,
+        "w": 334,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "flacu y nuggy0030": {
+      "frame": {
+        "x": 1038.5,
+        "y": 1331.5,
+        "w": 334,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 8.5,
+        "w": 334,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 1057.5,
+        "h": 167.5
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "flacu y nuggy.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1393,
+      "h": 1490
+    },
+    "scale": 1
+  }
+}

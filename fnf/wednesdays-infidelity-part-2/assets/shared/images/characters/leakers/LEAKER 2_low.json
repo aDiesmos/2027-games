@@ -1,0 +1,4767 @@
+{
+  "frames": {
+    "Leaker amante del poto0008": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 149.6,
+        "h": 202
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 59.2,
+        "w": 149.6,
+        "h": 202
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0006": {
+      "frame": {
+        "x": 149.6,
+        "y": 0,
+        "w": 150.4,
+        "h": 202.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 58.8,
+        "w": 150.4,
+        "h": 202.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0004": {
+      "frame": {
+        "x": 300,
+        "y": 0,
+        "w": 149.6,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 57.2,
+        "w": 149.6,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0003": {
+      "frame": {
+        "x": 449.6,
+        "y": 0,
+        "w": 166,
+        "h": 204.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 56.4,
+        "w": 166,
+        "h": 204.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0001": {
+      "frame": {
+        "x": 615.6,
+        "y": 0,
+        "w": 167.6,
+        "h": 210.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 50.8,
+        "w": 167.6,
+        "h": 210.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0001": {
+      "frame": {
+        "x": 783.2,
+        "y": 0,
+        "w": 258.4,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 258.4,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0003": {
+      "frame": {
+        "x": 1041.6,
+        "y": 0,
+        "w": 257.6,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 257.6,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0004": {
+      "frame": {
+        "x": 1299.2,
+        "y": 0,
+        "w": 257.6,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 257.6,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0005": {
+      "frame": {
+        "x": 1556.8,
+        "y": 0,
+        "w": 273.2,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 273.2,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0006": {
+      "frame": {
+        "x": 1830,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0009": {
+      "frame": {
+        "x": 2086.8,
+        "y": 0,
+        "w": 156.8,
+        "h": 231.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 30,
+        "w": 156.8,
+        "h": 231.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0005": {
+      "frame": {
+        "x": 2243.6,
+        "y": 0,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8.4,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0006": {
+      "frame": {
+        "x": 2418.4,
+        "y": 0,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8.4,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0003": {
+      "frame": {
+        "x": 2593.2,
+        "y": 0,
+        "w": 174.8,
+        "h": 234
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8,
+        "w": 174.8,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0004": {
+      "frame": {
+        "x": 2768,
+        "y": 0,
+        "w": 174.8,
+        "h": 234
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8,
+        "w": 174.8,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0005": {
+      "frame": {
+        "x": 2942.8,
+        "y": 0,
+        "w": 160.8,
+        "h": 235.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9.2,
+        "w": 160.8,
+        "h": 235.6
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0003": {
+      "frame": {
+        "x": 3103.6,
+        "y": 0,
+        "w": 160,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 8.8,
+        "w": 160,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0005": {
+      "frame": {
+        "x": 3263.6,
+        "y": 0,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 4.8,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0006": {
+      "frame": {
+        "x": 3548.4,
+        "y": 0,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 4.8,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0007": {
+      "frame": {
+        "x": 3833.2,
+        "y": 0,
+        "w": 156,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 2.8,
+        "w": 156,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0003": {
+      "frame": {
+        "x": 0,
+        "y": 202.4,
+        "w": 284.8,
+        "h": 240.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 4.4,
+        "w": 284.8,
+        "h": 240.8
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0004": {
+      "frame": {
+        "x": 284.8,
+        "y": 204.8,
+        "w": 284.8,
+        "h": 240.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 4.4,
+        "w": 284.8,
+        "h": 240.8
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0001": {
+      "frame": {
+        "x": 569.6,
+        "y": 210.4,
+        "w": 178.4,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 178.4,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0093": {
+      "frame": {
+        "x": 748,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 242.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 18.4,
+        "w": 153.2,
+        "h": 242.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0001": {
+      "frame": {
+        "x": 901.2,
+        "y": 229.2,
+        "w": 151.6,
+        "h": 243.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8.8,
+        "y": 1.2,
+        "w": 151.6,
+        "h": 243.6
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0009": {
+      "frame": {
+        "x": 1052.8,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0.4,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0095": {
+      "frame": {
+        "x": 1206,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16.8,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0011": {
+      "frame": {
+        "x": 1359.2,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0001": {
+      "frame": {
+        "x": 1512.4,
+        "y": 229.2,
+        "w": 281.6,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 281.6,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0083": {
+      "frame": {
+        "x": 1794,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0032": {
+      "frame": {
+        "x": 1947.2,
+        "y": 229.2,
+        "w": 135.2,
+        "h": 245.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54.4,
+        "y": 4.4,
+        "w": 135.2,
+        "h": 245.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0020": {
+      "frame": {
+        "x": 2082.4,
+        "y": 231.2,
+        "w": 152.4,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.8,
+        "y": 3.6,
+        "w": 152.4,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0041": {
+      "frame": {
+        "x": 2234.8,
+        "y": 233.6,
+        "w": 165.2,
+        "h": 245.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.4,
+        "y": 4.4,
+        "w": 165.2,
+        "h": 245.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0001": {
+      "frame": {
+        "x": 2400,
+        "y": 233.6,
+        "w": 193.2,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.8,
+        "y": 3.6,
+        "w": 193.2,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0007": {
+      "frame": {
+        "x": 2593.2,
+        "y": 234,
+        "w": 180,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.4,
+        "y": 3.6,
+        "w": 180,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0031": {
+      "frame": {
+        "x": 2773.2,
+        "y": 234,
+        "w": 137.6,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.8,
+        "y": 3.6,
+        "w": 137.6,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0009": {
+      "frame": {
+        "x": 2910.8,
+        "y": 235.6,
+        "w": 173.6,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.4,
+        "y": 3.6,
+        "w": 173.6,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0042": {
+      "frame": {
+        "x": 3084.4,
+        "y": 236,
+        "w": 164.4,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.8,
+        "y": 3.6,
+        "w": 164.4,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0039": {
+      "frame": {
+        "x": 3248.8,
+        "y": 240.4,
+        "w": 186.8,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 3.6,
+        "w": 186.8,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0003": {
+      "frame": {
+        "x": 3435.6,
+        "y": 240.4,
+        "w": 192,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64.8,
+        "y": 3.2,
+        "w": 192,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0005": {
+      "frame": {
+        "x": 3627.6,
+        "y": 240.4,
+        "w": 189.6,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66.4,
+        "y": 3.2,
+        "w": 189.6,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0010": {
+      "frame": {
+        "x": 3817.2,
+        "y": 242,
+        "w": 128.4,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 61.2,
+        "y": 3.2,
+        "w": 128.4,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0027": {
+      "frame": {
+        "x": 0,
+        "y": 443.2,
+        "w": 196.4,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64.8,
+        "y": 3.2,
+        "w": 196.4,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0029": {
+      "frame": {
+        "x": 196.4,
+        "y": 445.6,
+        "w": 183.2,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63.2,
+        "y": 3.2,
+        "w": 183.2,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0019": {
+      "frame": {
+        "x": 379.6,
+        "y": 445.6,
+        "w": 155.2,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 34.4,
+        "y": 2.4,
+        "w": 155.2,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0021": {
+      "frame": {
+        "x": 534.8,
+        "y": 452.4,
+        "w": 197.2,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65.2,
+        "y": 2.4,
+        "w": 197.2,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0023": {
+      "frame": {
+        "x": 732,
+        "y": 472.8,
+        "w": 196.8,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65.6,
+        "y": 2.4,
+        "w": 196.8,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0025": {
+      "frame": {
+        "x": 928.8,
+        "y": 473.6,
+        "w": 196.4,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66.8,
+        "y": 2.4,
+        "w": 196.4,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0037": {
+      "frame": {
+        "x": 1125.2,
+        "y": 473.6,
+        "w": 187.6,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2.4,
+        "w": 187.6,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0017": {
+      "frame": {
+        "x": 1312.8,
+        "y": 474,
+        "w": 179.2,
+        "h": 248.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10.4,
+        "y": 1.6,
+        "w": 179.2,
+        "h": 248.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0033": {
+      "frame": {
+        "x": 1492,
+        "y": 474.4,
+        "w": 188.4,
+        "h": 248.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 1.6,
+        "w": 188.4,
+        "h": 248.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0035": {
+      "frame": {
+        "x": 1680.4,
+        "y": 474.4,
+        "w": 188.4,
+        "h": 248.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 1.2,
+        "w": 188.4,
+        "h": 248.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0085": {
+      "frame": {
+        "x": 1868.8,
+        "y": 474.8,
+        "w": 153.6,
+        "h": 249.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 12,
+        "w": 153.6,
+        "h": 249.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0011": {
+      "frame": {
+        "x": 2022.4,
+        "y": 477.6,
+        "w": 189.6,
+        "h": 249.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.8,
+        "w": 189.6,
+        "h": 249.2
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0087": {
+      "frame": {
+        "x": 2212,
+        "y": 479.2,
+        "w": 153.6,
+        "h": 250.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 10.8,
+        "w": 153.6,
+        "h": 250.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0015": {
+      "frame": {
+        "x": 2365.6,
+        "y": 480,
+        "w": 188.8,
+        "h": 249.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 0.4,
+        "w": 188.8,
+        "h": 249.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0013": {
+      "frame": {
+        "x": 2554.4,
+        "y": 480.4,
+        "w": 189.6,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 189.6,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0089": {
+      "frame": {
+        "x": 2744,
+        "y": 480.4,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 10,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0081": {
+      "frame": {
+        "x": 2897.6,
+        "y": 482,
+        "w": 167.2,
+        "h": 253.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 7.6,
+        "w": 167.2,
+        "h": 253.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0065": {
+      "frame": {
+        "x": 3064.8,
+        "y": 482.4,
+        "w": 155.6,
+        "h": 254.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 6.8,
+        "w": 155.6,
+        "h": 254.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0067": {
+      "frame": {
+        "x": 3220.4,
+        "y": 486.8,
+        "w": 148.4,
+        "h": 254.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6.4,
+        "w": 148.4,
+        "h": 254.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0075": {
+      "frame": {
+        "x": 3368.8,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0073": {
+      "frame": {
+        "x": 3516,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 5.6,
+        "w": 147.2,
+        "h": 255.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0071": {
+      "frame": {
+        "x": 3663.2,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 256.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 4.8,
+        "w": 147.2,
+        "h": 256.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0036": {
+      "frame": {
+        "x": 3810.4,
+        "y": 488.8,
+        "w": 168.8,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.2,
+        "y": 3.2,
+        "w": 168.8,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0044": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0069": {
+      "frame": {
+        "x": 155.6,
+        "y": 692.4,
+        "w": 147.2,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 3.2,
+        "w": 147.2,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0034": {
+      "frame": {
+        "x": 302.8,
+        "y": 693.2,
+        "w": 168.8,
+        "h": 258.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.6,
+        "y": 2.8,
+        "w": 168.8,
+        "h": 258.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0038": {
+      "frame": {
+        "x": 471.6,
+        "y": 700,
+        "w": 161.2,
+        "h": 258.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 2.4,
+        "w": 161.2,
+        "h": 258.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0042": {
+      "frame": {
+        "x": 632.8,
+        "y": 720.4,
+        "w": 155.6,
+        "h": 258.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 2.4,
+        "w": 155.6,
+        "h": 258.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0032": {
+      "frame": {
+        "x": 788.4,
+        "y": 721.2,
+        "w": 168,
+        "h": 259.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20.8,
+        "y": 1.6,
+        "w": 168,
+        "h": 259.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0040": {
+      "frame": {
+        "x": 956.4,
+        "y": 721.2,
+        "w": 154,
+        "h": 259.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 1.6,
+        "w": 154,
+        "h": 259.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0010": {
+      "frame": {
+        "x": 1110.4,
+        "y": 721.2,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0012": {
+      "frame": {
+        "x": 1275.6,
+        "y": 722.4,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.4,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0014": {
+      "frame": {
+        "x": 1440.8,
+        "y": 722.8,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0018": {
+      "frame": {
+        "x": 1606,
+        "y": 723.2,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0022": {
+      "frame": {
+        "x": 1771.2,
+        "y": 724,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0026": {
+      "frame": {
+        "x": 1936.8,
+        "y": 726.8,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0006": {
+      "frame": {
+        "x": 2102.4,
+        "y": 729.6,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 36.4,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0001": {
+      "frame": {
+        "x": 2358.8,
+        "y": 730.4,
+        "w": 254,
+        "h": 313.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 30.8,
+        "w": 254,
+        "h": 313.2
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0003": {
+      "frame": {
+        "x": 2612.8,
+        "y": 731.6,
+        "w": 256.4,
+        "h": 322.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 22.4,
+        "w": 256.4,
+        "h": 322.4
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0004": {
+      "frame": {
+        "x": 2869.2,
+        "y": 736.8,
+        "w": 256.4,
+        "h": 327.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 17.2,
+        "w": 256.4,
+        "h": 327.6
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0005": {
+      "frame": {
+        "x": 3125.6,
+        "y": 742.4,
+        "w": 256.4,
+        "h": 344.8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256.4,
+        "h": 344.8
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0002": {
+      "frame": {
+        "x": 901.2,
+        "y": 229.2,
+        "w": 151.6,
+        "h": 243.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8.8,
+        "y": 1.2,
+        "w": 151.6,
+        "h": 243.6
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0004": {
+      "frame": {
+        "x": 3103.6,
+        "y": 0,
+        "w": 160,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 8.8,
+        "w": 160,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0006": {
+      "frame": {
+        "x": 2942.8,
+        "y": 0,
+        "w": 160.8,
+        "h": 235.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9.2,
+        "w": 160.8,
+        "h": 235.6
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0008": {
+      "frame": {
+        "x": 3833.2,
+        "y": 0,
+        "w": 156,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 2.8,
+        "w": 156,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0010": {
+      "frame": {
+        "x": 1052.8,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0.4,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0012": {
+      "frame": {
+        "x": 1359.2,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0013": {
+      "frame": {
+        "x": 1359.2,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0014": {
+      "frame": {
+        "x": 1359.2,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0015": {
+      "frame": {
+        "x": 1359.2,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 IDLE0016": {
+      "frame": {
+        "x": 1359.2,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.6,
+        "y": 0,
+        "w": 153.2,
+        "h": 244.8
+      },
+      "sourceSize": {
+        "w": 160.8,
+        "h": 244.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0002": {
+      "frame": {
+        "x": 1512.4,
+        "y": 229.2,
+        "w": 281.6,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 281.6,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0007": {
+      "frame": {
+        "x": 3548.4,
+        "y": 0,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 4.8,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0008": {
+      "frame": {
+        "x": 3548.4,
+        "y": 0,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 4.8,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0009": {
+      "frame": {
+        "x": 3548.4,
+        "y": 0,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 4.8,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 LEFT0010": {
+      "frame": {
+        "x": 3548.4,
+        "y": 0,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 4.8,
+        "w": 284.8,
+        "h": 240.4
+      },
+      "sourceSize": {
+        "w": 285.6,
+        "h": 245.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0002": {
+      "frame": {
+        "x": 783.2,
+        "y": 0,
+        "w": 258.4,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 258.4,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0007": {
+      "frame": {
+        "x": 1830,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0008": {
+      "frame": {
+        "x": 1830,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0009": {
+      "frame": {
+        "x": 1830,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 RIGHT0010": {
+      "frame": {
+        "x": 1830,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 256.8,
+        "h": 229.2
+      },
+      "sourceSize": {
+        "w": 273.6,
+        "h": 229.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0002": {
+      "frame": {
+        "x": 2358.8,
+        "y": 730.4,
+        "w": 254,
+        "h": 313.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 30.8,
+        "w": 254,
+        "h": 313.2
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0007": {
+      "frame": {
+        "x": 2102.4,
+        "y": 729.6,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 36.4,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0008": {
+      "frame": {
+        "x": 2102.4,
+        "y": 729.6,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 36.4,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0009": {
+      "frame": {
+        "x": 2102.4,
+        "y": 729.6,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 36.4,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "LEAKER 2 UP0010": {
+      "frame": {
+        "x": 2102.4,
+        "y": 729.6,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 36.4,
+        "w": 256.4,
+        "h": 308.4
+      },
+      "sourceSize": {
+        "w": 256.4,
+        "h": 344.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0002": {
+      "frame": {
+        "x": 615.6,
+        "y": 0,
+        "w": 167.6,
+        "h": 210.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 50.8,
+        "w": 167.6,
+        "h": 210.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0005": {
+      "frame": {
+        "x": 300,
+        "y": 0,
+        "w": 149.6,
+        "h": 204
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 57.2,
+        "w": 149.6,
+        "h": 204
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0007": {
+      "frame": {
+        "x": 149.6,
+        "y": 0,
+        "w": 150.4,
+        "h": 202.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 58.8,
+        "w": 150.4,
+        "h": 202.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0011": {
+      "frame": {
+        "x": 1110.4,
+        "y": 721.2,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0013": {
+      "frame": {
+        "x": 1275.6,
+        "y": 722.4,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.4,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0015": {
+      "frame": {
+        "x": 1440.8,
+        "y": 722.8,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0016": {
+      "frame": {
+        "x": 1440.8,
+        "y": 722.8,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0017": {
+      "frame": {
+        "x": 1440.8,
+        "y": 722.8,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0019": {
+      "frame": {
+        "x": 1606,
+        "y": 723.2,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0020": {
+      "frame": {
+        "x": 1606,
+        "y": 723.2,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0021": {
+      "frame": {
+        "x": 1606,
+        "y": 723.2,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24.8,
+        "y": 0,
+        "w": 165.2,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0023": {
+      "frame": {
+        "x": 1771.2,
+        "y": 724,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0024": {
+      "frame": {
+        "x": 1771.2,
+        "y": 724,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0025": {
+      "frame": {
+        "x": 1771.2,
+        "y": 724,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0027": {
+      "frame": {
+        "x": 1936.8,
+        "y": 726.8,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0028": {
+      "frame": {
+        "x": 1936.8,
+        "y": 726.8,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0029": {
+      "frame": {
+        "x": 1936.8,
+        "y": 726.8,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0030": {
+      "frame": {
+        "x": 1936.8,
+        "y": 726.8,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0031": {
+      "frame": {
+        "x": 1936.8,
+        "y": 726.8,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 0,
+        "w": 165.6,
+        "h": 261.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0033": {
+      "frame": {
+        "x": 788.4,
+        "y": 721.2,
+        "w": 168,
+        "h": 259.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20.8,
+        "y": 1.6,
+        "w": 168,
+        "h": 259.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0035": {
+      "frame": {
+        "x": 302.8,
+        "y": 693.2,
+        "w": 168.8,
+        "h": 258.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.6,
+        "y": 2.8,
+        "w": 168.8,
+        "h": 258.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0037": {
+      "frame": {
+        "x": 3810.4,
+        "y": 488.8,
+        "w": 168.8,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.2,
+        "y": 3.2,
+        "w": 168.8,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0039": {
+      "frame": {
+        "x": 471.6,
+        "y": 700,
+        "w": 161.2,
+        "h": 258.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 2.4,
+        "w": 161.2,
+        "h": 258.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0041": {
+      "frame": {
+        "x": 956.4,
+        "y": 721.2,
+        "w": 154,
+        "h": 259.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 1.6,
+        "w": 154,
+        "h": 259.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0043": {
+      "frame": {
+        "x": 632.8,
+        "y": 720.4,
+        "w": 155.6,
+        "h": 258.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.2,
+        "y": 2.4,
+        "w": 155.6,
+        "h": 258.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0045": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0046": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0047": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0048": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0049": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0050": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0051": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0052": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0053": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0054": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0055": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0056": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0057": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0058": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0059": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0060": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0061": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0062": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0063": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0064": {
+      "frame": {
+        "x": 0,
+        "y": 690,
+        "w": 155.6,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3.2,
+        "w": 155.6,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0066": {
+      "frame": {
+        "x": 3064.8,
+        "y": 482.4,
+        "w": 155.6,
+        "h": 254.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 6.8,
+        "w": 155.6,
+        "h": 254.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0068": {
+      "frame": {
+        "x": 3220.4,
+        "y": 486.8,
+        "w": 148.4,
+        "h": 254.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6.4,
+        "w": 148.4,
+        "h": 254.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0070": {
+      "frame": {
+        "x": 155.6,
+        "y": 692.4,
+        "w": 147.2,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 3.2,
+        "w": 147.2,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0072": {
+      "frame": {
+        "x": 3663.2,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 256.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 4.8,
+        "w": 147.2,
+        "h": 256.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0074": {
+      "frame": {
+        "x": 3516,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 5.6,
+        "w": 147.2,
+        "h": 255.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0076": {
+      "frame": {
+        "x": 3368.8,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0077": {
+      "frame": {
+        "x": 3368.8,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0078": {
+      "frame": {
+        "x": 3368.8,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0079": {
+      "frame": {
+        "x": 3368.8,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0080": {
+      "frame": {
+        "x": 3368.8,
+        "y": 487.2,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25.6,
+        "y": 6,
+        "w": 147.2,
+        "h": 255.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0082": {
+      "frame": {
+        "x": 2897.6,
+        "y": 482,
+        "w": 167.2,
+        "h": 253.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 7.6,
+        "w": 167.2,
+        "h": 253.6
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0084": {
+      "frame": {
+        "x": 1794,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0097": {
+      "frame": {
+        "x": 1794,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0098": {
+      "frame": {
+        "x": 1794,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0099": {
+      "frame": {
+        "x": 1794,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0100": {
+      "frame": {
+        "x": 1794,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16,
+        "w": 153.2,
+        "h": 245.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0086": {
+      "frame": {
+        "x": 1868.8,
+        "y": 474.8,
+        "w": 153.6,
+        "h": 249.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 12,
+        "w": 153.6,
+        "h": 249.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0088": {
+      "frame": {
+        "x": 2212,
+        "y": 479.2,
+        "w": 153.6,
+        "h": 250.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 10.8,
+        "w": 153.6,
+        "h": 250.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0090": {
+      "frame": {
+        "x": 2744,
+        "y": 480.4,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 10,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0091": {
+      "frame": {
+        "x": 2744,
+        "y": 480.4,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 10,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0092": {
+      "frame": {
+        "x": 2744,
+        "y": 480.4,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 10,
+        "w": 153.6,
+        "h": 251.2
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0094": {
+      "frame": {
+        "x": 748,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 242.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 18.4,
+        "w": 153.2,
+        "h": 242.8
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Leaker amante del poto0096": {
+      "frame": {
+        "x": 1206,
+        "y": 229.2,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 16.8,
+        "w": 153.2,
+        "h": 244.4
+      },
+      "sourceSize": {
+        "w": 191.6,
+        "h": 261.2
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0002": {
+      "frame": {
+        "x": 2400,
+        "y": 233.6,
+        "w": 193.2,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.8,
+        "y": 3.6,
+        "w": 193.2,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0004": {
+      "frame": {
+        "x": 3435.6,
+        "y": 240.4,
+        "w": 192,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64.8,
+        "y": 3.2,
+        "w": 192,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0006": {
+      "frame": {
+        "x": 3627.6,
+        "y": 240.4,
+        "w": 189.6,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66.4,
+        "y": 3.2,
+        "w": 189.6,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0008": {
+      "frame": {
+        "x": 2593.2,
+        "y": 234,
+        "w": 180,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62.4,
+        "y": 3.6,
+        "w": 180,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0012": {
+      "frame": {
+        "x": 2022.4,
+        "y": 477.6,
+        "w": 189.6,
+        "h": 249.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.8,
+        "w": 189.6,
+        "h": 249.2
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0014": {
+      "frame": {
+        "x": 2554.4,
+        "y": 480.4,
+        "w": 189.6,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 189.6,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0016": {
+      "frame": {
+        "x": 2365.6,
+        "y": 480,
+        "w": 188.8,
+        "h": 249.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.8,
+        "y": 0.4,
+        "w": 188.8,
+        "h": 249.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0018": {
+      "frame": {
+        "x": 1312.8,
+        "y": 474,
+        "w": 179.2,
+        "h": 248.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10.4,
+        "y": 1.6,
+        "w": 179.2,
+        "h": 248.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0022": {
+      "frame": {
+        "x": 534.8,
+        "y": 452.4,
+        "w": 197.2,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65.2,
+        "y": 2.4,
+        "w": 197.2,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0024": {
+      "frame": {
+        "x": 732,
+        "y": 472.8,
+        "w": 196.8,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65.6,
+        "y": 2.4,
+        "w": 196.8,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0026": {
+      "frame": {
+        "x": 928.8,
+        "y": 473.6,
+        "w": 196.4,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66.8,
+        "y": 2.4,
+        "w": 196.4,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0028": {
+      "frame": {
+        "x": 0,
+        "y": 443.2,
+        "w": 196.4,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64.8,
+        "y": 3.2,
+        "w": 196.4,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0030": {
+      "frame": {
+        "x": 196.4,
+        "y": 445.6,
+        "w": 183.2,
+        "h": 246.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63.2,
+        "y": 3.2,
+        "w": 183.2,
+        "h": 246.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0034": {
+      "frame": {
+        "x": 1492,
+        "y": 474.4,
+        "w": 188.4,
+        "h": 248.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 1.6,
+        "w": 188.4,
+        "h": 248.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0036": {
+      "frame": {
+        "x": 1680.4,
+        "y": 474.4,
+        "w": 188.4,
+        "h": 248.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 1.2,
+        "w": 188.4,
+        "h": 248.8
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0038": {
+      "frame": {
+        "x": 1125.2,
+        "y": 473.6,
+        "w": 187.6,
+        "h": 247.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2.4,
+        "w": 187.6,
+        "h": 247.6
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "floss0040": {
+      "frame": {
+        "x": 3248.8,
+        "y": 240.4,
+        "w": 186.8,
+        "h": 246.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 3.6,
+        "w": 186.8,
+        "h": 246.4
+      },
+      "sourceSize": {
+        "w": 263.2,
+        "h": 250
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0002": {
+      "frame": {
+        "x": 569.6,
+        "y": 210.4,
+        "w": 178.4,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 178.4,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0007": {
+      "frame": {
+        "x": 2418.4,
+        "y": 0,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8.4,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0008": {
+      "frame": {
+        "x": 2418.4,
+        "y": 0,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8.4,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0009": {
+      "frame": {
+        "x": 2418.4,
+        "y": 0,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8.4,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "leaker 2 DOWN0010": {
+      "frame": {
+        "x": 2418.4,
+        "y": 0,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 8.4,
+        "w": 174.8,
+        "h": 233.6
+      },
+      "sourceSize": {
+        "w": 178.4,
+        "h": 242
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "LEAKER 2.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3989,
+      "h": 1087
+    },
+    "scale": 0.8
+  }
+}

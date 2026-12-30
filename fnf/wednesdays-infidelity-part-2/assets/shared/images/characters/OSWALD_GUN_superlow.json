@@ -1,0 +1,1503 @@
+{
+  "frames": {
+    "OSWALD GUN0050": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 201,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 27.4,
+        "w": 201,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0056": {
+      "frame": {
+        "x": 0,
+        "y": 118,
+        "w": 177.2,
+        "h": 123.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79.4,
+        "y": 21.4,
+        "w": 177.2,
+        "h": 123.6
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0030": {
+      "frame": {
+        "x": 201,
+        "y": 0,
+        "w": 176.4,
+        "h": 120.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 23.2,
+        "w": 176.4,
+        "h": 120.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0058": {
+      "frame": {
+        "x": 0,
+        "y": 241.6,
+        "w": 175.6,
+        "h": 133.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78.6,
+        "y": 11.8,
+        "w": 175.6,
+        "h": 133.2
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0060": {
+      "frame": {
+        "x": 177.2,
+        "y": 120.4,
+        "w": 175,
+        "h": 134.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78.6,
+        "y": 10.6,
+        "w": 175,
+        "h": 134.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0031": {
+      "frame": {
+        "x": 0,
+        "y": 374.8,
+        "w": 174.8,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.6,
+        "y": 23.6,
+        "w": 174.8,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0054": {
+      "frame": {
+        "x": 175.6,
+        "y": 254.8,
+        "w": 174.8,
+        "h": 123.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80.2,
+        "y": 21.8,
+        "w": 174.8,
+        "h": 123.2
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0052": {
+      "frame": {
+        "x": 174.8,
+        "y": 378,
+        "w": 170,
+        "h": 111.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 33.2,
+        "w": 170,
+        "h": 111.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0048": {
+      "frame": {
+        "x": 377.4,
+        "y": 0,
+        "w": 155.8,
+        "h": 144.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.2,
+        "y": 0,
+        "w": 155.8,
+        "h": 144.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0033": {
+      "frame": {
+        "x": 352.2,
+        "y": 144.8,
+        "w": 148.4,
+        "h": 136.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 35.4,
+        "y": 8.4,
+        "w": 148.4,
+        "h": 136.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0034": {
+      "frame": {
+        "x": 350.4,
+        "y": 281.2,
+        "w": 145.8,
+        "h": 135.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 9.4,
+        "w": 145.8,
+        "h": 135.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0037": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0035": {
+      "frame": {
+        "x": 145.4,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 6.4,
+        "w": 145.4,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0046": {
+      "frame": {
+        "x": 290.8,
+        "y": 489.8,
+        "w": 142.4,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 43.6,
+        "y": 5,
+        "w": 142.4,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0001": {
+      "frame": {
+        "x": 533.2,
+        "y": 0,
+        "w": 137.8,
+        "h": 123.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 43.8,
+        "y": 20.2,
+        "w": 137.8,
+        "h": 123.6
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0003": {
+      "frame": {
+        "x": 533.2,
+        "y": 123.6,
+        "w": 137.4,
+        "h": 122.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45.8,
+        "y": 21.6,
+        "w": 137.4,
+        "h": 122.2
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0007": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0005": {
+      "frame": {
+        "x": 496.2,
+        "y": 367.6,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.2,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0002": {
+      "frame": {
+        "x": 533.2,
+        "y": 0,
+        "w": 137.8,
+        "h": 123.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 43.8,
+        "y": 20.2,
+        "w": 137.8,
+        "h": 123.6
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0004": {
+      "frame": {
+        "x": 533.2,
+        "y": 123.6,
+        "w": 137.4,
+        "h": 122.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45.8,
+        "y": 21.6,
+        "w": 137.4,
+        "h": 122.2
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0006": {
+      "frame": {
+        "x": 496.2,
+        "y": 367.6,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.2,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0008": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0009": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0010": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0011": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0012": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0013": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0014": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0015": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0016": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0017": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0018": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0019": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0020": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0021": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0022": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0023": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0024": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0025": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0026": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0027": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0028": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0029": {
+      "frame": {
+        "x": 500.6,
+        "y": 245.8,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 22,
+        "w": 136.2,
+        "h": 121.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0032": {
+      "frame": {
+        "x": 0,
+        "y": 374.8,
+        "w": 174.8,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.6,
+        "y": 23.6,
+        "w": 174.8,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0036": {
+      "frame": {
+        "x": 145.4,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 6.4,
+        "w": 145.4,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0038": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0039": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0040": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0041": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0042": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0043": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0044": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0045": {
+      "frame": {
+        "x": 0,
+        "y": 495.8,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36.8,
+        "y": 5.4,
+        "w": 145.4,
+        "h": 139.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0047": {
+      "frame": {
+        "x": 290.8,
+        "y": 489.8,
+        "w": 142.4,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 43.6,
+        "y": 5,
+        "w": 142.4,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0049": {
+      "frame": {
+        "x": 377.4,
+        "y": 0,
+        "w": 155.8,
+        "h": 144.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.2,
+        "y": 0,
+        "w": 155.8,
+        "h": 144.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0051": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 201,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 27.4,
+        "w": 201,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0053": {
+      "frame": {
+        "x": 174.8,
+        "y": 378,
+        "w": 170,
+        "h": 111.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 33.2,
+        "w": 170,
+        "h": 111.8
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0055": {
+      "frame": {
+        "x": 175.6,
+        "y": 254.8,
+        "w": 174.8,
+        "h": 123.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80.2,
+        "y": 21.8,
+        "w": 174.8,
+        "h": 123.2
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0057": {
+      "frame": {
+        "x": 0,
+        "y": 118,
+        "w": 177.2,
+        "h": 123.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79.4,
+        "y": 21.4,
+        "w": 177.2,
+        "h": 123.6
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0059": {
+      "frame": {
+        "x": 0,
+        "y": 241.6,
+        "w": 175.6,
+        "h": 133.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78.6,
+        "y": 11.8,
+        "w": 175.6,
+        "h": 133.2
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0061": {
+      "frame": {
+        "x": 177.2,
+        "y": 120.4,
+        "w": 175,
+        "h": 134.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78.6,
+        "y": 10.6,
+        "w": 175,
+        "h": 134.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "OSWALD GUN0062": {
+      "frame": {
+        "x": 177.2,
+        "y": 120.4,
+        "w": 175,
+        "h": 134.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78.6,
+        "y": 10.6,
+        "w": 175,
+        "h": 134.4
+      },
+      "sourceSize": {
+        "w": 257.4,
+        "h": 146.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "OSWALD_GUN.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 671,
+      "h": 635.25
+    },
+    "scale": 0.8
+  }
+}

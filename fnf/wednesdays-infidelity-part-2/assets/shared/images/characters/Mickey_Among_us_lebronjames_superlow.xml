@@ -1,0 +1,64 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="Mickey_Among_us_lebronjames.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="NeedleDown0000" x="0" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0001" x="201.25" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0002" x="201.25" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0003" x="402.5" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0004" x="402.5" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0005" x="402.5" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0006" x="603.75" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0007" x="603.75" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0008" x="603.75" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0009" x="603.75" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleDown0010" x="603.75" y="0" width="198.75" height="203.25"/>
+	<SubTexture name="NeedleIdle0000" x="805" y="0" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0001" x="0" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0002" x="0" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0003" x="179.25" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0004" x="179.25" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0005" x="358.5" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0006" x="358.5" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0007" x="358.5" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0008" x="537.75" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0009" x="537.75" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0010" x="537.75" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0011" x="717" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0012" x="717" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0013" x="717" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleIdle0014" x="717" y="205.75" width="176.75" height="195.5"/>
+	<SubTexture name="NeedleLeft0000" x="0" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0001" x="251.75" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0002" x="251.75" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0003" x="503.5" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0004" x="503.5" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0005" x="755.25" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0006" x="755.25" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0007" x="755.25" y="403.75" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0008" x="0" y="601.25" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0009" x="0" y="601.25" width="249.25" height="195"/>
+	<SubTexture name="NeedleLeft0010" x="0" y="601.25" width="249.25" height="195"/>
+	<SubTexture name="NeedleRight0000" x="251.75" y="601.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0001" x="463.75" y="601.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0002" x="463.75" y="601.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0003" x="675.75" y="601.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0004" x="675.75" y="601.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0005" x="0" y="802.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0006" x="0" y="802.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0007" x="0" y="802.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0008" x="212" y="802.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0009" x="212" y="802.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleRight0010" x="212" y="802.25" width="209.5" height="198.5"/>
+	<SubTexture name="NeedleUp0000" x="424" y="802.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0001" x="635" y="802.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0002" x="635" y="802.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0003" x="0" y="1012.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0004" x="0" y="1012.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0005" x="211" y="1012.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0006" x="211" y="1012.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0007" x="211" y="1012.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0008" x="422" y="1012.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0009" x="422" y="1012.25" width="208.5" height="207.5"/>
+	<SubTexture name="NeedleUp0010" x="422" y="1012.25" width="208.5" height="207.5"/>
+</TextureAtlas>

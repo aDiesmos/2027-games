@@ -1,0 +1,1743 @@
+{
+  "frames": {
+    "SUICIDE OSWALD SCREAM0004": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 178.6,
+        "h": 101.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 38.4,
+        "w": 178.6,
+        "h": 101.4
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0006": {
+      "frame": {
+        "x": 184.6,
+        "y": 2,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 38,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0009": {
+      "frame": {
+        "x": 366.8,
+        "y": 2,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 38,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0005": {
+      "frame": {
+        "x": 549,
+        "y": 2,
+        "w": 179.2,
+        "h": 102.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.6,
+        "y": 37.6,
+        "w": 179.2,
+        "h": 102.2
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0007": {
+      "frame": {
+        "x": 732.2,
+        "y": 2,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 37.6,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0008": {
+      "frame": {
+        "x": 914.8,
+        "y": 2,
+        "w": 179.2,
+        "h": 102.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.6,
+        "y": 37.4,
+        "w": 179.2,
+        "h": 102.4
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0007": {
+      "frame": {
+        "x": 2,
+        "y": 107.4,
+        "w": 153.4,
+        "h": 111.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 13,
+        "w": 153.4,
+        "h": 111.4
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0009": {
+      "frame": {
+        "x": 159.4,
+        "y": 107.8,
+        "w": 149.8,
+        "h": 111.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 12.6,
+        "w": 149.8,
+        "h": 111.8
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0009": {
+      "frame": {
+        "x": 313.2,
+        "y": 107.8,
+        "w": 161.6,
+        "h": 121.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.8,
+        "y": 20.6,
+        "w": 161.6,
+        "h": 121.4
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0007": {
+      "frame": {
+        "x": 478.8,
+        "y": 108.2,
+        "w": 170.2,
+        "h": 121.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.8,
+        "y": 20.4,
+        "w": 170.2,
+        "h": 121.6
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0005": {
+      "frame": {
+        "x": 653,
+        "y": 108.2,
+        "w": 172,
+        "h": 122.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.6,
+        "w": 172,
+        "h": 122.8
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0003": {
+      "frame": {
+        "x": 829,
+        "y": 108.4,
+        "w": 173.2,
+        "h": 123.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 173.2,
+        "h": 123.2
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0001": {
+      "frame": {
+        "x": 1006.2,
+        "y": 108.4,
+        "w": 175.4,
+        "h": 124.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 175.4,
+        "h": 124.4
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0007": {
+      "frame": {
+        "x": 2,
+        "y": 223.6,
+        "w": 178.4,
+        "h": 125.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 8.8,
+        "w": 178.4,
+        "h": 125.8
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0009": {
+      "frame": {
+        "x": 184.4,
+        "y": 233.2,
+        "w": 179.2,
+        "h": 126.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 7,
+        "w": 179.2,
+        "h": 126.6
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0011": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0005": {
+      "frame": {
+        "x": 551,
+        "y": 235,
+        "w": 180,
+        "h": 127.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.8,
+        "y": 6.2,
+        "w": 180,
+        "h": 127.4
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0003": {
+      "frame": {
+        "x": 735,
+        "y": 235.6,
+        "w": 174.8,
+        "h": 130.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.2,
+        "y": 9.4,
+        "w": 174.8,
+        "h": 130.4
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0009": {
+      "frame": {
+        "x": 913.8,
+        "y": 236.8,
+        "w": 149.6,
+        "h": 130.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 19,
+        "w": 149.6,
+        "h": 130.8
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0001": {
+      "frame": {
+        "x": 1067.4,
+        "y": 236.8,
+        "w": 130.2,
+        "h": 139.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 33.6,
+        "w": 130.2,
+        "h": 139.2
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0003": {
+      "frame": {
+        "x": 2,
+        "y": 353.4,
+        "w": 126.4,
+        "h": 140.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 32.2,
+        "w": 126.4,
+        "h": 140.6
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0001": {
+      "frame": {
+        "x": 132.4,
+        "y": 363.8,
+        "w": 183.2,
+        "h": 132.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 183.2,
+        "h": 132.4
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0003": {
+      "frame": {
+        "x": 319.6,
+        "y": 364.8,
+        "w": 180.4,
+        "h": 133.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 0,
+        "w": 180.4,
+        "h": 133.8
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0002": {
+      "frame": {
+        "x": 504,
+        "y": 366.4,
+        "w": 181.4,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.8,
+        "w": 181.4,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0001": {
+      "frame": {
+        "x": 689.4,
+        "y": 370,
+        "w": 179.6,
+        "h": 139.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 0,
+        "w": 179.6,
+        "h": 139.8
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0005": {
+      "frame": {
+        "x": 873,
+        "y": 371.6,
+        "w": 166,
+        "h": 141.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.6,
+        "w": 166,
+        "h": 141.4
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0005": {
+      "frame": {
+        "x": 1043,
+        "y": 380,
+        "w": 126.6,
+        "h": 141.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 31.2,
+        "w": 126.6,
+        "h": 141.6
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0003": {
+      "frame": {
+        "x": 2,
+        "y": 500.2,
+        "w": 165.8,
+        "h": 141.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 165.8,
+        "h": 141.8
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0001": {
+      "frame": {
+        "x": 171.8,
+        "y": 502.6,
+        "w": 164.6,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 164.6,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0001": {
+      "frame": {
+        "x": 340.4,
+        "y": 502.6,
+        "w": 127.2,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 3.2,
+        "w": 127.2,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0003": {
+      "frame": {
+        "x": 471.6,
+        "y": 507.4,
+        "w": 126.2,
+        "h": 150.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20.2,
+        "y": 1,
+        "w": 126.2,
+        "h": 150.2
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0005": {
+      "frame": {
+        "x": 601.8,
+        "y": 513.8,
+        "w": 127.4,
+        "h": 151.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19.8,
+        "y": 0,
+        "w": 127.4,
+        "h": 151.2
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0007": {
+      "frame": {
+        "x": 733.2,
+        "y": 517,
+        "w": 162,
+        "h": 151.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 162,
+        "h": 151.8
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0007": {
+      "frame": {
+        "x": 899.2,
+        "y": 517,
+        "w": 129,
+        "h": 165.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.4,
+        "y": 7,
+        "w": 129,
+        "h": 165.8
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0009": {
+      "frame": {
+        "x": 1032.2,
+        "y": 525.6,
+        "w": 133.6,
+        "h": 172.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10.2,
+        "y": 0,
+        "w": 133.6,
+        "h": 172.8
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0002": {
+      "frame": {
+        "x": 171.8,
+        "y": 502.6,
+        "w": 164.6,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 164.6,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0004": {
+      "frame": {
+        "x": 2,
+        "y": 500.2,
+        "w": 165.8,
+        "h": 141.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 165.8,
+        "h": 141.8
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0006": {
+      "frame": {
+        "x": 873,
+        "y": 371.6,
+        "w": 166,
+        "h": 141.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.6,
+        "w": 166,
+        "h": 141.4
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD DOWN0008": {
+      "frame": {
+        "x": 478.8,
+        "y": 108.2,
+        "w": 170.2,
+        "h": 121.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.8,
+        "y": 20.4,
+        "w": 170.2,
+        "h": 121.6
+      },
+      "sourceSize": {
+        "w": 172.8,
+        "h": 142.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0002": {
+      "frame": {
+        "x": 132.4,
+        "y": 363.8,
+        "w": 183.2,
+        "h": 132.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 183.2,
+        "h": 132.4
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0004": {
+      "frame": {
+        "x": 319.6,
+        "y": 364.8,
+        "w": 180.4,
+        "h": 133.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 0,
+        "w": 180.4,
+        "h": 133.8
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0006": {
+      "frame": {
+        "x": 551,
+        "y": 235,
+        "w": 180,
+        "h": 127.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.8,
+        "y": 6.2,
+        "w": 180,
+        "h": 127.4
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0008": {
+      "frame": {
+        "x": 2,
+        "y": 223.6,
+        "w": 178.4,
+        "h": 125.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 8.8,
+        "w": 178.4,
+        "h": 125.8
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0010": {
+      "frame": {
+        "x": 184.4,
+        "y": 233.2,
+        "w": 179.2,
+        "h": 126.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 7,
+        "w": 179.2,
+        "h": 126.6
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0012": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0013": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0014": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0015": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0016": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0017": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0018": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0019": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD IDLE0020": {
+      "frame": {
+        "x": 367.6,
+        "y": 233.8,
+        "w": 179.4,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.6,
+        "y": 6.6,
+        "w": 179.4,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 184.2,
+        "h": 135.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0002": {
+      "frame": {
+        "x": 340.4,
+        "y": 502.6,
+        "w": 127.2,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 3.2,
+        "w": 127.2,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0004": {
+      "frame": {
+        "x": 471.6,
+        "y": 507.4,
+        "w": 126.2,
+        "h": 150.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20.2,
+        "y": 1,
+        "w": 126.2,
+        "h": 150.2
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0006": {
+      "frame": {
+        "x": 601.8,
+        "y": 513.8,
+        "w": 127.4,
+        "h": 151.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19.8,
+        "y": 0,
+        "w": 127.4,
+        "h": 151.2
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD LEFT0008": {
+      "frame": {
+        "x": 733.2,
+        "y": 517,
+        "w": 162,
+        "h": 151.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 162,
+        "h": 151.8
+      },
+      "sourceSize": {
+        "w": 179.6,
+        "h": 152.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0002": {
+      "frame": {
+        "x": 1006.2,
+        "y": 108.4,
+        "w": 175.4,
+        "h": 124.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 175.4,
+        "h": 124.4
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0004": {
+      "frame": {
+        "x": 829,
+        "y": 108.4,
+        "w": 173.2,
+        "h": 123.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.2,
+        "w": 173.2,
+        "h": 123.2
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0006": {
+      "frame": {
+        "x": 653,
+        "y": 108.2,
+        "w": 172,
+        "h": 122.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.6,
+        "w": 172,
+        "h": 122.8
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD RIGHT0008": {
+      "frame": {
+        "x": 2,
+        "y": 107.4,
+        "w": 153.4,
+        "h": 111.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 13,
+        "w": 153.4,
+        "h": 111.4
+      },
+      "sourceSize": {
+        "w": 176.4,
+        "h": 125.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0010": {
+      "frame": {
+        "x": 732.2,
+        "y": 2,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 37.6,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0013": {
+      "frame": {
+        "x": 732.2,
+        "y": 2,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 37.6,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0016": {
+      "frame": {
+        "x": 732.2,
+        "y": 2,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 37.6,
+        "w": 178.6,
+        "h": 102.2
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0011": {
+      "frame": {
+        "x": 914.8,
+        "y": 2,
+        "w": 179.2,
+        "h": 102.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.6,
+        "y": 37.4,
+        "w": 179.2,
+        "h": 102.4
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0014": {
+      "frame": {
+        "x": 914.8,
+        "y": 2,
+        "w": 179.2,
+        "h": 102.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.6,
+        "y": 37.4,
+        "w": 179.2,
+        "h": 102.4
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0012": {
+      "frame": {
+        "x": 366.8,
+        "y": 2,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 38,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD SCREAM0015": {
+      "frame": {
+        "x": 366.8,
+        "y": 2,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.4,
+        "y": 38,
+        "w": 178.2,
+        "h": 101.8
+      },
+      "sourceSize": {
+        "w": 186.8,
+        "h": 140.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0002": {
+      "frame": {
+        "x": 1067.4,
+        "y": 236.8,
+        "w": 130.2,
+        "h": 139.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 33.6,
+        "w": 130.2,
+        "h": 139.2
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0004": {
+      "frame": {
+        "x": 2,
+        "y": 353.4,
+        "w": 126.4,
+        "h": 140.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 32.2,
+        "w": 126.4,
+        "h": 140.6
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0006": {
+      "frame": {
+        "x": 1043,
+        "y": 380,
+        "w": 126.6,
+        "h": 141.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 31.2,
+        "w": 126.6,
+        "h": 141.6
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SUICIDE OSWALD UP0008": {
+      "frame": {
+        "x": 899.2,
+        "y": 517,
+        "w": 129,
+        "h": 165.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.4,
+        "y": 7,
+        "w": 129,
+        "h": 165.8
+      },
+      "sourceSize": {
+        "w": 144.6,
+        "h": 173.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "OSWALD_SUICIDE.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1199.5,
+      "h": 700.5
+    },
+    "scale": 0.8
+  }
+}

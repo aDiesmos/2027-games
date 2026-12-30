@@ -1,0 +1,1935 @@
+{
+  "frames": {
+    "SATAN MIKI DOWN0005": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 105.8,
+        "h": 158.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 0,
+        "w": 105.8,
+        "h": 158.6
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0003": {
+      "frame": {
+        "x": 111.8,
+        "y": 2,
+        "w": 126.6,
+        "h": 157.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126.6,
+        "h": 157.6
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0005": {
+      "frame": {
+        "x": 2,
+        "y": 164.6,
+        "w": 99.6,
+        "h": 157.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 0.2,
+        "w": 99.6,
+        "h": 157.4
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0001": {
+      "frame": {
+        "x": 111.8,
+        "y": 163.6,
+        "w": 126.6,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 2.4,
+        "w": 126.6,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI DOWN0003": {
+      "frame": {
+        "x": 242.4,
+        "y": 2,
+        "w": 110.6,
+        "h": 153.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5,
+        "w": 110.6,
+        "h": 153.6
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI DOWN0001": {
+      "frame": {
+        "x": 242.4,
+        "y": 159.6,
+        "w": 107,
+        "h": 153.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.6,
+        "y": 5,
+        "w": 107,
+        "h": 153.6
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0007": {
+      "frame": {
+        "x": 2,
+        "y": 326,
+        "w": 106.6,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27.6,
+        "y": 5.6,
+        "w": 106.6,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0005": {
+      "frame": {
+        "x": 112.6,
+        "y": 322.8,
+        "w": 120.6,
+        "h": 151.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 0,
+        "w": 120.6,
+        "h": 151.8
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0003": {
+      "frame": {
+        "x": 357,
+        "y": 2,
+        "w": 126.8,
+        "h": 149.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2.4,
+        "w": 126.8,
+        "h": 149.4
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0001": {
+      "frame": {
+        "x": 237.2,
+        "y": 322.8,
+        "w": 131.4,
+        "h": 148.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3.2,
+        "w": 131.4,
+        "h": 148.6
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0001": {
+      "frame": {
+        "x": 2,
+        "y": 482,
+        "w": 144.6,
+        "h": 135.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 144.6,
+        "h": 135.8
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0007": {
+      "frame": {
+        "x": 487.8,
+        "y": 2,
+        "w": 138.4,
+        "h": 143.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 0,
+        "w": 138.4,
+        "h": 143.8
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0003": {
+      "frame": {
+        "x": 150.6,
+        "y": 478.6,
+        "w": 143.6,
+        "h": 138.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.4,
+        "y": 0.6,
+        "w": 143.6,
+        "h": 138.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0007": {
+      "frame": {
+        "x": 353.4,
+        "y": 159.6,
+        "w": 102.4,
+        "h": 143.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19.4,
+        "y": 8.6,
+        "w": 102.4,
+        "h": 143.2
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0021": {
+      "frame": {
+        "x": 487.8,
+        "y": 149.8,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0005": {
+      "frame": {
+        "x": 298.2,
+        "y": 475.4,
+        "w": 142.6,
+        "h": 138.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 0,
+        "w": 142.6,
+        "h": 138.8
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0019": {
+      "frame": {
+        "x": 372.6,
+        "y": 306.8,
+        "w": 124.2,
+        "h": 142.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 0.6,
+        "w": 124.2,
+        "h": 142.4
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0015": {
+      "frame": {
+        "x": 500.8,
+        "y": 296.6,
+        "w": 121.8,
+        "h": 141.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 1.8,
+        "w": 121.8,
+        "h": 141.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0003": {
+      "frame": {
+        "x": 444.8,
+        "y": 453.2,
+        "w": 137,
+        "h": 141.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.4,
+        "w": 137,
+        "h": 141.4
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0005": {
+      "frame": {
+        "x": 2,
+        "y": 621.8,
+        "w": 138,
+        "h": 140.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 3.6,
+        "w": 138,
+        "h": 140.2
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0008": {
+      "frame": {
+        "x": 144,
+        "y": 621.8,
+        "w": 109.6,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 43,
+        "y": 17.6,
+        "w": 109.6,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI DOWN0007": {
+      "frame": {
+        "x": 257.6,
+        "y": 620.8,
+        "w": 98.4,
+        "h": 139.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9.2,
+        "y": 17.2,
+        "w": 98.4,
+        "h": 139.6
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0009": {
+      "frame": {
+        "x": 360,
+        "y": 618.2,
+        "w": 139.2,
+        "h": 136.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2.6,
+        "w": 139.2,
+        "h": 136.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0001": {
+      "frame": {
+        "x": 630.2,
+        "y": 2,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.8,
+        "y": 0,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0013": {
+      "frame": {
+        "x": 630.2,
+        "y": 144.6,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 0.2,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0017": {
+      "frame": {
+        "x": 626.6,
+        "y": 287.2,
+        "w": 123.6,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.4,
+        "y": 4.6,
+        "w": 123.6,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0011": {
+      "frame": {
+        "x": 626.6,
+        "y": 429.6,
+        "w": 137.2,
+        "h": 138.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.6,
+        "y": 0.6,
+        "w": 137.2,
+        "h": 138.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0001": {
+      "frame": {
+        "x": 503.2,
+        "y": 598.6,
+        "w": 134.6,
+        "h": 137.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 6.6,
+        "w": 134.6,
+        "h": 137.2
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0007": {
+      "frame": {
+        "x": 2,
+        "y": 766,
+        "w": 136.4,
+        "h": 133.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 5.6,
+        "w": 136.4,
+        "h": 133.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0015": {
+      "frame": {
+        "x": 144,
+        "y": 765.8,
+        "w": 135.2,
+        "h": 133.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 5.4,
+        "w": 135.2,
+        "h": 133.4
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI DOWN0008": {
+      "frame": {
+        "x": 360,
+        "y": 758.4,
+        "w": 90.6,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.4,
+        "y": 21.8,
+        "w": 90.6,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0003": {
+      "frame": {
+        "x": 454.6,
+        "y": 758.4,
+        "w": 131.6,
+        "h": 133.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20.4,
+        "y": 5.2,
+        "w": 131.6,
+        "h": 133.4
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0008": {
+      "frame": {
+        "x": 641.8,
+        "y": 571.8,
+        "w": 103.2,
+        "h": 131.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22.4,
+        "y": 20.4,
+        "w": 103.2,
+        "h": 131.4
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0005": {
+      "frame": {
+        "x": 590.2,
+        "y": 739.8,
+        "w": 130.4,
+        "h": 129.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.6,
+        "y": 8.8,
+        "w": 130.4,
+        "h": 129.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0001": {
+      "frame": {
+        "x": 772,
+        "y": 2,
+        "w": 128,
+        "h": 129.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 129.4
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0003": {
+      "frame": {
+        "x": 767.8,
+        "y": 287.2,
+        "w": 128.8,
+        "h": 128.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.4,
+        "y": 0.6,
+        "w": 128.8,
+        "h": 128.8
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0005": {
+      "frame": {
+        "x": 772,
+        "y": 135.4,
+        "w": 123,
+        "h": 127.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 2,
+        "w": 123,
+        "h": 127.4
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0013": {
+      "frame": {
+        "x": 767.8,
+        "y": 420,
+        "w": 115.6,
+        "h": 125.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 3.8,
+        "w": 115.6,
+        "h": 125.2
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0007": {
+      "frame": {
+        "x": 767.8,
+        "y": 549.2,
+        "w": 110,
+        "h": 122.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.6,
+        "y": 8.4,
+        "w": 110,
+        "h": 122.2
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0011": {
+      "frame": {
+        "x": 749,
+        "y": 675.4,
+        "w": 109,
+        "h": 117.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 11.2,
+        "w": 109,
+        "h": 117.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0009": {
+      "frame": {
+        "x": 2,
+        "y": 903.2,
+        "w": 79.2,
+        "h": 113.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28.6,
+        "y": 24,
+        "w": 79.2,
+        "h": 113.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0008": {
+      "frame": {
+        "x": 85.2,
+        "y": 903.2,
+        "w": 101.8,
+        "h": 112.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15.4,
+        "y": 17.6,
+        "w": 101.8,
+        "h": 112.4
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0007": {
+      "frame": {
+        "x": 191,
+        "y": 903.2,
+        "w": 100.2,
+        "h": 103.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 35.6,
+        "w": 100.2,
+        "h": 103.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0002": {
+      "frame": {
+        "x": 503.2,
+        "y": 598.6,
+        "w": 134.6,
+        "h": 137.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 6.6,
+        "w": 134.6,
+        "h": 137.2
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0004": {
+      "frame": {
+        "x": 444.8,
+        "y": 453.2,
+        "w": 137,
+        "h": 141.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.4,
+        "w": 137,
+        "h": 141.4
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0006": {
+      "frame": {
+        "x": 2,
+        "y": 621.8,
+        "w": 138,
+        "h": 140.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.2,
+        "y": 3.6,
+        "w": 138,
+        "h": 140.2
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "JUJUJUJA0008": {
+      "frame": {
+        "x": 487.8,
+        "y": 2,
+        "w": 138.4,
+        "h": 143.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 0,
+        "w": 138.4,
+        "h": 143.8
+      },
+      "sourceSize": {
+        "w": 139.2,
+        "h": 143.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI DOWN0002": {
+      "frame": {
+        "x": 242.4,
+        "y": 159.6,
+        "w": 107,
+        "h": 153.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.6,
+        "y": 5,
+        "w": 107,
+        "h": 153.6
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI DOWN0004": {
+      "frame": {
+        "x": 242.4,
+        "y": 2,
+        "w": 110.6,
+        "h": 153.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5,
+        "w": 110.6,
+        "h": 153.6
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI DOWN0006": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 105.8,
+        "h": 158.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 0,
+        "w": 105.8,
+        "h": 158.6
+      },
+      "sourceSize": {
+        "w": 110.6,
+        "h": 158.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0002": {
+      "frame": {
+        "x": 2,
+        "y": 482,
+        "w": 144.6,
+        "h": 135.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 144.6,
+        "h": 135.8
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0004": {
+      "frame": {
+        "x": 150.6,
+        "y": 478.6,
+        "w": 143.6,
+        "h": 138.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.4,
+        "y": 0.6,
+        "w": 143.6,
+        "h": 138.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0006": {
+      "frame": {
+        "x": 298.2,
+        "y": 475.4,
+        "w": 142.6,
+        "h": 138.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.6,
+        "y": 0,
+        "w": 142.6,
+        "h": 138.8
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0008": {
+      "frame": {
+        "x": 2,
+        "y": 766,
+        "w": 136.4,
+        "h": 133.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 5.6,
+        "w": 136.4,
+        "h": 133.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0010": {
+      "frame": {
+        "x": 360,
+        "y": 618.2,
+        "w": 139.2,
+        "h": 136.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2.6,
+        "w": 139.2,
+        "h": 136.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0012": {
+      "frame": {
+        "x": 626.6,
+        "y": 429.6,
+        "w": 137.2,
+        "h": 138.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.6,
+        "y": 0.6,
+        "w": 137.2,
+        "h": 138.2
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0014": {
+      "frame": {
+        "x": 630.2,
+        "y": 144.6,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 0.2,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI IDLE0016": {
+      "frame": {
+        "x": 144,
+        "y": 765.8,
+        "w": 135.2,
+        "h": 133.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 5.4,
+        "w": 135.2,
+        "h": 133.4
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 138.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0002": {
+      "frame": {
+        "x": 237.2,
+        "y": 322.8,
+        "w": 131.4,
+        "h": 148.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3.2,
+        "w": 131.4,
+        "h": 148.6
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0004": {
+      "frame": {
+        "x": 357,
+        "y": 2,
+        "w": 126.8,
+        "h": 149.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2.4,
+        "w": 126.8,
+        "h": 149.4
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI LEFT0006": {
+      "frame": {
+        "x": 112.6,
+        "y": 322.8,
+        "w": 120.6,
+        "h": 151.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 0,
+        "w": 120.6,
+        "h": 151.8
+      },
+      "sourceSize": {
+        "w": 131.4,
+        "h": 151.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0002": {
+      "frame": {
+        "x": 111.8,
+        "y": 163.6,
+        "w": 126.6,
+        "h": 155.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 2.4,
+        "w": 126.6,
+        "h": 155.2
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0004": {
+      "frame": {
+        "x": 111.8,
+        "y": 2,
+        "w": 126.6,
+        "h": 157.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126.6,
+        "h": 157.6
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI RIGHT0006": {
+      "frame": {
+        "x": 2,
+        "y": 164.6,
+        "w": 99.6,
+        "h": 157.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 0.2,
+        "w": 99.6,
+        "h": 157.4
+      },
+      "sourceSize": {
+        "w": 152.6,
+        "h": 157.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0002": {
+      "frame": {
+        "x": 772,
+        "y": 2,
+        "w": 128,
+        "h": 129.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 129.4
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0004": {
+      "frame": {
+        "x": 767.8,
+        "y": 287.2,
+        "w": 128.8,
+        "h": 128.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.4,
+        "y": 0.6,
+        "w": 128.8,
+        "h": 128.8
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "SATAN MIKI UP0006": {
+      "frame": {
+        "x": 772,
+        "y": 135.4,
+        "w": 123,
+        "h": 127.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 2,
+        "w": 123,
+        "h": 127.4
+      },
+      "sourceSize": {
+        "w": 132.2,
+        "h": 130.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0002": {
+      "frame": {
+        "x": 630.2,
+        "y": 2,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17.8,
+        "y": 0,
+        "w": 137.8,
+        "h": 138.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0004": {
+      "frame": {
+        "x": 454.6,
+        "y": 758.4,
+        "w": 131.6,
+        "h": 133.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20.4,
+        "y": 5.2,
+        "w": 131.6,
+        "h": 133.4
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0006": {
+      "frame": {
+        "x": 590.2,
+        "y": 739.8,
+        "w": 130.4,
+        "h": 129.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.6,
+        "y": 8.8,
+        "w": 130.4,
+        "h": 129.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0008": {
+      "frame": {
+        "x": 191,
+        "y": 903.2,
+        "w": 100.2,
+        "h": 103.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 35.6,
+        "w": 100.2,
+        "h": 103.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0010": {
+      "frame": {
+        "x": 2,
+        "y": 903.2,
+        "w": 79.2,
+        "h": 113.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28.6,
+        "y": 24,
+        "w": 79.2,
+        "h": 113.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0012": {
+      "frame": {
+        "x": 749,
+        "y": 675.4,
+        "w": 109,
+        "h": 117.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16.8,
+        "y": 11.2,
+        "w": 109,
+        "h": 117.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0014": {
+      "frame": {
+        "x": 767.8,
+        "y": 420,
+        "w": 115.6,
+        "h": 125.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6.8,
+        "y": 3.8,
+        "w": 115.6,
+        "h": 125.2
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0016": {
+      "frame": {
+        "x": 500.8,
+        "y": 296.6,
+        "w": 121.8,
+        "h": 141.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 1.8,
+        "w": 121.8,
+        "h": 141.6
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0018": {
+      "frame": {
+        "x": 626.6,
+        "y": 287.2,
+        "w": 123.6,
+        "h": 138.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1.4,
+        "y": 4.6,
+        "w": 123.6,
+        "h": 138.4
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0020": {
+      "frame": {
+        "x": 372.6,
+        "y": 306.8,
+        "w": 124.2,
+        "h": 142.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.2,
+        "y": 0.6,
+        "w": 124.2,
+        "h": 142.4
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0022": {
+      "frame": {
+        "x": 487.8,
+        "y": 149.8,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0023": {
+      "frame": {
+        "x": 487.8,
+        "y": 149.8,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "TRANSFORMATION0024": {
+      "frame": {
+        "x": 487.8,
+        "y": 149.8,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 124.4,
+        "h": 142.8
+      },
+      "sourceSize": {
+        "w": 155.6,
+        "h": 143.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "tiny mouse satan.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 902,
+      "h": 1018.75
+    },
+    "scale": 0.8
+  }
+}

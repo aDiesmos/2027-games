@@ -1,0 +1,4167 @@
+{
+  "frames": {
+    "LEAKERS BALACEADOS0026": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 233.8,
+        "h": 46.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 105.8,
+        "w": 233.8,
+        "h": 46.6
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0028": {
+      "frame": {
+        "x": 2,
+        "y": 52.6,
+        "w": 231,
+        "h": 48.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 104.2,
+        "w": 231,
+        "h": 48.2
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0030": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0024": {
+      "frame": {
+        "x": 2,
+        "y": 157.6,
+        "w": 205.2,
+        "h": 89.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 62.6,
+        "w": 205.2,
+        "h": 89.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0002": {
+      "frame": {
+        "x": 239.8,
+        "y": 2,
+        "w": 184.6,
+        "h": 100.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.4,
+        "y": 66,
+        "w": 184.6,
+        "h": 100.8
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0026": {
+      "frame": {
+        "x": 236.8,
+        "y": 106.8,
+        "w": 177.8,
+        "h": 139.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 26.2,
+        "w": 177.8,
+        "h": 139.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0025": {
+      "frame": {
+        "x": 2,
+        "y": 251.4,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 0,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0009": {
+      "frame": {
+        "x": 181.6,
+        "y": 251.4,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 0,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0005": {
+      "frame": {
+        "x": 2,
+        "y": 419.6,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 0,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0013": {
+      "frame": {
+        "x": 181.6,
+        "y": 419.6,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 0,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0014": {
+      "frame": {
+        "x": 428.4,
+        "y": 2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0006": {
+      "frame": {
+        "x": 418.6,
+        "y": 168.6,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0010": {
+      "frame": {
+        "x": 361.2,
+        "y": 335.2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0001": {
+      "frame": {
+        "x": 2,
+        "y": 587.8,
+        "w": 171.6,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.6,
+        "y": 71.4,
+        "w": 171.6,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0011": {
+      "frame": {
+        "x": 361.2,
+        "y": 501.8,
+        "w": 168.4,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 11.4,
+        "w": 168.4,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0007": {
+      "frame": {
+        "x": 607.2,
+        "y": 2,
+        "w": 168.4,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 11.4,
+        "w": 168.4,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0003": {
+      "frame": {
+        "x": 607.2,
+        "y": 162,
+        "w": 168.4,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 11.4,
+        "w": 168.4,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0015": {
+      "frame": {
+        "x": 597.4,
+        "y": 322,
+        "w": 168.4,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 11.4,
+        "w": 168.4,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0016": {
+      "frame": {
+        "x": 533.6,
+        "y": 501.8,
+        "w": 166,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 13,
+        "w": 166,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0008": {
+      "frame": {
+        "x": 2,
+        "y": 685.8,
+        "w": 166,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 13,
+        "w": 166,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0004": {
+      "frame": {
+        "x": 172,
+        "y": 685.8,
+        "w": 166,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 13,
+        "w": 166,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0012": {
+      "frame": {
+        "x": 342,
+        "y": 661.8,
+        "w": 166,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 13,
+        "w": 166,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0024": {
+      "frame": {
+        "x": 512,
+        "y": 661.8,
+        "w": 166,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 13,
+        "w": 166,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0027": {
+      "frame": {
+        "x": 779.6,
+        "y": 2,
+        "w": 153,
+        "h": 121.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.8,
+        "y": 45.2,
+        "w": 153,
+        "h": 121.4
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0022": {
+      "frame": {
+        "x": 779.6,
+        "y": 127.4,
+        "w": 149,
+        "h": 98.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.2,
+        "y": 37.4,
+        "w": 149,
+        "h": 98.2
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0028": {
+      "frame": {
+        "x": 177.6,
+        "y": 587.8,
+        "w": 145.2,
+        "h": 88.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 79.6,
+        "w": 145.2,
+        "h": 88.8
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0003": {
+      "frame": {
+        "x": 779.6,
+        "y": 229.6,
+        "w": 139.2,
+        "h": 59.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 52.4,
+        "w": 139.2,
+        "h": 59.2
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0004": {
+      "frame": {
+        "x": 779.6,
+        "y": 292.8,
+        "w": 127.2,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 46,
+        "y": 0,
+        "w": 127.2,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0007": {
+      "frame": {
+        "x": 769.8,
+        "y": 433.6,
+        "w": 132,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 41.4,
+        "y": 0,
+        "w": 132,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0006": {
+      "frame": {
+        "x": 682,
+        "y": 659.8,
+        "w": 130.6,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42.8,
+        "y": 0,
+        "w": 130.6,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0005": {
+      "frame": {
+        "x": 2,
+        "y": 843.8,
+        "w": 130.2,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 43,
+        "y": 0,
+        "w": 130.2,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0008": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0016": {
+      "frame": {
+        "x": 258.2,
+        "y": 843.8,
+        "w": 119.2,
+        "h": 135.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54.8,
+        "y": 1,
+        "w": 119.2,
+        "h": 135.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0001": {
+      "frame": {
+        "x": 381.4,
+        "y": 819.8,
+        "w": 122,
+        "h": 135.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 1.2,
+        "w": 122,
+        "h": 135.6
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0002": {
+      "frame": {
+        "x": 507.4,
+        "y": 819.8,
+        "w": 122.8,
+        "h": 135.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.4,
+        "y": 1.2,
+        "w": 122.8,
+        "h": 135.6
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0003": {
+      "frame": {
+        "x": 634.2,
+        "y": 819.8,
+        "w": 117.6,
+        "h": 135.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 52.6,
+        "y": 1.2,
+        "w": 117.6,
+        "h": 135.6
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0018": {
+      "frame": {
+        "x": 755.8,
+        "y": 800.6,
+        "w": 120.4,
+        "h": 134.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53.8,
+        "y": 2,
+        "w": 120.4,
+        "h": 134.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0020": {
+      "frame": {
+        "x": 936.6,
+        "y": 2,
+        "w": 126.2,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 51.4,
+        "y": 4.6,
+        "w": 126.2,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0044": {
+      "frame": {
+        "x": 932.6,
+        "y": 138,
+        "w": 130,
+        "h": 87.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 80.4,
+        "w": 130,
+        "h": 87.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0001": {
+      "frame": {
+        "x": 932.6,
+        "y": 229.2,
+        "w": 126.2,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 40.8,
+        "w": 126.2,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0029": {
+      "frame": {
+        "x": 703.6,
+        "y": 574.4,
+        "w": 124,
+        "h": 58.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30.8,
+        "y": 108.4,
+        "w": 124,
+        "h": 58.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0046": {
+      "frame": {
+        "x": 910.8,
+        "y": 304,
+        "w": 123.2,
+        "h": 68.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 99.4,
+        "w": 123.2,
+        "h": 68.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH LOOP0002": {
+      "frame": {
+        "x": 910.8,
+        "y": 376.2,
+        "w": 122.2,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 122.2,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 122.2,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0050": {
+      "frame": {
+        "x": 905.8,
+        "y": 451,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 96.8,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH LOOP0001": {
+      "frame": {
+        "x": 905.8,
+        "y": 525.8,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 122.2,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0030": {
+      "frame": {
+        "x": 880.2,
+        "y": 600.6,
+        "w": 120.8,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 34,
+        "y": 116.8,
+        "w": 120.8,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0048": {
+      "frame": {
+        "x": 880.2,
+        "y": 656.6,
+        "w": 120.8,
+        "h": 71.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 96.4,
+        "w": 120.8,
+        "h": 71.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH LOOP0003": {
+      "frame": {
+        "x": 880.2,
+        "y": 731.8,
+        "w": 120.6,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 120.6,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 122.2,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0031": {
+      "frame": {
+        "x": 755.8,
+        "y": 939.4,
+        "w": 115.8,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.4,
+        "y": 130.6,
+        "w": 115.8,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0032": {
+      "frame": {
+        "x": 875.6,
+        "y": 939.4,
+        "w": 115.8,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.4,
+        "y": 131.4,
+        "w": 115.8,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0005": {
+      "frame": {
+        "x": 880.2,
+        "y": 806.8,
+        "w": 115.4,
+        "h": 91
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 20.6,
+        "w": 115.4,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0006": {
+      "frame": {
+        "x": 2,
+        "y": 984.6,
+        "w": 115.4,
+        "h": 111.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 0,
+        "w": 115.4,
+        "h": 111.6
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0034": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0008": {
+      "frame": {
+        "x": 121.4,
+        "y": 984.6,
+        "w": 115.4,
+        "h": 78.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 33,
+        "w": 115.4,
+        "h": 78.6
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0009": {
+      "frame": {
+        "x": 703.6,
+        "y": 637,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 96,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0007": {
+      "frame": {
+        "x": 240.8,
+        "y": 984.6,
+        "w": 115.4,
+        "h": 97.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 14,
+        "w": 115.4,
+        "h": 97.6
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0033": {
+      "frame": {
+        "x": 121.4,
+        "y": 1067.2,
+        "w": 115.4,
+        "h": 24.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 143.4,
+        "w": 115.4,
+        "h": 24.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0009": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0010": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0011": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0012": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0013": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0014": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0015": {
+      "frame": {
+        "x": 136.2,
+        "y": 843.8,
+        "w": 118,
+        "h": 136.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55.4,
+        "y": 0,
+        "w": 118,
+        "h": 136.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0017": {
+      "frame": {
+        "x": 258.2,
+        "y": 843.8,
+        "w": 119.2,
+        "h": 135.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54.8,
+        "y": 1,
+        "w": 119.2,
+        "h": 135.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0019": {
+      "frame": {
+        "x": 755.8,
+        "y": 800.6,
+        "w": 120.4,
+        "h": 134.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53.8,
+        "y": 2,
+        "w": 120.4,
+        "h": 134.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0021": {
+      "frame": {
+        "x": 936.6,
+        "y": 2,
+        "w": 126.2,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 51.4,
+        "y": 4.6,
+        "w": 126.2,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0023": {
+      "frame": {
+        "x": 779.6,
+        "y": 127.4,
+        "w": 149,
+        "h": 98.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47.2,
+        "y": 37.4,
+        "w": 149,
+        "h": 98.2
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0025": {
+      "frame": {
+        "x": 2,
+        "y": 157.6,
+        "w": 205.2,
+        "h": 89.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 62.6,
+        "w": 205.2,
+        "h": 89.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0027": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 233.8,
+        "h": 46.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 105.8,
+        "w": 233.8,
+        "h": 46.6
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0029": {
+      "frame": {
+        "x": 2,
+        "y": 52.6,
+        "w": 231,
+        "h": 48.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 104.2,
+        "w": 231,
+        "h": 48.2
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0031": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0032": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0033": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0034": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0035": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0036": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0037": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0038": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0039": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0040": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0041": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0042": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0043": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0044": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0045": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0046": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0047": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0048": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0049": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0050": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0051": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0052": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0053": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0054": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0055": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0056": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0057": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0058": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0059": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0060": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0061": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0062": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0063": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0064": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0065": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0066": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0067": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0068": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0069": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0070": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0071": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0072": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0073": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0074": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0075": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0076": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0077": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0078": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0079": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0080": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0081": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0082": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0083": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0084": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0085": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0086": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0087": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0088": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0089": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0090": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0091": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0092": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0093": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0094": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0095": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0096": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0097": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0098": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0099": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0100": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0101": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0102": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0103": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0104": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0105": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0106": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0107": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS BALACEADOS0108": {
+      "frame": {
+        "x": 2,
+        "y": 104.8,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.2,
+        "y": 103.6,
+        "w": 230.8,
+        "h": 48.8
+      },
+      "sourceSize": {
+        "w": 235.8,
+        "h": 152.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0002": {
+      "frame": {
+        "x": 932.6,
+        "y": 229.2,
+        "w": 126.2,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 40.8,
+        "w": 126.2,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH CONFIRM0004": {
+      "frame": {
+        "x": 779.6,
+        "y": 229.6,
+        "w": 139.2,
+        "h": 59.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 52.4,
+        "w": 139.2,
+        "h": 59.2
+      },
+      "sourceSize": {
+        "w": 144.8,
+        "h": 111.6
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0017": {
+      "frame": {
+        "x": 2,
+        "y": 419.6,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 0,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0018": {
+      "frame": {
+        "x": 418.6,
+        "y": 168.6,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0019": {
+      "frame": {
+        "x": 607.2,
+        "y": 2,
+        "w": 168.4,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 11.4,
+        "w": 168.4,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0020": {
+      "frame": {
+        "x": 2,
+        "y": 685.8,
+        "w": 166,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 13,
+        "w": 166,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0021": {
+      "frame": {
+        "x": 181.6,
+        "y": 251.4,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.8,
+        "y": 0,
+        "w": 175.6,
+        "h": 164.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0022": {
+      "frame": {
+        "x": 361.2,
+        "y": 335.2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.2,
+        "w": 174.8,
+        "h": 162.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0023": {
+      "frame": {
+        "x": 361.2,
+        "y": 501.8,
+        "w": 168.4,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.6,
+        "y": 11.4,
+        "w": 168.4,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0035": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0036": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0037": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0038": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0039": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0040": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0041": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0042": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0043": {
+      "frame": {
+        "x": 540,
+        "y": 482,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 152,
+        "w": 115.4,
+        "h": 15.6
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0045": {
+      "frame": {
+        "x": 932.6,
+        "y": 138,
+        "w": 130,
+        "h": 87.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 80.4,
+        "w": 130,
+        "h": 87.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0047": {
+      "frame": {
+        "x": 910.8,
+        "y": 304,
+        "w": 123.2,
+        "h": 68.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 99.4,
+        "w": 123.2,
+        "h": 68.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0049": {
+      "frame": {
+        "x": 880.2,
+        "y": 656.6,
+        "w": 120.8,
+        "h": 71.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 96.4,
+        "w": 120.8,
+        "h": 71.2
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0051": {
+      "frame": {
+        "x": 905.8,
+        "y": 451,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 96.8,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0052": {
+      "frame": {
+        "x": 905.8,
+        "y": 451,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 96.8,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "LEAKERS DEATH0053": {
+      "frame": {
+        "x": 905.8,
+        "y": 451,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39.6,
+        "y": 96.8,
+        "w": 121.4,
+        "h": 70.8
+      },
+      "sourceSize": {
+        "w": 190,
+        "h": 168.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "LEAKERS DEAD.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1064.75,
+      "h": 1098.25
+    },
+    "scale": 0.8
+  }
+}

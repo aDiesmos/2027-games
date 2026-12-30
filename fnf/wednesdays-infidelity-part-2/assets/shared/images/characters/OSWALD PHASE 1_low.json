@@ -1,0 +1,3375 @@
+{
+  "frames": {
+    "OSWALD RIGHT0007": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12.4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0005": {
+      "frame": {
+        "x": 400.8,
+        "y": 4,
+        "w": 388.8,
+        "h": 237.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 11.6,
+        "w": 388.8,
+        "h": 237.6
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0001": {
+      "frame": {
+        "x": 797.6,
+        "y": 4,
+        "w": 398.4,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1.2,
+        "w": 398.4,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0003": {
+      "frame": {
+        "x": 1204,
+        "y": 4,
+        "w": 392.8,
+        "h": 249.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 392.8,
+        "h": 249.2
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0007": {
+      "frame": {
+        "x": 1604.8,
+        "y": 4,
+        "w": 325.2,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 36.8,
+        "w": 325.2,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0024": {
+      "frame": {
+        "x": 1938,
+        "y": 4,
+        "w": 321.2,
+        "h": 260.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76.8,
+        "y": 53.2,
+        "w": 321.2,
+        "h": 260.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0003": {
+      "frame": {
+        "x": 2267.2,
+        "y": 4,
+        "w": 317.6,
+        "h": 262.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 34,
+        "y": 51.6,
+        "w": 317.6,
+        "h": 262.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0009": {
+      "frame": {
+        "x": 2592.8,
+        "y": 4,
+        "w": 312.8,
+        "h": 263.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.6,
+        "y": 16.4,
+        "w": 312.8,
+        "h": 263.6
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0005": {
+      "frame": {
+        "x": 2913.6,
+        "y": 4,
+        "w": 278.8,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 16,
+        "w": 278.8,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0028": {
+      "frame": {
+        "x": 4,
+        "y": 248.8,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0029": {
+      "frame": {
+        "x": 336.4,
+        "y": 249.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0031": {
+      "frame": {
+        "x": 668.8,
+        "y": 260,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0036": {
+      "frame": {
+        "x": 1001.2,
+        "y": 261.2,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0037": {
+      "frame": {
+        "x": 1333.6,
+        "y": 272,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0039": {
+      "frame": {
+        "x": 1666,
+        "y": 272.8,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0007": {
+      "frame": {
+        "x": 1998.4,
+        "y": 274.8,
+        "w": 305.2,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12.8,
+        "y": 18,
+        "w": 305.2,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0005": {
+      "frame": {
+        "x": 2311.6,
+        "y": 275.6,
+        "w": 336.8,
+        "h": 265.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.2,
+        "y": 14.4,
+        "w": 336.8,
+        "h": 265.6
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0026": {
+      "frame": {
+        "x": 2656.4,
+        "y": 282,
+        "w": 325.2,
+        "h": 266
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 48,
+        "w": 325.2,
+        "h": 266
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0005": {
+      "frame": {
+        "x": 2989.6,
+        "y": 282,
+        "w": 192,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9.2,
+        "w": 192,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0011": {
+      "frame": {
+        "x": 4,
+        "y": 521.2,
+        "w": 320,
+        "h": 266.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 13.6,
+        "w": 320,
+        "h": 266.4
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0013": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0005": {
+      "frame": {
+        "x": 662,
+        "y": 532.4,
+        "w": 329.2,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 29.6,
+        "w": 329.2,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0001": {
+      "frame": {
+        "x": 999.2,
+        "y": 533.6,
+        "w": 322.8,
+        "h": 267.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 46.8,
+        "w": 322.8,
+        "h": 267.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0007": {
+      "frame": {
+        "x": 1330,
+        "y": 544.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 14.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0014": {
+      "frame": {
+        "x": 1616.8,
+        "y": 545.2,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0015": {
+      "frame": {
+        "x": 1939.6,
+        "y": 547.2,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0017": {
+      "frame": {
+        "x": 2262.4,
+        "y": 549.2,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0018": {
+      "frame": {
+        "x": 2585.2,
+        "y": 556,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0006": {
+      "frame": {
+        "x": 2908,
+        "y": 572,
+        "w": 267.6,
+        "h": 273.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82.8,
+        "y": 40.8,
+        "w": 267.6,
+        "h": 273.2
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0020": {
+      "frame": {
+        "x": 4,
+        "y": 795.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0022": {
+      "frame": {
+        "x": 326.8,
+        "y": 797.2,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0007": {
+      "frame": {
+        "x": 649.6,
+        "y": 807.6,
+        "w": 299.2,
+        "h": 273.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82.8,
+        "y": 40.8,
+        "w": 299.2,
+        "h": 273.2
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0003": {
+      "frame": {
+        "x": 956.8,
+        "y": 809.2,
+        "w": 342,
+        "h": 273.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6.4,
+        "w": 342,
+        "h": 273.6
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0003": {
+      "frame": {
+        "x": 1306.8,
+        "y": 824,
+        "w": 278.8,
+        "h": 274.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 11.2,
+        "w": 278.8,
+        "h": 274.8
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0012": {
+      "frame": {
+        "x": 1593.6,
+        "y": 825.6,
+        "w": 314.8,
+        "h": 274
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 40,
+        "w": 314.8,
+        "h": 274
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0013": {
+      "frame": {
+        "x": 1916.4,
+        "y": 827.6,
+        "w": 314.8,
+        "h": 274
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 40,
+        "w": 314.8,
+        "h": 274
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0044": {
+      "frame": {
+        "x": 2239.2,
+        "y": 829.6,
+        "w": 268.8,
+        "h": 278.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69.6,
+        "y": 35.6,
+        "w": 268.8,
+        "h": 278.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0008": {
+      "frame": {
+        "x": 2516,
+        "y": 836.4,
+        "w": 307.2,
+        "h": 279.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.2,
+        "y": 34.4,
+        "w": 307.2,
+        "h": 279.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0001": {
+      "frame": {
+        "x": 2831.2,
+        "y": 853.2,
+        "w": 340.4,
+        "h": 280
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 340.4,
+        "h": 280
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0010": {
+      "frame": {
+        "x": 4,
+        "y": 1076,
+        "w": 314.8,
+        "h": 280.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 33.6,
+        "w": 314.8,
+        "h": 280.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0003": {
+      "frame": {
+        "x": 326.8,
+        "y": 1077.6,
+        "w": 192,
+        "h": 284
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7.2,
+        "w": 192,
+        "h": 284
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0063": {
+      "frame": {
+        "x": 526.8,
+        "y": 1088.8,
+        "w": 289.6,
+        "h": 286.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 28,
+        "w": 289.6,
+        "h": 286.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0001": {
+      "frame": {
+        "x": 824.4,
+        "y": 1090.8,
+        "w": 280.8,
+        "h": 286.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 280.8,
+        "h": 286.4
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0001": {
+      "frame": {
+        "x": 1113.2,
+        "y": 1090.8,
+        "w": 184,
+        "h": 291.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 0,
+        "w": 184,
+        "h": 291.2
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0046": {
+      "frame": {
+        "x": 1305.2,
+        "y": 1106.8,
+        "w": 216.4,
+        "h": 288.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74.4,
+        "y": 25.6,
+        "w": 216.4,
+        "h": 288.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0005": {
+      "frame": {
+        "x": 1529.6,
+        "y": 1107.6,
+        "w": 286.8,
+        "h": 289.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 24.8,
+        "w": 286.8,
+        "h": 289.2
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0064": {
+      "frame": {
+        "x": 1824.4,
+        "y": 1109.6,
+        "w": 286.8,
+        "h": 290.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 23.6,
+        "w": 286.8,
+        "h": 290.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0065": {
+      "frame": {
+        "x": 2119.2,
+        "y": 1116,
+        "w": 286.8,
+        "h": 290.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 23.6,
+        "w": 286.8,
+        "h": 290.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0066": {
+      "frame": {
+        "x": 2414,
+        "y": 1124,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0067": {
+      "frame": {
+        "x": 2708,
+        "y": 1141.2,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0068": {
+      "frame": {
+        "x": 4,
+        "y": 1364.4,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0069": {
+      "frame": {
+        "x": 298,
+        "y": 1383.2,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0070": {
+      "frame": {
+        "x": 592,
+        "y": 1385.2,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0071": {
+      "frame": {
+        "x": 886,
+        "y": 1390,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0072": {
+      "frame": {
+        "x": 1180,
+        "y": 1403.2,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0073": {
+      "frame": {
+        "x": 1474,
+        "y": 1404.8,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0075": {
+      "frame": {
+        "x": 1768,
+        "y": 1408.4,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0042": {
+      "frame": {
+        "x": 2062,
+        "y": 1414.8,
+        "w": 293.2,
+        "h": 294.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69.2,
+        "y": 19.2,
+        "w": 293.2,
+        "h": 294.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0001": {
+      "frame": {
+        "x": 2363.2,
+        "y": 1424.4,
+        "w": 308,
+        "h": 295.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 1.2,
+        "w": 308,
+        "h": 295.6
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0003": {
+      "frame": {
+        "x": 2679.2,
+        "y": 1441.6,
+        "w": 302.8,
+        "h": 296.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 0,
+        "w": 302.8,
+        "h": 296.8
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0061": {
+      "frame": {
+        "x": 4,
+        "y": 1664.8,
+        "w": 279.2,
+        "h": 303.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9.6,
+        "y": 11.2,
+        "w": 279.2,
+        "h": 303.2
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0052": {
+      "frame": {
+        "x": 291.2,
+        "y": 1683.6,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0054": {
+      "frame": {
+        "x": 587.2,
+        "y": 1685.6,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0056": {
+      "frame": {
+        "x": 883.2,
+        "y": 1690.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0058": {
+      "frame": {
+        "x": 1179.2,
+        "y": 1705.2,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0059": {
+      "frame": {
+        "x": 1475.2,
+        "y": 1708.8,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0048": {
+      "frame": {
+        "x": 1771.2,
+        "y": 1708.8,
+        "w": 274,
+        "h": 314
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8.8,
+        "y": 0,
+        "w": 274,
+        "h": 314
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0050": {
+      "frame": {
+        "x": 2053.2,
+        "y": 1717.6,
+        "w": 286.8,
+        "h": 307.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 6.4,
+        "w": 286.8,
+        "h": 307.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0049": {
+      "frame": {
+        "x": 2348,
+        "y": 1728,
+        "w": 278.8,
+        "h": 314
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8.8,
+        "y": 0,
+        "w": 278.8,
+        "h": 314
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0002": {
+      "frame": {
+        "x": 999.2,
+        "y": 533.6,
+        "w": 322.8,
+        "h": 267.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 46.8,
+        "w": 322.8,
+        "h": 267.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0004": {
+      "frame": {
+        "x": 2267.2,
+        "y": 4,
+        "w": 317.6,
+        "h": 262.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 34,
+        "y": 51.6,
+        "w": 317.6,
+        "h": 262.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0009": {
+      "frame": {
+        "x": 2516,
+        "y": 836.4,
+        "w": 307.2,
+        "h": 279.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.2,
+        "y": 34.4,
+        "w": 307.2,
+        "h": 279.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0011": {
+      "frame": {
+        "x": 4,
+        "y": 1076,
+        "w": 314.8,
+        "h": 280.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 33.6,
+        "w": 314.8,
+        "h": 280.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0016": {
+      "frame": {
+        "x": 1939.6,
+        "y": 547.2,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0019": {
+      "frame": {
+        "x": 2585.2,
+        "y": 556,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0021": {
+      "frame": {
+        "x": 4,
+        "y": 795.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0023": {
+      "frame": {
+        "x": 326.8,
+        "y": 797.2,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81.6,
+        "y": 41.6,
+        "w": 314.8,
+        "h": 272.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0025": {
+      "frame": {
+        "x": 1938,
+        "y": 4,
+        "w": 321.2,
+        "h": 260.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76.8,
+        "y": 53.2,
+        "w": 321.2,
+        "h": 260.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0027": {
+      "frame": {
+        "x": 2656.4,
+        "y": 282,
+        "w": 325.2,
+        "h": 266
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 48,
+        "w": 325.2,
+        "h": 266
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0030": {
+      "frame": {
+        "x": 336.4,
+        "y": 249.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0032": {
+      "frame": {
+        "x": 668.8,
+        "y": 260,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0033": {
+      "frame": {
+        "x": 668.8,
+        "y": 260,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0034": {
+      "frame": {
+        "x": 668.8,
+        "y": 260,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0035": {
+      "frame": {
+        "x": 668.8,
+        "y": 260,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0038": {
+      "frame": {
+        "x": 1333.6,
+        "y": 272,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0040": {
+      "frame": {
+        "x": 1666,
+        "y": 272.8,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0041": {
+      "frame": {
+        "x": 1666,
+        "y": 272.8,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71.6,
+        "y": 49.6,
+        "w": 324.4,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0043": {
+      "frame": {
+        "x": 2062,
+        "y": 1414.8,
+        "w": 293.2,
+        "h": 294.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69.2,
+        "y": 19.2,
+        "w": 293.2,
+        "h": 294.8
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0045": {
+      "frame": {
+        "x": 2239.2,
+        "y": 829.6,
+        "w": 268.8,
+        "h": 278.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69.6,
+        "y": 35.6,
+        "w": 268.8,
+        "h": 278.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0047": {
+      "frame": {
+        "x": 1305.2,
+        "y": 1106.8,
+        "w": 216.4,
+        "h": 288.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74.4,
+        "y": 25.6,
+        "w": 216.4,
+        "h": 288.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0051": {
+      "frame": {
+        "x": 2053.2,
+        "y": 1717.6,
+        "w": 286.8,
+        "h": 307.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 6.4,
+        "w": 286.8,
+        "h": 307.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0053": {
+      "frame": {
+        "x": 291.2,
+        "y": 1683.6,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0055": {
+      "frame": {
+        "x": 587.2,
+        "y": 1685.6,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0057": {
+      "frame": {
+        "x": 883.2,
+        "y": 1690.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0060": {
+      "frame": {
+        "x": 1475.2,
+        "y": 1708.8,
+        "w": 288,
+        "h": 301.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.2,
+        "y": 12.4,
+        "w": 288,
+        "h": 301.6
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0062": {
+      "frame": {
+        "x": 4,
+        "y": 1664.8,
+        "w": 279.2,
+        "h": 303.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9.6,
+        "y": 11.2,
+        "w": 279.2,
+        "h": 303.2
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0074": {
+      "frame": {
+        "x": 1474,
+        "y": 1404.8,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0076": {
+      "frame": {
+        "x": 1768,
+        "y": 1408.4,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0077": {
+      "frame": {
+        "x": 1768,
+        "y": 1408.4,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0078": {
+      "frame": {
+        "x": 1768,
+        "y": 1408.4,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0079": {
+      "frame": {
+        "x": 1768,
+        "y": 1408.4,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD DIALOGUE INTRO0080": {
+      "frame": {
+        "x": 1768,
+        "y": 1408.4,
+        "w": 286,
+        "h": 292.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.2,
+        "y": 22,
+        "w": 286,
+        "h": 292.4
+      },
+      "sourceSize": {
+        "w": 400,
+        "h": 316
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0002": {
+      "frame": {
+        "x": 2831.2,
+        "y": 853.2,
+        "w": 340.4,
+        "h": 280
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 340.4,
+        "h": 280
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0004": {
+      "frame": {
+        "x": 956.8,
+        "y": 809.2,
+        "w": 342,
+        "h": 273.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 6.4,
+        "w": 342,
+        "h": 273.6
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0006": {
+      "frame": {
+        "x": 2311.6,
+        "y": 275.6,
+        "w": 336.8,
+        "h": 265.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7.2,
+        "y": 14.4,
+        "w": 336.8,
+        "h": 265.6
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0008": {
+      "frame": {
+        "x": 1998.4,
+        "y": 274.8,
+        "w": 305.2,
+        "h": 264.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12.8,
+        "y": 18,
+        "w": 305.2,
+        "h": 264.4
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0010": {
+      "frame": {
+        "x": 2592.8,
+        "y": 4,
+        "w": 312.8,
+        "h": 263.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13.6,
+        "y": 16.4,
+        "w": 312.8,
+        "h": 263.6
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0012": {
+      "frame": {
+        "x": 4,
+        "y": 521.2,
+        "w": 320,
+        "h": 266.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 13.6,
+        "w": 320,
+        "h": 266.4
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0014": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0015": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0016": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0017": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0018": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0019": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD IDLE0020": {
+      "frame": {
+        "x": 332,
+        "y": 522,
+        "w": 322,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11.2,
+        "y": 12.8,
+        "w": 322,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 345.6,
+        "h": 284.4
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0002": {
+      "frame": {
+        "x": 797.6,
+        "y": 4,
+        "w": 398.4,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1.2,
+        "w": 398.4,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0004": {
+      "frame": {
+        "x": 1204,
+        "y": 4,
+        "w": 392.8,
+        "h": 249.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0.4,
+        "y": 0,
+        "w": 392.8,
+        "h": 249.2
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0006": {
+      "frame": {
+        "x": 400.8,
+        "y": 4,
+        "w": 388.8,
+        "h": 237.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 11.6,
+        "w": 388.8,
+        "h": 237.6
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0008": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12.4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0009": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12.4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0010": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12.4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "OSWALD RIGHT0011": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12.4,
+        "w": 388.8,
+        "h": 236.8
+      },
+      "sourceSize": {
+        "w": 402.4,
+        "h": 250.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0002": {
+      "frame": {
+        "x": 824.4,
+        "y": 1090.8,
+        "w": 280.8,
+        "h": 286.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 280.8,
+        "h": 286.4
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0004": {
+      "frame": {
+        "x": 1306.8,
+        "y": 824,
+        "w": 278.8,
+        "h": 274.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 11.2,
+        "w": 278.8,
+        "h": 274.8
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0006": {
+      "frame": {
+        "x": 2913.6,
+        "y": 4,
+        "w": 278.8,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 16,
+        "w": 278.8,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0008": {
+      "frame": {
+        "x": 1330,
+        "y": 544.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 14.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0009": {
+      "frame": {
+        "x": 1330,
+        "y": 544.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 14.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Down0010": {
+      "frame": {
+        "x": 1330,
+        "y": 544.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2.4,
+        "y": 14.4,
+        "w": 278.8,
+        "h": 271.6
+      },
+      "sourceSize": {
+        "w": 282.8,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0002": {
+      "frame": {
+        "x": 2363.2,
+        "y": 1424.4,
+        "w": 308,
+        "h": 295.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 1.2,
+        "w": 308,
+        "h": 295.6
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0004": {
+      "frame": {
+        "x": 2679.2,
+        "y": 1441.6,
+        "w": 302.8,
+        "h": 296.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23.6,
+        "y": 0,
+        "w": 302.8,
+        "h": 296.8
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0006": {
+      "frame": {
+        "x": 662,
+        "y": 532.4,
+        "w": 329.2,
+        "h": 267.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 29.6,
+        "w": 329.2,
+        "h": 267.2
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0008": {
+      "frame": {
+        "x": 1604.8,
+        "y": 4,
+        "w": 325.2,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 36.8,
+        "w": 325.2,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0009": {
+      "frame": {
+        "x": 1604.8,
+        "y": 4,
+        "w": 325.2,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 36.8,
+        "w": 325.2,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Left0010": {
+      "frame": {
+        "x": 1604.8,
+        "y": 4,
+        "w": 325.2,
+        "h": 260
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.8,
+        "y": 36.8,
+        "w": 325.2,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 298.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0002": {
+      "frame": {
+        "x": 1113.2,
+        "y": 1090.8,
+        "w": 184,
+        "h": 291.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4.4,
+        "y": 0,
+        "w": 184,
+        "h": 291.2
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0004": {
+      "frame": {
+        "x": 326.8,
+        "y": 1077.6,
+        "w": 192,
+        "h": 284
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7.2,
+        "w": 192,
+        "h": 284
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0006": {
+      "frame": {
+        "x": 2989.6,
+        "y": 282,
+        "w": 192,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9.2,
+        "w": 192,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0007": {
+      "frame": {
+        "x": 2989.6,
+        "y": 282,
+        "w": 192,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9.2,
+        "w": 192,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0008": {
+      "frame": {
+        "x": 2989.6,
+        "y": 282,
+        "w": 192,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9.2,
+        "w": 192,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    "Oswald Up0009": {
+      "frame": {
+        "x": 2989.6,
+        "y": 282,
+        "w": 192,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9.2,
+        "w": 192,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 193.6,
+        "h": 292.8
+      },
+      "pivot": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "OSWALD PHASE 1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3196.5,
+      "h": 2046
+    },
+    "scale": 0.8
+  }
+}

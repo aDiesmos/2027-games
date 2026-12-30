@@ -1,0 +1,1527 @@
+{
+  "frames": {
+    "Cheddar-down0001": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 228.8,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5,
+        "w": 228.8,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0002": {
+      "frame": {
+        "x": 234.8,
+        "y": 2,
+        "w": 228.8,
+        "h": 127.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.6,
+        "w": 228.8,
+        "h": 127.4
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0003": {
+      "frame": {
+        "x": 467.6,
+        "y": 2,
+        "w": 222.8,
+        "h": 130.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.6,
+        "y": 1.2,
+        "w": 222.8,
+        "h": 130.8
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0007": {
+      "frame": {
+        "x": 694.4,
+        "y": 2,
+        "w": 219,
+        "h": 131.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 0.2,
+        "w": 219,
+        "h": 131.8
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0005": {
+      "frame": {
+        "x": 917.4,
+        "y": 2,
+        "w": 219.2,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 0,
+        "w": 219.2,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0002": {
+      "frame": {
+        "x": 1140.6,
+        "y": 2,
+        "w": 272.4,
+        "h": 149.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5,
+        "w": 272.4,
+        "h": 149.8
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0001": {
+      "frame": {
+        "x": 1417,
+        "y": 2,
+        "w": 272,
+        "h": 150
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.8,
+        "w": 272,
+        "h": 150
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0003": {
+      "frame": {
+        "x": 1693,
+        "y": 2,
+        "w": 258.6,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.4,
+        "w": 258.6,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0005": {
+      "frame": {
+        "x": 2,
+        "y": 133.4,
+        "w": 240.2,
+        "h": 155.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 240.2,
+        "h": 155.8
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0001": {
+      "frame": {
+        "x": 246.2,
+        "y": 133.4,
+        "w": 208.2,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 8.4,
+        "w": 208.2,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0007": {
+      "frame": {
+        "x": 458.4,
+        "y": 137.8,
+        "w": 239.6,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239.6,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0003": {
+      "frame": {
+        "x": 702,
+        "y": 137.8,
+        "w": 208.2,
+        "h": 158.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 8.2,
+        "w": 208.2,
+        "h": 158.2
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0002": {
+      "frame": {
+        "x": 914.2,
+        "y": 138,
+        "w": 208.2,
+        "h": 159.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3.6,
+        "w": 208.2,
+        "h": 159.6
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0001": {
+      "frame": {
+        "x": 1126.4,
+        "y": 155.8,
+        "w": 208.2,
+        "h": 160.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 208.2,
+        "h": 160.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0005": {
+      "frame": {
+        "x": 1338.6,
+        "y": 156,
+        "w": 208.2,
+        "h": 160.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6,
+        "w": 208.2,
+        "h": 160.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0003": {
+      "frame": {
+        "x": 1550.8,
+        "y": 157,
+        "w": 208.2,
+        "h": 161.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.8,
+        "w": 208.2,
+        "h": 161.4
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0004": {
+      "frame": {
+        "x": 1763,
+        "y": 157,
+        "w": 208.2,
+        "h": 161.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.8,
+        "w": 208.2,
+        "h": 161.4
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0007": {
+      "frame": {
+        "x": 2,
+        "y": 293.2,
+        "w": 208.2,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3.4,
+        "w": 208.2,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0005": {
+      "frame": {
+        "x": 214.2,
+        "y": 295.4,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0006": {
+      "frame": {
+        "x": 426.4,
+        "y": 297.8,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0007": {
+      "frame": {
+        "x": 638.6,
+        "y": 300,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0008": {
+      "frame": {
+        "x": 850.8,
+        "y": 301.6,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0009": {
+      "frame": {
+        "x": 1063,
+        "y": 320,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0013": {
+      "frame": {
+        "x": 1275.2,
+        "y": 320.4,
+        "w": 208.2,
+        "h": 163.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 208.2,
+        "h": 163.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0015": {
+      "frame": {
+        "x": 1487.4,
+        "y": 322.4,
+        "w": 208.2,
+        "h": 163.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.6,
+        "w": 208.2,
+        "h": 163.8
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0008": {
+      "frame": {
+        "x": 1699.6,
+        "y": 322.4,
+        "w": 208.2,
+        "h": 164
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.4,
+        "w": 208.2,
+        "h": 164
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0017": {
+      "frame": {
+        "x": 2,
+        "y": 460.2,
+        "w": 208.2,
+        "h": 164.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 208.2,
+        "h": 164.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0019": {
+      "frame": {
+        "x": 214.2,
+        "y": 462.6,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.8,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0009": {
+      "frame": {
+        "x": 426.4,
+        "y": 465,
+        "w": 208.2,
+        "h": 166.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 166.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0011": {
+      "frame": {
+        "x": 638.6,
+        "y": 468.8,
+        "w": 211.2,
+        "h": 165.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.6,
+        "w": 211.2,
+        "h": 165.8
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0005": {
+      "frame": {
+        "x": 853.8,
+        "y": 487.2,
+        "w": 208.2,
+        "h": 177.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7,
+        "w": 208.2,
+        "h": 177.8
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0007": {
+      "frame": {
+        "x": 1066,
+        "y": 487.8,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6.2,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0003": {
+      "frame": {
+        "x": 1278.2,
+        "y": 490.2,
+        "w": 208.2,
+        "h": 179.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5.6,
+        "w": 208.2,
+        "h": 179.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0002": {
+      "frame": {
+        "x": 1490.4,
+        "y": 490.4,
+        "w": 208.2,
+        "h": 184.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.6,
+        "w": 208.2,
+        "h": 184.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0001": {
+      "frame": {
+        "x": 1702.6,
+        "y": 490.4,
+        "w": 208.2,
+        "h": 184.8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 184.8
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0004": {
+      "frame": {
+        "x": 467.6,
+        "y": 2,
+        "w": 222.8,
+        "h": 130.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3.6,
+        "y": 1.2,
+        "w": 222.8,
+        "h": 130.8
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0006": {
+      "frame": {
+        "x": 917.4,
+        "y": 2,
+        "w": 219.2,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 0,
+        "w": 219.2,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0008": {
+      "frame": {
+        "x": 694.4,
+        "y": 2,
+        "w": 219,
+        "h": 131.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 0.2,
+        "w": 219,
+        "h": 131.8
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0009": {
+      "frame": {
+        "x": 694.4,
+        "y": 2,
+        "w": 219,
+        "h": 131.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 0.2,
+        "w": 219,
+        "h": 131.8
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-down0010": {
+      "frame": {
+        "x": 694.4,
+        "y": 2,
+        "w": 219,
+        "h": 131.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5.6,
+        "y": 0.2,
+        "w": 219,
+        "h": 131.8
+      },
+      "sourceSize": {
+        "w": 228.8,
+        "h": 132
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0002": {
+      "frame": {
+        "x": 246.2,
+        "y": 133.4,
+        "w": 208.2,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 8.4,
+        "w": 208.2,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0004": {
+      "frame": {
+        "x": 702,
+        "y": 137.8,
+        "w": 208.2,
+        "h": 158.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 8.2,
+        "w": 208.2,
+        "h": 158.2
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0006": {
+      "frame": {
+        "x": 1338.6,
+        "y": 156,
+        "w": 208.2,
+        "h": 160.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6,
+        "w": 208.2,
+        "h": 160.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0010": {
+      "frame": {
+        "x": 426.4,
+        "y": 465,
+        "w": 208.2,
+        "h": 166.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 166.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0012": {
+      "frame": {
+        "x": 638.6,
+        "y": 468.8,
+        "w": 211.2,
+        "h": 165.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.6,
+        "w": 211.2,
+        "h": 165.8
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0014": {
+      "frame": {
+        "x": 1275.2,
+        "y": 320.4,
+        "w": 208.2,
+        "h": 163.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 208.2,
+        "h": 163.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0016": {
+      "frame": {
+        "x": 1487.4,
+        "y": 322.4,
+        "w": 208.2,
+        "h": 163.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2.6,
+        "w": 208.2,
+        "h": 163.8
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0018": {
+      "frame": {
+        "x": 2,
+        "y": 460.2,
+        "w": 208.2,
+        "h": 164.4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 208.2,
+        "h": 164.4
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0020": {
+      "frame": {
+        "x": 214.2,
+        "y": 462.6,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.8,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0021": {
+      "frame": {
+        "x": 214.2,
+        "y": 462.6,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.8,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0022": {
+      "frame": {
+        "x": 214.2,
+        "y": 462.6,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.8,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-idle0023": {
+      "frame": {
+        "x": 214.2,
+        "y": 462.6,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1.8,
+        "w": 208.2,
+        "h": 164.6
+      },
+      "sourceSize": {
+        "w": 211.2,
+        "h": 166.4
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-left0010": {
+      "frame": {
+        "x": 1063,
+        "y": 320,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208.2,
+        "h": 163.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 163.2
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0004": {
+      "frame": {
+        "x": 1693,
+        "y": 2,
+        "w": 258.6,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4.4,
+        "w": 258.6,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0006": {
+      "frame": {
+        "x": 2,
+        "y": 133.4,
+        "w": 240.2,
+        "h": 155.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0.2,
+        "w": 240.2,
+        "h": 155.8
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0008": {
+      "frame": {
+        "x": 458.4,
+        "y": 137.8,
+        "w": 239.6,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239.6,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0009": {
+      "frame": {
+        "x": 458.4,
+        "y": 137.8,
+        "w": 239.6,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239.6,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-right0010": {
+      "frame": {
+        "x": 458.4,
+        "y": 137.8,
+        "w": 239.6,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239.6,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 272.4,
+        "h": 156
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0004": {
+      "frame": {
+        "x": 1278.2,
+        "y": 490.2,
+        "w": 208.2,
+        "h": 179.2
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5.6,
+        "w": 208.2,
+        "h": 179.2
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0006": {
+      "frame": {
+        "x": 853.8,
+        "y": 487.2,
+        "w": 208.2,
+        "h": 177.8
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7,
+        "w": 208.2,
+        "h": 177.8
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0008": {
+      "frame": {
+        "x": 1066,
+        "y": 487.8,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6.2,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0009": {
+      "frame": {
+        "x": 1066,
+        "y": 487.8,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6.2,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    },
+    "Cheddar-up0010": {
+      "frame": {
+        "x": 1066,
+        "y": 487.8,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6.2,
+        "w": 208.2,
+        "h": 178.6
+      },
+      "sourceSize": {
+        "w": 208.2,
+        "h": 184.8
+      },
+      "pivot": {
+        "x": 0.125,
+        "y": 0.125
+      }
+    }
+  },
+  "meta": {
+    "app": "http://free-tex-packer.com",
+    "version": "0.6.7",
+    "image": "Chedder.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1973.25,
+      "h": 677.25
+    },
+    "scale": 0.8
+  }
+}

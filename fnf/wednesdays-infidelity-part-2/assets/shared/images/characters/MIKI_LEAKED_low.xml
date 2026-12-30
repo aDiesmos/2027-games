@@ -1,0 +1,92 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="MIKI LEAKED.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="MIKI DOWN0000" x="0" y="0" width="205" height="278" frameX="-6" frameY="-1.5" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI DOWN0001" x="0" y="0" width="205" height="278" frameX="-6" frameY="-1.5" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI DOWN0002" x="205" y="0" width="203.5" height="278" frameX="-2" frameY="-1" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI DOWN0003" x="205" y="0" width="203.5" height="278" frameX="-2" frameY="-1" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI DOWN0004" x="408.5" y="0" width="204" height="279" frameX="0" frameY="0" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI DOWN0005" x="408.5" y="0" width="204" height="279" frameX="0" frameY="0" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI DOWN0006" x="612.5" y="0" width="206" height="268.5" frameX="-4" frameY="-10.5" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI DOWN0007" x="818.5" y="0" width="190" height="276" frameX="-6" frameY="-3" frameWidth="211" frameHeight="279.5"/>
+	<SubTexture name="MIKI IDLE0000" x="1008.5" y="0" width="234.5" height="314.5" frameX="-2" frameY="0" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0001" x="1008.5" y="0" width="234.5" height="314.5" frameX="-2" frameY="0" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0002" x="1243" y="0" width="240" height="310.5" frameX="0" frameY="-4" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0003" x="1243" y="0" width="240" height="310.5" frameX="0" frameY="-4" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0004" x="1483" y="0" width="247.5" height="307" frameX="-1.5" frameY="-7.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0005" x="1483" y="0" width="247.5" height="307" frameX="-1.5" frameY="-7.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0006" x="1730.5" y="0" width="253" height="304" frameX="-3.5" frameY="-10.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0007" x="1730.5" y="0" width="253" height="304" frameX="-3.5" frameY="-10.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0008" x="0" y="314.5" width="239" height="308.5" frameX="-6.5" frameY="-6" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0009" x="0" y="314.5" width="239" height="308.5" frameX="-6.5" frameY="-6" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0010" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0011" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0012" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0013" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0014" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0015" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0016" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0017" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0018" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI IDLE0019" x="239" y="314.5" width="237.5" height="309" frameX="-6.5" frameY="-5.5" frameWidth="256.5" frameHeight="314.5"/>
+	<SubTexture name="MIKI LEFT 0000" x="476.5" y="314.5" width="269.5" height="301.5" frameX="-0.5" frameY="-9" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI LEFT 0001" x="476.5" y="314.5" width="269.5" height="301.5" frameX="-0.5" frameY="-9" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI LEFT 0002" x="746" y="314.5" width="267.5" height="305" frameX="0" frameY="-5.5" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI LEFT 0003" x="746" y="314.5" width="267.5" height="305" frameX="0" frameY="-5.5" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI LEFT 0004" x="1013.5" y="314.5" width="265.5" height="307" frameX="-0.5" frameY="-3.5" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI LEFT 0005" x="1013.5" y="314.5" width="265.5" height="307" frameX="-0.5" frameY="-3.5" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI LEFT 0006" x="1279" y="314.5" width="268" height="300" frameX="-5.5" frameY="-10.5" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI LEFT 0007" x="1547" y="314.5" width="239.5" height="310.5" frameX="-37.5" frameY="0" frameWidth="277" frameHeight="310.5"/>
+	<SubTexture name="MIKI RIGHT0000" x="1786.5" y="314.5" width="257" height="280" frameX="-4" frameY="-13" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI RIGHT0001" x="1786.5" y="314.5" width="257" height="280" frameX="-4" frameY="-13" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI RIGHT0002" x="0" y="625" width="260" height="280" frameX="-4.5" frameY="-13" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI RIGHT0003" x="0" y="625" width="260" height="280" frameX="-4.5" frameY="-13" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI RIGHT0004" x="260" y="625" width="262" height="281" frameX="-4.5" frameY="-12" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI RIGHT0005" x="260" y="625" width="262" height="281" frameX="-4.5" frameY="-12" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI RIGHT0006" x="522" y="625" width="251.5" height="278" frameX="-1.5" frameY="-15" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI RIGHT0007" x="773.5" y="625" width="225.5" height="292.5" frameX="0" frameY="0" frameWidth="266.5" frameHeight="293"/>
+	<SubTexture name="MIKI UP0000" x="999" y="625" width="205" height="314.5" frameX="0" frameY="-5.5" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI UP0001" x="999" y="625" width="205" height="314.5" frameX="0" frameY="-5.5" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI UP0002" x="1204" y="625" width="205.5" height="318.5" frameX="-1" frameY="-1.5" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI UP0003" x="1204" y="625" width="205.5" height="318.5" frameX="-1" frameY="-1.5" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI UP0004" x="1409.5" y="625" width="205.5" height="320" frameX="-1" frameY="0" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI UP0005" x="1409.5" y="625" width="205.5" height="320" frameX="-1" frameY="0" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI UP0006" x="1615" y="625" width="196" height="319.5" frameX="-5.5" frameY="-0.5" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI UP0007" x="1811" y="625" width="179" height="312" frameX="-9" frameY="-8" frameWidth="206.5" frameHeight="320"/>
+	<SubTexture name="MIKI WHATS THAT0000" x="0" y="945" width="232.5" height="309" frameX="-22" frameY="-13" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0001" x="0" y="945" width="232.5" height="309" frameX="-22" frameY="-13" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0002" x="0" y="945" width="232.5" height="309" frameX="-22" frameY="-13" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0003" x="232.5" y="945" width="230" height="308" frameX="-24.5" frameY="-14" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0004" x="232.5" y="945" width="230" height="308" frameX="-24.5" frameY="-14" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0005" x="462.5" y="945" width="232.5" height="305" frameX="-24" frameY="-17" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0006" x="462.5" y="945" width="232.5" height="305" frameX="-24" frameY="-17" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0007" x="695" y="945" width="238" height="317.5" frameX="-14" frameY="-4.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0008" x="933" y="945" width="235" height="321" frameX="-4.5" frameY="-1" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0009" x="933" y="945" width="235" height="321" frameX="-4.5" frameY="-1" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0010" x="1168" y="945" width="235" height="320.5" frameX="-4.5" frameY="-1.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0011" x="1168" y="945" width="235" height="320.5" frameX="-4.5" frameY="-1.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0012" x="1403" y="945" width="235" height="320.5" frameX="-4.5" frameY="-1.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0013" x="1403" y="945" width="235" height="320.5" frameX="-4.5" frameY="-1.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0014" x="1638" y="945" width="235" height="320.5" frameX="-4.5" frameY="-1.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0015" x="0" y="1266" width="242" height="316.5" frameX="-1" frameY="-5.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0016" x="0" y="1266" width="242" height="316.5" frameX="-1" frameY="-5.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0017" x="242" y="1266" width="242" height="316" frameX="-0.5" frameY="-6" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0018" x="242" y="1266" width="242" height="316" frameX="-0.5" frameY="-6" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0019" x="484" y="1266" width="242.5" height="316" frameX="0" frameY="-6" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0020" x="484" y="1266" width="242.5" height="316" frameX="0" frameY="-6" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0021" x="726.5" y="1266" width="242.5" height="316" frameX="0" frameY="-6" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0022" x="969" y="1266" width="225.5" height="322" frameX="-4" frameY="0" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0023" x="969" y="1266" width="225.5" height="322" frameX="-4" frameY="0" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0024" x="1194.5" y="1266" width="223.5" height="319.5" frameX="-4" frameY="-2.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0025" x="1194.5" y="1266" width="223.5" height="319.5" frameX="-4" frameY="-2.5" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0026" x="1418" y="1266" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0027" x="1418" y="1266" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0028" x="1641.5" y="1266" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0029" x="1641.5" y="1266" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0030" x="0" y="1588" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0031" x="0" y="1588" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0032" x="0" y="1588" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0033" x="0" y="1588" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+	<SubTexture name="MIKI WHATS THAT0034" x="0" y="1588" width="223.5" height="319" frameX="-4" frameY="-3" frameWidth="256.5" frameHeight="322"/>
+</TextureAtlas>
