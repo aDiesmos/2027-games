@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="floor_low.png">
+<SubTexture name="idle0000" x="0" y="0" width="1213" height="471" frameX="-707" frameY="-609" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="idle0001" x="0" y="472" width="1212.5" height="469" frameX="-707.5" frameY="-611" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="idle0002" x="0" y="942" width="1212.5" height="466" frameX="-707.5" frameY="-614" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

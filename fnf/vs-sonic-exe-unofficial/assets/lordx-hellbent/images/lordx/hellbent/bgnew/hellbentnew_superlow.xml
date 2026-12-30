@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="hellbentnew_superlow.png">
+<SubTexture name="10000" x="0" y="0" width="750" height="500.5" frameX="0" frameY="0" frameWidth="750" frameHeight="500" />
+<SubTexture name="20000" x="750.25" y="500.75" width="750" height="394" frameX="0" frameY="-105.5" frameWidth="750" frameHeight="500" />
+<SubTexture name="30000" x="0" y="500.75" width="750" height="466.25" frameX="0" frameY="-33.25" frameWidth="750" frameHeight="500" />
+<SubTexture name="40000" x="750.25" y="0" width="750" height="500.5" frameX="0" frameY="0" frameWidth="750" frameHeight="500" />
+</TextureAtlas>

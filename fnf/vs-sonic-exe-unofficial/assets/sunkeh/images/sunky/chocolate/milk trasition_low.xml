@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="milk trasition_low.png">
+	<!-- Created with Adobe Animate version 22.0.7.214 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="milk falls0000" x="1594.5" y="0" width="11" height="10.5" frameX="-228" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0001" x="1594.5" y="0" width="11" height="10.5" frameX="-228" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0002" x="1526.5" y="545" width="41" height="97" frameX="-218.5" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0003" x="1526.5" y="545" width="41" height="97" frameX="-218.5" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0004" x="1443" y="481" width="82.5" height="222" frameX="-194.5" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0005" x="1443" y="481" width="82.5" height="222" frameX="-194.5" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0006" x="1443" y="0" width="81" height="342" frameX="-188.5" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0007" x="1443" y="0" width="81" height="342" frameX="-188.5" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0008" x="962" y="1083" width="360" height="335" frameX="-60" frameY="0" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk falls0009" x="962" y="722" width="445" height="360" frameX="0" frameY="0" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk falls0010" x="0" y="0" width="480" height="360"/>
+	<SubTexture name="milk falls0011" x="0" y="0" width="480" height="360"/>
+	<SubTexture name="milk falls0012" x="481" y="0" width="480" height="360"/>
+	<SubTexture name="milk falls0013" x="481" y="0" width="480" height="360"/>
+	<SubTexture name="milk falls0014" x="962" y="0" width="480" height="360"/>
+	<SubTexture name="milk falls0015" x="962" y="0" width="480" height="360"/>
+	<SubTexture name="milk falls0016" x="0" y="361" width="480" height="360"/>
+	<SubTexture name="milk falls0017" x="0" y="361" width="480" height="360"/>
+	<SubTexture name="milk falls0018" x="481" y="361" width="480" height="360"/>
+	<SubTexture name="milk falls0019" x="481" y="361" width="480" height="360"/>
+	<SubTexture name="milk falls0020" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk falls0021" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk go0000" x="0" y="722" width="480" height="360"/>
+	<SubTexture name="milk go0001" x="0" y="722" width="480" height="360"/>
+	<SubTexture name="milk go0002" x="0" y="1083" width="480" height="323" frameX="0" frameY="-37" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk go0003" x="0" y="1083" width="480" height="323" frameX="0" frameY="-37" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk go0004" x="481" y="1083" width="480" height="302" frameX="0" frameY="-58" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk go0005" x="1408" y="722" width="189" height="480" frameX="0" frameY="-171" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0006" x="1525" y="0" width="57" height="480" frameX="0" frameY="-303" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0007" x="1583" y="0" width="10.5" height="480" frameX="0" frameY="-349.5" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0008" x="1583" y="0" width="10.5" height="480" frameX="0" frameY="-349.5" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0009" x="1526.5" y="481" width="87" height="63" frameX="-201" frameY="-273" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0010" x="1526.5" y="481" width="87" height="63" frameX="-201" frameY="-273" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0011" x="1443" y="343" width="56" height="101" frameX="-204" frameY="-259" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk go0012" x="1443" y="343" width="56" height="101" frameX="-204" frameY="-259" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk go0013" x="1568.5" y="545" width="43.5" height="84.5" frameX="-206" frameY="-275.5" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk go0014" x="1568.5" y="545" width="43.5" height="84.5" frameX="-206" frameY="-275.5" frameWidth="480" frameHeight="360" />
+	<SubTexture name="milk go0015" x="1568.5" y="630.5" width="45.5" height="43" frameX="-206" frameY="-314.5" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0016" x="1568.5" y="630.5" width="45.5" height="43" frameX="-206" frameY="-314.5" frameWidth="480" frameHeight="360" rotated="true" />
+	<SubTexture name="milk go0017" x="481" y="722" width="480" height="360"/>
+	<SubTexture name="milk go0018" x="481" y="722" width="480" height="360"/>
+	<SubTexture name="milk go0019" x="481" y="722" width="480" height="360"/>
+	<SubTexture name="milk go0020" x="481" y="722" width="480" height="360"/>
+	<SubTexture name="milk go0021" x="481" y="722" width="480" height="360"/>
+	<SubTexture name="milk static0000" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0001" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0002" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0003" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0004" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0005" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0006" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0007" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0008" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0009" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0010" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0011" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0012" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0013" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0014" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0015" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0016" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0017" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0018" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0019" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0020" x="962" y="361" width="480" height="360"/>
+	<SubTexture name="milk static0021" x="962" y="361" width="480" height="360"/>
+</TextureAtlas>

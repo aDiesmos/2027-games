@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="majin.png">
+	<SubTexture name="danceLeft0000" x="0" y="0" width="438" height="265"/>
+	<SubTexture name="danceLeft0001" x="440" y="0" width="438" height="265"/>
+	<SubTexture name="danceLeft0002" x="880" y="0" width="438" height="265"/>
+	<SubTexture name="danceLeft0003" x="1320" y="0" width="438" height="265"/>
+	<SubTexture name="danceLeft0004" x="1760" y="0" width="438" height="265"/>
+	<SubTexture name="danceLeft0005" x="2200" y="0" width="438" height="265"/>
+	<SubTexture name="danceLeft0006" x="0" y="267" width="438" height="265"/>
+	<SubTexture name="danceLeft0007" x="440" y="267" width="438" height="265"/>
+	<SubTexture name="danceLeft0008" x="880" y="267" width="438" height="265"/>
+	<SubTexture name="danceLeft0009" x="1320" y="267" width="438" height="265"/>
+	<SubTexture name="danceLeft0010" x="1760" y="267" width="438" height="265"/>
+	<SubTexture name="danceLeft0011" x="2200" y="267" width="438" height="265"/>
+	<SubTexture name="danceLeft0012" x="0" y="534" width="438" height="265"/>
+	<SubTexture name="danceRight0000" x="440" y="534" width="438" height="265"/>
+	<SubTexture name="danceRight0001" x="880" y="534" width="438" height="265"/>
+	<SubTexture name="danceRight0002" x="1320" y="534" width="438" height="265"/>
+	<SubTexture name="danceRight0003" x="1760" y="534" width="438" height="265"/>
+	<SubTexture name="danceRight0004" x="2200" y="534" width="438" height="265"/>
+	<SubTexture name="danceRight0005" x="0" y="801" width="438" height="265"/>
+	<SubTexture name="danceRight0006" x="440" y="801" width="438" height="265"/>
+	<SubTexture name="danceRight0007" x="880" y="801" width="438" height="265"/>
+	<SubTexture name="danceRight0008" x="1320" y="801" width="438" height="265"/>
+	<SubTexture name="danceRight0009" x="1760" y="801" width="438" height="265"/>
+	<SubTexture name="danceRight0010" x="2200" y="801" width="438" height="265"/>
+	<SubTexture name="danceRight0011" x="0" y="1068" width="438" height="265"/>
+</TextureAtlas>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="lightnings_low.png">
+<SubTexture name="variant10000" x="4061.5" y="716.5" width="193.5" height="159" frameX="-435.5" frameY="-45.5" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant10001" x="3341.5" y="0" width="1104.5" height="548.5" frameX="-434" frameY="-19" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant10002" x="0" y="1918.5" width="1198.5" height="579.5" frameX="-379" frameY="-14.5" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant10003" x="2075" y="1226.5" width="1118" height="610.5" frameX="-433" frameY="-5" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant10004" x="0" y="1291" width="1097.5" height="627.5" frameX="-443" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant10005" x="0" y="652.5" width="1095.5" height="638.5" frameX="-440.5" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant10006" x="0" y="0" width="1055.5" height="652.5" frameX="-466" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant10007" x="1055.5" y="0" width="1019.5" height="643" frameX="-456" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20000" x="4061.5" y="548.5" width="230" height="168" frameX="-1196.5" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20001" x="1095.5" y="652.5" width="651" height="551" frameX="-739.5" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20002" x="3341.5" y="548.5" width="720" height="546" frameX="-713.5" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20003" x="3341.5" y="1621" width="662" height="507" frameX="-705.5" frameY="-30" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20004" x="3341.5" y="2128" width="669.5" height="506" frameX="-716.5" frameY="-29" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20005" x="2416.5" y="2498" width="647.5" height="484" frameX="-717" frameY="-52" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20006" x="3341.5" y="2634" width="678" height="421.5" frameX="-704.5" frameY="-62.5" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant20007" x="0" y="3065" width="707" height="464" frameX="-673.5" frameY="-63" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30000" x="4061.5" y="875.5" width="258.5" height="142" frameX="-1190.5" frameY="-10.5" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30001" x="2389" y="1918.5" width="716.5" height="549" frameX="-752" frameY="-16.5" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30002" x="3341.5" y="1094.5" width="659" height="526.5" frameX="-739.5" frameY="-33" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30003" x="1097.5" y="1291" width="677.5" height="549.5" frameX="-747.5" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30004" x="1198.5" y="1918.5" width="1190.5" height="572.5" frameX="-733.5" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30005" x="1218" y="2498" width="1198.5" height="552" frameX="-725.5" frameY="-22.5" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30006" x="0" y="2498" width="1218" height="567" frameX="-706" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30007" x="2075" y="0" width="1266.5" height="615.5" frameX="-657.5" frameY="0" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="variant30008" x="2075" y="615.5" width="1146.5" height="611" frameX="-646" frameY="-7.5" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

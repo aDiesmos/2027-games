@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="pixel_notes.png">
+  <SubTexture name="noteLeft0000" x="0" y="0" width="17" height="17"/>
+  <SubTexture name="staticLeft0000" x="17" y="0" width="17" height="17"/>
+  <SubTexture name="pressedLeft0000" x="34" y="0" width="17" height="17"/>
+  <SubTexture name="pressedLeft0001" x="51" y="0" width="17" height="17"/>
+  <SubTexture name="confirmLeft0000" x="68" y="0" width="17" height="17"/>
+  <SubTexture name="confirmLeft0001" x="85" y="0" width="17" height="17"/>
+  <SubTexture name="noteDown0000" x="102" y="0" width="17" height="17"/>
+  <SubTexture name="staticDown0000" x="119" y="0" width="17" height="17"/>
+  <SubTexture name="pressedDown0000" x="136" y="0" width="17" height="17"/>
+  <SubTexture name="pressedDown0001" x="153" y="0" width="17" height="17"/>
+  <SubTexture name="confirmDown0000" x="170" y="0" width="17" height="17"/>
+  <SubTexture name="confirmDown0001" x="187" y="0" width="17" height="17"/>
+  <SubTexture name="noteUp0000" x="204" y="0" width="17" height="17"/>
+  <SubTexture name="staticUp0000" x="221" y="0" width="17" height="17"/>
+  <SubTexture name="pressedUp0000" x="238" y="0" width="17" height="17"/>
+  <SubTexture name="pressedUp0001" x="255" y="0" width="17" height="17"/>
+  <SubTexture name="confirmUp0000" x="272" y="0" width="17" height="17"/>
+  <SubTexture name="confirmUp0001" x="289" y="0" width="17" height="17"/>
+  <SubTexture name="noteRight0000" x="306" y="0" width="17" height="17"/>
+  <SubTexture name="staticRight0000" x="323" y="0" width="17" height="17"/>
+  <SubTexture name="pressedRight0000" x="340" y="0" width="17" height="17"/>
+  <SubTexture name="pressedRight0001" x="357" y="0" width="17" height="17"/>
+  <SubTexture name="confirmRight0000" x="374" y="0" width="17" height="17"/>
+  <SubTexture name="confirmRight0001" x="391" y="0" width="17" height="17"/>
+</TextureAtlas>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="rings_superlow.png">
+<SubTexture name="idle0000" x="49.25" y="49.25" width="48.25" height="48.5" frameX="-0.25" frameY="-0.25" frameWidth="48.75" frameHeight="49" />
+<SubTexture name="idle0001" x="0" y="49.5" width="48.25" height="48.5" frameX="-0.25" frameY="-0.25" frameWidth="48.75" frameHeight="49" />
+<SubTexture name="idle0002" x="49.25" y="0" width="48.25" height="48.75" frameX="-0.25" frameY="-0.25" frameWidth="48.75" frameHeight="49" />
+<SubTexture name="idle0003" x="0" y="0" width="48.75" height="49" frameX="0" frameY="0" frameWidth="48.75" frameHeight="49" />
+</TextureAtlas>

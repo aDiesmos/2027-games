@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fire_superlow.png">
+<SubTexture name="idle0000" x="0" y="447.75" width="196.25" height="96" frameX="-29.25" frameY="-10.25" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0001" x="0" y="638" width="186.75" height="74.75" frameX="-31.25" frameY="-180" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0002" x="224.25" y="0" width="236" height="149.75" frameX="-3.5" frameY="-8.25" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0003" x="0" y="544.25" width="196" height="93.25" frameX="-22.25" frameY="-155.75" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0004" x="224.25" y="150.25" width="232.5" height="148.5" frameX="-2.5" frameY="-34.75" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0005" x="226.25" y="299.25" width="225" height="146" frameX="-7.75" frameY="-85.25" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0006" x="0" y="0" width="223.75" height="165.25" frameX="-7.5" frameY="-63.25" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0007" x="0" y="299.25" width="225.75" height="148" frameX="-8.75" frameY="-49" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0008" x="0" y="165.75" width="202" height="130.5" frameX="-21.25" frameY="-125.25" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0009" x="226.25" y="445.75" width="220" height="117.25" frameX="-13.75" frameY="-27.75" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0010" x="196.5" y="563.5" width="184.75" height="81.75" frameX="-37" frameY="-166.25" frameWidth="242.25" frameHeight="270" />
+<SubTexture name="idle0011" x="187.25" y="645.75" width="189.75" height="71.5" frameX="-25.5" frameY="-9.25" frameWidth="242.25" frameHeight="270" />
+</TextureAtlas>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="lordxtransition_low.png">
+<SubTexture name="p10000" x="463" y="738.5" width="296.5" height="249" frameX="-87.5" frameY="-52" frameWidth="500" frameHeight="500" />
+<SubTexture name="p10001" x="0" y="769.5" width="295" height="246.5" frameX="-88.5" frameY="-49" frameWidth="500" frameHeight="500" />
+<SubTexture name="p10002" x="463" y="448" width="297.5" height="289.5" frameX="-87.5" frameY="-49" frameWidth="500" frameHeight="500" />
+<SubTexture name="p20000" x="480" y="0" width="384" height="447" frameX="-23" frameY="-52" frameWidth="500" frameHeight="500" rotated="true" />
+<SubTexture name="p20001" x="0" y="388" width="462" height="380.5" frameX="-22" frameY="-56" frameWidth="500" frameHeight="500" />
+<SubTexture name="p20002" x="0" y="0" width="479" height="387" frameX="-21.5" frameY="-51" frameWidth="500" frameHeight="500" />
+</TextureAtlas>

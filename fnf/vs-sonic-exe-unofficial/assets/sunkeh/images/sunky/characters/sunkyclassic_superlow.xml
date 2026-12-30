@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sunkyclassic_superlow.png">
+	<!-- Created with Adobe Animate version 22.0.7.214 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="172.5" y="272.25" width="169" height="229.25" frameX="-14" frameY="-6.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0001" x="172.5" y="272.25" width="169" height="229.25" frameX="-14" frameY="-6.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0002" x="346" y="731.75" width="167.25" height="226.75" frameX="-8" frameY="-13.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0003" x="346" y="731.75" width="167.25" height="226.75" frameX="-8" frameY="-13.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0004" x="179.5" y="731.75" width="166" height="227" frameX="-9" frameY="-12" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0005" x="179.5" y="502" width="168.75" height="229.25" frameX="-9.5" frameY="-6.25" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0006" x="179.5" y="502" width="168.75" height="229.25" frameX="-9.5" frameY="-6.25" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0007" x="367.5" y="0" width="169" height="227.75" frameX="-47.75" frameY="-6.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0008" x="367.5" y="0" width="169" height="227.75" frameX="-47.75" frameY="-6.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0009" x="510.75" y="228.25" width="166.5" height="225.5" frameX="-55.75" frameY="-13" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0010" x="510.75" y="228.25" width="166.5" height="225.5" frameX="-55.75" frameY="-13" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0011" x="348.75" y="501" width="166" height="226.75" frameX="-53.75" frameY="-12.25" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0012" x="342" y="272.25" width="168.25" height="228.25" frameX="-47" frameY="-4.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="idle0013" x="342" y="272.25" width="168.25" height="228.25" frameX="-47" frameY="-4.5" frameWidth="287.5" frameHeight="186.75" rotated="true" />
+	<SubTexture name="singDOWN0000" x="676.25" y="581.75" width="156" height="139" frameX="-20" frameY="-27.5" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0001" x="676.25" y="581.75" width="156" height="139" frameX="-20" frameY="-27.5" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0002" x="843.5" y="0" width="150.5" height="146" frameX="-20" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0003" x="843.5" y="0" width="150.5" height="146" frameX="-20" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0004" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0005" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0006" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0007" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0008" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0009" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0010" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0011" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0012" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singDOWN0013" x="676.5" y="721.25" width="149.75" height="145.5" frameX="-19.25" frameY="-20.75" frameWidth="191.25" frameHeight="183.75" />
+	<SubTexture name="singLEFT0000" x="172.5" y="0" width="194.5" height="271.75" frameX="-16.75" frameY="-9.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0001" x="172.5" y="0" width="194.5" height="271.75" frameX="-16.75" frameY="-9.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0002" x="0" y="615.25" width="179" height="294" frameX="-25.75" frameY="-23" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0003" x="0" y="615.25" width="179" height="294" frameX="-25.75" frameY="-23" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0004" x="0" y="307.75" width="172" height="307" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0005" x="0" y="307.75" width="172" height="307" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0006" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0007" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0008" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0009" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0010" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0011" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0012" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singLEFT0013" x="0" y="0" width="172" height="307.25" frameX="-27.5" frameY="-29.75" frameWidth="336.5" frameHeight="228.25" rotated="true" />
+	<SubTexture name="singRIGHT0000" x="537" y="0" width="306" height="195" frameX="-18.25" frameY="-26.5" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0001" x="537" y="0" width="306" height="195" frameX="-18.25" frameY="-26.5" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0002" x="677.75" y="389" width="314.5" height="192.25" frameX="-18.75" frameY="-18" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0003" x="677.75" y="389" width="314.5" height="192.25" frameX="-18.75" frameY="-18" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0004" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0005" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0006" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0007" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0008" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0009" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0010" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0011" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0012" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singRIGHT0013" x="677.75" y="195.5" width="315.5" height="193" frameX="-18" frameY="-17" frameWidth="223" frameHeight="342" rotated="true" />
+	<SubTexture name="singUP0000" x="832.75" y="581.75" width="149.75" height="233" frameX="-15.25" frameY="-12.75" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0001" x="832.75" y="581.75" width="149.75" height="233" frameX="-15.25" frameY="-12.75" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0002" x="515.25" y="454.25" width="160.5" height="220" frameX="-11.75" frameY="-25.75" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0003" x="515.25" y="454.25" width="160.5" height="220" frameX="-11.75" frameY="-25.75" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0004" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0005" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0006" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0007" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0008" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0009" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0010" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0011" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0012" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+	<SubTexture name="singUP0013" x="513.75" y="728.25" width="162.25" height="218" frameX="-12" frameY="-28.5" frameWidth="183" frameHeight="262.5" />
+</TextureAtlas>

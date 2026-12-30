@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="waterfalls_superlow.png">
+<SubTexture name="idle0000" x="0" y="0" width="910" height="280.25" frameX="-49.75" frameY="-75.5" frameWidth="1117.5" frameHeight="465.5" />
+<SubTexture name="idle0001" x="910.5" y="0" width="891.25" height="277.75" frameX="-68.5" frameY="-78" frameWidth="1117.5" frameHeight="465.5" />
+<SubTexture name="idle0002" x="910.5" y="278.25" width="891.25" height="277.75" frameX="-68.5" frameY="-78" frameWidth="1117.5" frameHeight="465.5" />
+<SubTexture name="idle0003" x="0" y="280.75" width="891.25" height="277.75" frameX="-68.5" frameY="-78" frameWidth="1117.5" frameHeight="465.5" />
+</TextureAtlas>

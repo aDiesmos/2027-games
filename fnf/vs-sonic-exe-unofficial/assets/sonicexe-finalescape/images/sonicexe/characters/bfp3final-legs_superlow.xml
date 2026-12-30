@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bfp3final-legs_superlow.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="cuerpo front instancia 10000" x="157" y="71.5" width="40" height="34.25" frameX="-6" frameY="0" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10001" x="42.25" y="75.75" width="39.5" height="32" frameX="-6.25" frameY="-2.25" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10002" x="37.75" y="215.75" width="37" height="19.75" frameX="-8.5" frameY="-12.5" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10003" x="0" y="254" width="33.25" height="18.25" frameX="-8.75" frameY="-12.75" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10004" x="33.75" y="254.75" width="34.75" height="17" frameX="-2.25" frameY="-15.5" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10005" x="40.25" y="137" width="38.75" height="28.25" frameX="-1" frameY="-6.75" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10006" x="0" y="108.25" width="39.75" height="31.75" frameX="0" frameY="-3.75" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10007" x="75.5" y="213.25" width="37.75" height="20" frameX="-0.5" frameY="-12.75" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10008" x="0" y="235.25" width="36" height="18.25" frameX="-1.75" frameY="-13.5" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="cuerpo front instancia 10009" x="157" y="240" width="36.25" height="17.25" frameX="-3.25" frameY="-15.25" frameWidth="46" frameHeight="35.75"/>
+	<SubTexture name="front down instancia 10000" x="197.5" y="138.5" width="43" height="29.75" frameX="-6.25" frameY="-1.5" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10001" x="113.75" y="231.25" width="42.75" height="18.5" frameX="-8.25" frameY="-10.75" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10002" x="111.25" y="250.25" width="36" height="17.25" frameX="-11.25" frameY="-11.25" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10003" x="200.75" y="239.75" width="39.75" height="17.5" frameX="-4.75" frameY="-14.25" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10004" x="39.25" y="166.25" width="42" height="27.5" frameX="-1.75" frameY="-6.75" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10005" x="197.5" y="168.75" width="43" height="29.75" frameX="-0.75" frameY="-5" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10006" x="81.75" y="166.25" width="42.25" height="23.5" frameX="0" frameY="-8.25" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10007" x="0" y="216.25" width="35.5" height="18.5" frameX="-5.5" frameY="-11" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10008" x="158" y="220.5" width="42.25" height="19" frameX="-3" frameY="-12.25" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front down instancia 10009" x="0" y="75.75" width="41.75" height="32" frameX="-6.25" frameY="0" frameWidth="51" frameHeight="34.75"/>
+	<SubTexture name="front left instancia 10000" x="79" y="0" width="37.75" height="39.75" frameX="-6.75" frameY="-0.25" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10001" x="117.25" y="36.5" width="39.25" height="35" frameX="-6.75" frameY="-3.25" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10002" x="121.25" y="138.5" width="39.5" height="24" frameX="-10.25" frameY="-13.5" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10003" x="163" y="106.25" width="34" height="31" frameX="-13" frameY="-4.75" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10004" x="165.25" y="199" width="35.75" height="21" frameX="-6.5" frameY="-16.75" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10005" x="197.5" y="105.25" width="42.25" height="32.75" frameX="-1.25" frameY="-7.75" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10006" x="194.5" y="0" width="43.25" height="35.25" frameX="0" frameY="-5.75" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10007" x="0" y="140.5" width="38.75" height="28" frameX="-3" frameY="-9.75" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10008" x="122.25" y="72" width="32.75" height="22" frameX="-8.25" frameY="-13" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front left instancia 10009" x="81.75" y="190.25" width="39.5" height="22.5" frameX="-5.5" frameY="-14.5" frameWidth="50" frameHeight="41"/>
+	<SubTexture name="front right instancia 10000" x="36" y="0" width="42.5" height="40" frameX="-6.25" frameY="-0.25" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10001" x="36" y="40.5" width="46" height="34.75" frameX="-6.5" frameY="-3.5" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10002" x="0" y="169" width="38.5" height="23.75" frameX="-7.75" frameY="-13.75" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10003" x="163" y="137.75" width="34" height="30.75" frameX="-11" frameY="-5.25" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10004" x="37.75" y="194.25" width="37.25" height="21" frameX="-4.5" frameY="-17" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10005" x="82.5" y="72" width="39.25" height="32.75" frameX="-2.5" frameY="-8" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10006" x="194.5" y="35.75" width="40.5" height="35.25" frameX="-1.5" frameY="-6" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10007" x="79.5" y="137.75" width="41.25" height="28" frameX="0" frameY="-10" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10008" x="0" y="41" width="34.5" height="22" frameX="-5" frameY="-13.25" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front right instancia 10009" x="124.5" y="186.75" width="40.25" height="22.5" frameX="-2.5" frameY="-14.75" frameWidth="52.75" frameHeight="41.25"/>
+	<SubTexture name="front up instancia 10000" x="0" y="0" width="35.5" height="40.5" frameX="-7" frameY="-0.25" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10001" x="158" y="0" width="36" height="35.75" frameX="-7.75" frameY="-3.75" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10002" x="0" y="193.25" width="37.25" height="22.5" frameX="-9.75" frameY="-14.75" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10003" x="82.5" y="40.25" width="31.5" height="29" frameX="-11.75" frameY="-7.25" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10004" x="121.75" y="209.75" width="35.75" height="21" frameX="-5.75" frameY="-19.25" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10005" x="197.5" y="71.5" width="39.25" height="33.25" frameX="-1.25" frameY="-10" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10006" x="117.25" y="0" width="40.25" height="36" frameX="0" frameY="-8" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10007" x="157" y="36.5" width="36.5" height="28.5" frameX="-2.5" frameY="-12" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10008" x="165.25" y="169" width="31.25" height="22.25" frameX="-7.5" frameY="-15.5" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="front up instancia 10009" x="124.5" y="163" width="37" height="23.25" frameX="-5.75" frameY="-16.75" frameWidth="47.25" frameHeight="44"/>
+	<SubTexture name="miss cuerpo front instancia 10000" x="157" y="71.5" width="40" height="34.25" frameX="-6.75" frameY="0" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10001" x="82.25" y="105.25" width="38.75" height="32" frameX="-7.25" frameY="-2.25" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10002" x="201.5" y="219.5" width="38" height="19.75" frameX="-9.25" frameY="-12.5" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10003" x="36.5" y="236" width="34.5" height="18.25" frameX="-9.5" frameY="-12.75" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10004" x="147.75" y="257.75" width="35.5" height="16.75" frameX="-3.5" frameY="-15.75" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10005" x="40.25" y="108.25" width="40" height="28.25" frameX="-1.25" frameY="-6.75" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10006" x="121.5" y="106.25" width="41" height="31.75" frameX="0" frameY="-3.75" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10007" x="201.5" y="199" width="37.5" height="20" frameX="-2.25" frameY="-12.75" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10008" x="75.25" y="233.75" width="35.5" height="18.25" frameX="-3.75" frameY="-13.5" frameWidth="47.25" frameHeight="35.75"/>
+	<SubTexture name="miss cuerpo front instancia 10009" x="71.5" y="252.5" width="36" height="17.25" frameX="-5" frameY="-15.25" frameWidth="47.25" frameHeight="35.75"/>
+</TextureAtlas>

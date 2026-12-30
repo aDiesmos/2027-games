@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="montains_low.png">
+	<!-- Created with Adobe Animate version 22.0.7.214 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="rio instancia 10000" x="0" y="0" width="599.5" height="1682" rotated="true" />
+	<SubTexture name="rio instancia 10001" x="2314.5" y="0" width="518.5" height="1680" frameX="-1" frameY="-81" frameWidth="1682" frameHeight="599.5" rotated="true" />
+	<SubTexture name="rio instancia 10002" x="1201" y="0" width="566" height="1679.5" frameX="-1.5" frameY="-33.5" frameWidth="1682" frameHeight="599.5" rotated="true" />
+	<SubTexture name="rio instancia 10003" x="1768" y="0" width="545.5" height="1680" frameX="0" frameY="-54" frameWidth="1682" frameHeight="599.5" rotated="true" />
+	<SubTexture name="rio instancia 10004" x="600.5" y="0" width="599.5" height="1681" frameX="-1" frameY="0" frameWidth="1682" frameHeight="599.5" rotated="true" />
+</TextureAtlas>

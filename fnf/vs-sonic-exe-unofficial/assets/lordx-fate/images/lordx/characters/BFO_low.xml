@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="BFO_low.png">
+	<!-- Created with Adobe Animate version 24.0.12.3 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down instancia 10000" x="1836.5" y="895.5" width="405" height="377" frameX="-3.5" frameY="0" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10001" x="1836.5" y="895.5" width="405" height="377" frameX="-3.5" frameY="0" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10002" x="1814" y="1356" width="407" height="371.5" frameX="0" frameY="-5.5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10003" x="1814" y="1356" width="407" height="371.5" frameX="0" frameY="-5.5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10004" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10005" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10006" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10007" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10008" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10009" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10010" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10011" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10012" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="down instancia 10013" x="506.5" y="917.5" width="407" height="372" frameX="0" frameY="-5" frameWidth="408.5" frameHeight="377"/>
+	<SubTexture name="idle instancia 10000" x="1790" y="0" width="442" height="441" frameX="0" frameY="-8.5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10001" x="1790" y="0" width="442" height="441" frameX="0" frameY="-8.5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10002" x="1407.5" y="450" width="437.5" height="444.5" frameX="-2.5" frameY="-5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10003" x="1407.5" y="450" width="437.5" height="444.5" frameX="-2.5" frameY="-5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10004" x="1401" y="907" width="434.5" height="448" frameX="-4" frameY="-1.5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10005" x="1401" y="907" width="434.5" height="448" frameX="-4" frameY="-1.5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10006" x="1360" y="0" width="429" height="449" frameX="-7" frameY="-0.5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10007" x="1360" y="0" width="429" height="449" frameX="-7" frameY="-0.5" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10008" x="976.5" y="456.5" width="430" height="449.5" frameX="-6" frameY="0" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10009" x="976.5" y="456.5" width="430" height="449.5" frameX="-6" frameY="0" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10010" x="976.5" y="456.5" width="430" height="449.5" frameX="-6" frameY="0" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10011" x="976.5" y="456.5" width="430" height="449.5" frameX="-6" frameY="0" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10012" x="976.5" y="456.5" width="430" height="449.5" frameX="-6" frameY="0" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10013" x="976.5" y="456.5" width="430" height="449.5" frameX="-6" frameY="0" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="idle instancia 10014" x="976.5" y="456.5" width="430" height="449.5" frameX="-6" frameY="0" frameWidth="442.5" frameHeight="449.5"/>
+	<SubTexture name="left instancia 10000" x="0" y="0" width="522.5" height="457" frameX="0" frameY="0" frameWidth="523" frameHeight="457.5" />
+	<SubTexture name="left instancia 10001" x="0" y="0" width="522.5" height="457" frameX="0" frameY="0" frameWidth="523" frameHeight="457.5" />
+	<SubTexture name="left instancia 10002" x="0" y="458" width="505.5" height="456.5" frameX="-15.5" frameY="-0.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10003" x="0" y="458" width="505.5" height="456.5" frameX="-15.5" frameY="-0.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10004" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10005" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10006" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10007" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10008" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10009" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10010" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10011" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10012" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="left instancia 10013" x="0" y="915.5" width="505.5" height="455.5" frameX="-15.5" frameY="-1.5" frameWidth="523" frameHeight="457.5"/>
+	<SubTexture name="miss instancia 10000" x="931.5" y="1387" width="465.5" height="462" frameX="-4.5" frameY="0" frameWidth="470.5" frameHeight="463"/>
+	<SubTexture name="miss instancia 10001" x="506.5" y="458" width="469" height="458.5" frameX="0" frameY="-4.5" frameWidth="470.5" frameHeight="463"/>
+	<SubTexture name="right instancia 10000" x="939.5" y="0" width="419.5" height="455.5" frameX="-9" frameY="-1.5" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10001" x="939.5" y="0" width="419.5" height="455.5" frameX="-9" frameY="-1.5" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10002" x="1398" y="1387" width="415" height="457" frameX="-0.5" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10003" x="1398" y="1387" width="415" height="457" frameX="-0.5" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10004" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10005" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10006" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10007" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10008" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10009" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10010" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10011" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10012" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="right instancia 10013" x="523.5" y="0" width="415" height="457" frameX="0" frameY="0" frameWidth="428.5" frameHeight="457"/>
+	<SubTexture name="up instancia 10000" x="0" y="1372" width="459.5" height="478.5" frameX="-1.5" frameY="0" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10001" x="0" y="1372" width="459.5" height="478.5" frameX="-1.5" frameY="0" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10002" x="931.5" y="917.5" width="468.5" height="468.5" frameX="0" frameY="-10" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10003" x="931.5" y="917.5" width="468.5" height="468.5" frameX="0" frameY="-10" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10004" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10005" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10006" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10007" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10008" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10009" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10010" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10011" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10012" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+	<SubTexture name="up instancia 10013" x="460.5" y="1372" width="470" height="467" frameX="0" frameY="-11.5" frameWidth="470" frameHeight="479"/>
+</TextureAtlas>

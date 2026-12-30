@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="lyricgod_superlow.png">
+<SubTexture name="i0000" x="0" y="40.75" width="25.75" height="5.5" frameX="0" frameY="-7" frameWidth="179.25" frameHeight="40.25" rotated="true" />
+<SubTexture name="am0000" x="179.75" y="0" width="93.75" height="40.25" frameX="0" frameY="0" frameWidth="179.25" frameHeight="40.25" />
+<SubTexture name="god0000" x="0" y="0" width="179.25" height="40.25" frameX="0" frameY="0" frameWidth="179.25" frameHeight="40.25" />
+</TextureAtlas>

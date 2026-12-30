@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="water_superlow.png">
+<SubTexture name="idle0000" x="0" y="0" width="960" height="251.75" frameX="0" frameY="-288.25" frameWidth="960" frameHeight="540" />
+<SubTexture name="idle0001" x="0" y="251.75" width="960" height="251.75" frameX="0" frameY="-288.25" frameWidth="960" frameHeight="540" />
+<SubTexture name="idle0002" x="0" y="503.5" width="960" height="251.75" frameX="0" frameY="-288.25" frameWidth="960" frameHeight="540" />
+</TextureAtlas>

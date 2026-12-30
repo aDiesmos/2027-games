@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bfrunningfe-shoes_low.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Símbolo 102 instancia 10000" x="138.5" y="129" width="70" height="58" frameX="-15.5" frameY="-11.5" frameWidth="101.5" frameHeight="69.5"/>
+	<SubTexture name="Símbolo 102 instancia 10001" x="142" y="255" width="57.5" height="69.5" frameX="-16" frameY="-11" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="Símbolo 102 instancia 10002" x="274" y="306.5" width="52" height="73" frameX="-8.5" frameY="-15.5" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="Símbolo 102 instancia 10003" x="53.5" y="356.5" width="68.5" height="45" frameX="0" frameY="-18.5" frameWidth="101.5" frameHeight="69.5"/>
+	<SubTexture name="Símbolo 102 instancia 10004" x="0" y="242.5" width="63.5" height="63" frameX="-36.5" frameY="-2.5" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="Símbolo 102 instancia 10005" x="72.5" y="125" width="65" height="62.5" frameX="-38.5" frameY="0" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="Símbolo 102 instancia 10006" x="363" y="136" width="59.5" height="68" frameX="-28.5" frameY="-4.5" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="Símbolo 102 instancia 10007" x="376" y="420" width="43.5" height="51" frameX="-31" frameY="-13" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="dz2 instancia 10000" x="64.5" y="188.5" width="79" height="51" frameX="-18.5" frameY="-10" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="dz2 instancia 10001" x="282.5" y="195" width="79" height="51" frameX="-19" frameY="-9.5" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="dz2 instancia 10002" x="327" y="332" width="82.5" height="45.5" frameX="-10.5" frameY="-11.5" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="dz2 instancia 10003" x="327" y="378.5" width="79" height="40.5" frameX="0" frameY="-14.5" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="dz2 instancia 10004" x="209.5" y="178" width="72" height="56" frameX="-42.5" frameY="-2" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="dz2 instancia 10005" x="0" y="120" width="71.5" height="57" frameX="-44.5" frameY="0" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="dz2 instancia 10006" x="213.5" y="124.5" width="77.5" height="52.5" frameX="-33" frameY="-4" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="dz2 instancia 10007" x="44.5" y="402.5" width="59.5" height="38.5" frameX="-35.5" frameY="-11.5" frameWidth="116.5" frameHeight="61.5"/>
+	<SubTexture name="lz2 instancia 10000" x="345" y="272.5" width="68" height="58.5" frameX="-11" frameY="-12.5" frameWidth="86.5" frameHeight="71"/>
+	<SubTexture name="lz2 instancia 10001" x="206.5" y="235" width="68" height="59" frameX="-11" frameY="-11.5" frameWidth="86.5" frameHeight="71"/>
+	<SubTexture name="lz2 instancia 10002" x="200.5" y="295" width="72.5" height="54" frameX="-3.5" frameY="-17" frameWidth="86.5" frameHeight="71"/>
+	<SubTexture name="lz2 instancia 10003" x="192.5" y="401" width="67" height="44" frameX="0" frameY="-21.5" frameWidth="86.5" frameHeight="71"/>
+	<SubTexture name="lz2 instancia 10004" x="64.5" y="294" width="64.5" height="61.5" frameX="-24.5" frameY="-3" frameWidth="86.5" frameHeight="71" rotated="true" />
+	<SubTexture name="lz2 instancia 10005" x="362.5" y="205" width="60.5" height="66.5" frameX="-26" frameY="0" frameWidth="86.5" frameHeight="71"/>
+	<SubTexture name="lz2 instancia 10006" x="144.5" y="188" width="61" height="66" frameX="-16" frameY="-5" frameWidth="86.5" frameHeight="71" rotated="true" />
+	<SubTexture name="lz2 instancia 10007" x="260.5" y="429" width="49" height="43" frameX="-19.5" frameY="-19.5" frameWidth="86.5" frameHeight="71"/>
+	<SubTexture name="miss pie1 instancia 10000" x="138.5" y="129" width="70" height="58" frameX="-15.5" frameY="-11.5" frameWidth="101.5" frameHeight="69.5"/>
+	<SubTexture name="miss pie1 instancia 10001" x="292" y="136" width="70" height="58" frameX="-16" frameY="-11" frameWidth="101.5" frameHeight="69.5"/>
+	<SubTexture name="miss pie1 instancia 10002" x="0" y="306.5" width="52.5" height="73" frameX="-8.5" frameY="-15.5" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="miss pie1 instancia 10003" x="123" y="396" width="68.5" height="44.5" frameX="0" frameY="-19" frameWidth="101.5" frameHeight="69.5"/>
+	<SubTexture name="miss pie1 instancia 10004" x="0" y="178" width="63.5" height="63.5" frameX="-36.5" frameY="-2.5" frameWidth="101.5" frameHeight="69.5"/>
+	<SubTexture name="miss pie1 instancia 10005" x="147.5" y="64.5" width="65" height="63.5" frameX="-38" frameY="0" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="miss pie1 instancia 10006" x="357.5" y="66" width="59.5" height="69" frameX="-28" frameY="-4.5" frameWidth="101.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="miss pie1 instancia 10007" x="323.5" y="420" width="51.5" height="43.5" frameX="-31" frameY="-13.5" frameWidth="101.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10000" x="72.5" y="66" width="72" height="58" frameX="-21.5" frameY="-11.5" frameWidth="94.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10001" x="284" y="66" width="72.5" height="57.5" frameX="-22" frameY="-11" frameWidth="94.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10002" x="64.5" y="240.5" width="76.5" height="52.5" frameX="-13" frameY="-15.5" frameWidth="94.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10003" x="130" y="350" width="76" height="45" frameX="0" frameY="-18.5" frameWidth="94.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10004" x="147.5" y="0" width="68" height="63.5" frameX="-22.5" frameY="-2.5" frameWidth="94.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10005" x="77.5" y="0" width="69" height="65" frameX="-23.5" frameY="0" frameWidth="94.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10006" x="0" y="0" width="76.5" height="59.5" frameX="-9.5" frameY="-4.5" frameWidth="94.5" frameHeight="69.5"/>
+	<SubTexture name="rz1 instancia 10007" x="0" y="380.5" width="43.5" height="60" frameX="-13" frameY="-13" frameWidth="94.5" frameHeight="69.5" rotated="true" />
+	<SubTexture name="uz2 instancia 10000" x="290.5" y="0" width="65.5" height="65" frameX="-6.5" frameY="-9.5" frameWidth="79.5" frameHeight="74.5"/>
+	<SubTexture name="uz2 instancia 10001" x="357" y="0" width="65.5" height="65" frameX="-7" frameY="-9" frameWidth="79.5" frameHeight="74.5"/>
+	<SubTexture name="uz2 instancia 10002" x="275.5" y="247" width="68.5" height="58.5" frameX="0" frameY="-14" frameWidth="79.5" frameHeight="74.5"/>
+	<SubTexture name="uz2 instancia 10003" x="207" y="350" width="64" height="50" frameX="-1" frameY="-14" frameWidth="79.5" frameHeight="74.5"/>
+	<SubTexture name="uz2 instancia 10004" x="0" y="60.5" width="71.5" height="58.5" frameX="-19.5" frameY="-3" frameWidth="79.5" frameHeight="74.5" rotated="true" />
+	<SubTexture name="uz2 instancia 10005" x="216.5" y="0" width="73" height="58.5" frameX="-21" frameY="0" frameWidth="79.5" frameHeight="74.5" rotated="true" />
+	<SubTexture name="uz2 instancia 10006" x="216.5" y="59.5" width="66.5" height="63.5" frameX="-14" frameY="-5.5" frameWidth="79.5" frameHeight="74.5" rotated="true" />
+	<SubTexture name="uz2 instancia 10007" x="272" y="380.5" width="50.5" height="47.5" frameX="-16" frameY="-16.5" frameWidth="79.5" frameHeight="74.5"/>
+</TextureAtlas>

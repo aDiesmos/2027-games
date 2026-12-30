@@ -1,0 +1,9 @@
+{
+	"bpm": 190,
+	"sprites": [
+		{"role": "background", "image": "NewTitleMenuBG", "animations": [{"name": "idle", "prefix": "TitleMenuSSBG instance 1", "fps": 24, "loop": true}],
+			"alpha": 0.75, "scale": 3, "screenCenter": "xy"},
+		{"name": "logo", "image": "titlescreen/sxLogo", "scale": 0.5, "updateHitbox": false, "screenCenter": "xy"},
+		{"role": "pressEnter", "image": "titlescreen/sxTitleEnter", "screenCenter": "xy"}
+	]
+}

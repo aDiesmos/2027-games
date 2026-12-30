@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="obstaclesfinal_low.png">
+<SubTexture name="10000" x="141" y="0" width="77" height="74.5" frameX="-83" frameY="-83" frameWidth="240" frameHeight="240" />
+<SubTexture name="20000" x="88.5" y="145.5" width="58" height="75.5" frameX="-80" frameY="-92" frameWidth="240" frameHeight="240" rotated="true" />
+<SubTexture name="30000" x="0" y="0" width="140" height="136.5" frameX="-52" frameY="-46" frameWidth="240" frameHeight="240" />
+<SubTexture name="40000" x="141" y="75.5" width="76" height="69" frameX="-85.5" frameY="-82" frameWidth="240" frameHeight="240" rotated="true" />
+<SubTexture name="50000" x="0" y="194" width="86.5" height="49" frameX="-80.5" frameY="-93" frameWidth="240" frameHeight="240" />
+<SubTexture name="60000" x="0" y="137.5" width="87.5" height="55.5" frameX="-73" frameY="-93.5" frameWidth="240" frameHeight="240" />
+<SubTexture name="70000" x="147.5" y="145.5" width="62" height="61.5" frameX="-89.5" frameY="-89" frameWidth="240" frameHeight="240" rotated="true" />
+</TextureAtlas>

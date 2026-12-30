@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sunky_low.png">
+	<SubTexture name="danceLeft0000" x="0" y="0" width="217" height="116"/>
+	<SubTexture name="danceLeft0001" x="218" y="0" width="217" height="116"/>
+	<SubTexture name="danceLeft0002" x="436" y="0" width="217" height="116"/>
+	<SubTexture name="danceLeft0003" x="654" y="0" width="217" height="116"/>
+	<SubTexture name="danceLeft0004" x="872" y="0" width="217" height="116"/>
+	<SubTexture name="danceLeft0005" x="1090" y="0" width="217" height="116"/>
+	<SubTexture name="danceLeft0006" x="1308" y="0" width="217" height="116"/>
+	<SubTexture name="danceRight0000" x="0" y="117" width="217" height="116"/>
+	<SubTexture name="danceRight0001" x="218" y="117" width="217" height="116"/>
+	<SubTexture name="danceRight0002" x="436" y="117" width="217" height="116"/>
+	<SubTexture name="danceRight0003" x="654" y="117" width="217" height="116"/>
+	<SubTexture name="danceRight0004" x="872" y="117" width="217" height="116"/>
+	<SubTexture name="danceRight0005" x="1090" y="117" width="217" height="116"/>
+	<SubTexture name="danceRight0006" x="1308" y="117" width="217" height="116"/>
+</TextureAtlas>

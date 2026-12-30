@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="fateP33larga_low.png" width="2659.5" height="2781.5">
+	<SubTexture name="LX down instancia 10000.png" x="2113" y="1603.5" width="310.5" height="303" frameX="-21" frameY="-4.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10001.png" x="2113" y="1603.5" width="310.5" height="303" frameX="-21" frameY="-4.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10002.png" x="1797.5" y="1339" width="314.5" height="297.5" frameX="-20" frameY="0" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10003.png" x="1797.5" y="1339" width="314.5" height="297.5" frameX="-20" frameY="0" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10004.png" x="2106" y="1907.5" width="305" height="299" frameX="-19" frameY="-9.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10005.png" x="2106" y="1907.5" width="305" height="299" frameX="-19" frameY="-9.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10006.png" x="2005.5" y="2207.5" width="304.5" height="271.5" frameX="-19" frameY="-43" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10007.png" x="2005.5" y="2207.5" width="304.5" height="271.5" frameX="-19" frameY="-43" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10008.png" x="2242.5" y="0" width="272" height="301" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10009.png" x="2242.5" y="0" width="272" height="301" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10010.png" x="2242.5" y="0" width="272" height="301" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10011.png" x="2242.5" y="0" width="272" height="301" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10012.png" x="2242.5" y="0" width="272" height="301" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10013.png" x="2242.5" y="0" width="272" height="301" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10014.png" x="1703.5" y="1940.5" width="301" height="272" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10015.png" x="1703.5" y="1940.5" width="301" height="272" frameX="-18.5" frameY="-42.5" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10016.png" x="1703.5" y="2213.5" width="299" height="268" frameX="-24.5" frameY="-48" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10017.png" x="1703.5" y="2213.5" width="299" height="268" frameX="-24.5" frameY="-48" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10018.png" x="1428" y="1651" width="298" height="285" frameX="-38.5" frameY="-18.5" frameWidth="364" frameHeight="352" rotated="true" />
+	<SubTexture name="LX down instancia 10019.png" x="375" y="313" width="364" height="335.5" frameX="0" frameY="-16.5" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10020.png" x="375" y="313" width="364" height="335.5" frameX="0" frameY="-16.5" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10021.png" x="740" y="647" width="357.5" height="334.5" frameX="-4" frameY="-15" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX down instancia 10022.png" x="740" y="647" width="357.5" height="334.5" frameX="-4" frameY="-15" frameWidth="364" frameHeight="352"/>
+	<SubTexture name="LX left instancia 10000.png" x="2173.5" y="1320.5" width="321" height="282" frameX="-6" frameY="-11" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10001.png" x="2173.5" y="1320.5" width="321" height="282" frameX="-6" frameY="-11" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10002.png" x="0" y="2011" width="323.5" height="299" frameX="-5.5" frameY="-7.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10003.png" x="0" y="2011" width="323.5" height="299" frameX="-5.5" frameY="-7.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10004.png" x="333.5" y="1996" width="325" height="299.5" rotated="true" frameX="-5.5" frameY="-6.5" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10005.png" x="333.5" y="1996" width="325" height="299.5" rotated="true" frameX="-5.5" frameY="-6.5" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10006.png" x="2205" y="336.5" width="290" height="326" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10007.png" x="2205" y="336.5" width="290" height="326" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10008.png" x="668" y="1651" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10009.png" x="668" y="1651" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10010.png" x="333.5" y="1706.5" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10011.png" x="333.5" y="1706.5" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10012.png" x="333.5" y="1706.5" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10013.png" x="333.5" y="1706.5" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10014.png" x="660.5" y="1940.5" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10015.png" x="660.5" y="1940.5" width="326" height="288.5" frameX="-5.5" frameY="-5.5" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10016.png" x="2173.5" y="1028.5" width="323.5" height="291" rotated="true" frameX="-5.5" frameY="-8" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10017.png" x="2173.5" y="1028.5" width="323.5" height="291" rotated="true" frameX="-5.5" frameY="-8" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10018.png" x="1797.5" y="1637.5" width="307.5" height="302" frameX="-5" frameY="-25" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10019.png" x="358.5" y="984.5" width="333.5" height="361.5" frameX="0" frameY="-2" frameWidth="361.5" frameHeight="335.5" rotated="true" />
+	<SubTexture name="LX left instancia 10020.png" x="0" y="1291.5" width="333.5" height="361" rotated="true" frameX="0" frameY="-2" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10021.png" x="1884.5" y="0" width="357" height="335.5" frameX="-1" frameY="0" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX left instancia 10022.png" x="1489" y="312" width="356.5" height="335.5" frameX="-1" frameY="0" frameWidth="361.5" frameHeight="335.5"/>
+	<SubTexture name="LX right instancia 10000.png" x="2003.5" y="2480" width="432.5" height="267" frameX="-42.5" frameY="-34.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10001.png" x="2003.5" y="2480" width="432.5" height="267" frameX="-42.5" frameY="-34.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10002.png" x="659.5" y="2230" width="260" height="455.5" rotated="true" frameX="-25.5" frameY="-47" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10003.png" x="659.5" y="2230" width="260" height="455.5" rotated="true" frameX="-25.5" frameY="-47" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10004.png" x="1428" y="1937" width="274.5" height="439.5" rotated="true" frameX="-25.5" frameY="-48.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10005.png" x="1428" y="1937" width="274.5" height="439.5" rotated="true" frameX="-25.5" frameY="-48.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10006.png" x="987.5" y="1977.5" width="416.5" height="263" frameX="-37.5" frameY="-47" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10007.png" x="987.5" y="1977.5" width="416.5" height="263" frameX="-37.5" frameY="-47" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10008.png" x="920.5" y="2241.5" width="416.5" height="259.5" frameX="-35.5" frameY="-45.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10009.png" x="920.5" y="2241.5" width="416.5" height="259.5" frameX="-35.5" frameY="-45.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10010.png" x="1338" y="2482.5" width="416.5" height="259" frameX="-34.5" frameY="-45.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10011.png" x="1338" y="2482.5" width="416.5" height="259" frameX="-34.5" frameY="-45.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10012.png" x="1338" y="2482.5" width="416.5" height="259" frameX="-34.5" frameY="-45.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10013.png" x="1338" y="2482.5" width="416.5" height="259" frameX="-34.5" frameY="-45.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10014.png" x="1338" y="2482.5" width="416.5" height="259" frameX="-34.5" frameY="-45.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10015.png" x="0" y="2311" width="259.5" height="417" rotated="true" frameX="-34" frameY="-45" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10016.png" x="324.5" y="2296.5" width="260" height="416" rotated="true" frameX="-34.5" frameY="-44" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10017.png" x="324.5" y="2296.5" width="260" height="416" rotated="true" frameX="-34.5" frameY="-44" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10018.png" x="920.5" y="2502" width="405.5" height="258.5" frameX="0" frameY="-44" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10019.png" x="1077" y="1314.5" width="362.5" height="333" frameX="-27" frameY="-1.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10020.png" x="1077" y="1314.5" width="362.5" height="333" frameX="-27" frameY="-1.5" frameWidth="481" frameHeight="334.5"/>
+	<SubTexture name="LX right instancia 10021.png" x="1135" y="620.5" width="334.5" height="358" frameX="-30" frameY="0" frameWidth="481" frameHeight="334.5" rotated="true" />
+	<SubTexture name="LX right instancia 10022.png" x="1135" y="620.5" width="334.5" height="358" frameX="-30" frameY="0" frameWidth="481" frameHeight="334.5" rotated="true" />
+	<SubTexture name="LX up instancia 10000.png" x="0" y="0" width="394" height="306.5" frameX="-13.5" frameY="0" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10001.png" x="0" y="0" width="394" height="306.5" frameX="-13.5" frameY="0" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10002.png" x="1144.5" y="0" width="371.5" height="305" frameX="-13.5" frameY="-22" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10003.png" x="1144.5" y="0" width="371.5" height="305" frameX="-13.5" frameY="-22" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10004.png" x="770.5" y="0" width="373" height="309" frameX="-9.5" frameY="-20.5" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10005.png" x="770.5" y="0" width="373" height="309" frameX="-9.5" frameY="-20.5" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10006.png" x="0" y="307.5" width="374" height="311.5" frameX="-7" frameY="-19.5" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10007.png" x="0" y="307.5" width="374" height="311.5" frameX="-7" frameY="-19.5" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10008.png" x="395" y="0" width="374.5" height="312" frameX="-6.5" frameY="-19" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10009.png" x="395" y="0" width="374.5" height="312" frameX="-6.5" frameY="-19" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10010.png" x="395" y="0" width="374.5" height="312" frameX="-6.5" frameY="-19" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10011.png" x="395" y="0" width="374.5" height="312" frameX="-6.5" frameY="-19" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10012.png" x="395" y="0" width="374.5" height="312" frameX="-6.5" frameY="-19" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10013.png" x="1517" y="0" width="366.5" height="311" frameX="-7" frameY="-27" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10014.png" x="1517" y="0" width="366.5" height="311" frameX="-7" frameY="-27" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10015.png" x="1517" y="0" width="366.5" height="311" frameX="-7" frameY="-27" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10016.png" x="1144.5" y="306" width="343.5" height="313.5" frameX="-3" frameY="-54.5" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10017.png" x="1144.5" y="306" width="343.5" height="313.5" frameX="-3" frameY="-54.5" frameWidth="373.5" frameHeight="430" rotated="true" />
+	<SubTexture name="LX up instancia 10018.png" x="1053.5" y="1648.5" width="373.5" height="328" frameX="0" frameY="-84.5" frameWidth="373.5" frameHeight="430"/>
+	<SubTexture name="LX up instancia 10019.png" x="770.5" y="310" width="363.5" height="336" frameX="-5.5" frameY="-92" frameWidth="373.5" frameHeight="430"/>
+	<SubTexture name="LX up instancia 10020.png" x="770.5" y="310" width="363.5" height="336" frameX="-5.5" frameY="-92" frameWidth="373.5" frameHeight="430"/>
+	<SubTexture name="LX up instancia 10021.png" x="0" y="620" width="359" height="335.5" frameX="-8.5" frameY="-94.5" frameWidth="373.5" frameHeight="430"/>
+	<SubTexture name="LX up instancia 10022.png" x="0" y="620" width="359" height="335.5" frameX="-8.5" frameY="-94.5" frameWidth="373.5" frameHeight="430"/>
+	<SubTexture name="LX up instancia 10023.png" x="0" y="620" width="359" height="335.5" frameX="-8.5" frameY="-94.5" frameWidth="373.5" frameHeight="430"/>
+	<SubTexture name="LX up instancia 10024.png" x="0" y="620" width="359" height="335.5" frameX="-8.5" frameY="-94.5" frameWidth="373.5" frameHeight="430"/>
+	<SubTexture name="idle instancia 10000.png" x="0" y="956.5" width="357.5" height="334" frameX="-0.5" frameY="0" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10001.png" x="719" y="982.5" width="357" height="334" frameX="-1" frameY="0" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10002.png" x="1846.5" y="336.5" width="357.5" height="334" frameX="-0.5" frameY="0" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10003.png" x="1470.5" y="648.5" width="357.5" height="334" frameX="-0.5" frameY="0" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10004.png" x="360" y="649.5" width="358" height="334" frameX="-0.5" frameY="0" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10005.png" x="1098.5" y="979.5" width="357.5" height="334" frameX="-1" frameY="0" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10006.png" x="360" y="649.5" width="358" height="334" frameX="-0.5" frameY="0" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10007.png" x="1829" y="671.5" width="358.5" height="333.5" frameX="0" frameY="-0.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10008.png" x="1457" y="983.5" width="358" height="333.5" frameX="-0.5" frameY="-0.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10009.png" x="1829" y="671.5" width="358.5" height="333.5" frameX="0" frameY="-0.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10010.png" x="693" y="1317.5" width="359.5" height="332.5" frameX="0" frameY="-1.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10011.png" x="334.5" y="1347" width="332.5" height="358.5" frameX="-0.5" frameY="-1.5" frameWidth="359.5" frameHeight="334.5" rotated="true" />
+	<SubTexture name="idle instancia 10012.png" x="693" y="1317.5" width="359.5" height="332.5" frameX="0" frameY="-1.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10013.png" x="0" y="1653.5" width="332.5" height="356.5" frameX="-2" frameY="-1" frameWidth="359.5" frameHeight="334.5" rotated="true" />
+	<SubTexture name="idle instancia 10014.png" x="2188.5" y="671.5" width="332.5" height="356" frameX="-2.5" frameY="-1" frameWidth="359.5" frameHeight="334.5" rotated="true" />
+	<SubTexture name="idle instancia 10015.png" x="0" y="1653.5" width="332.5" height="356.5" frameX="-2" frameY="-1" frameWidth="359.5" frameHeight="334.5" rotated="true" />
+	<SubTexture name="idle instancia 10016.png" x="1816" y="1006" width="356.5" height="332" frameX="-1" frameY="-2.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10017.png" x="1440.5" y="1318" width="356" height="332" frameX="-1.5" frameY="-2.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10018.png" x="1816" y="1006" width="356.5" height="332" frameX="-1" frameY="-2.5" frameWidth="359.5" frameHeight="334.5"/>
+	<SubTexture name="idle instancia 10019.png" x="1440.5" y="1318" width="356" height="332" frameX="-1.5" frameY="-2.5" frameWidth="359.5" frameHeight="334.5"/>
+</TextureAtlas>

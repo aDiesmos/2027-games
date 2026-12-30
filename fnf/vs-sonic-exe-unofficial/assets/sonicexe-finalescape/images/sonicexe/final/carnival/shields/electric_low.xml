@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="electric_low.png">
+<SubTexture name="idle0000" x="0" y="487.5" width="444" height="245" frameX="-212" frameY="-44" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0001" x="0" y="0" width="542" height="486.5" frameX="0" frameY="0" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0002" x="445" y="699" width="444" height="243" frameX="-217.5" frameY="-41.5" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0003" x="0" y="0" width="542" height="486.5" frameX="0" frameY="0" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0004" x="445" y="943" width="438" height="216.5" frameX="-149" frameY="-45" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0005" x="0" y="0" width="542" height="486.5" frameX="0" frameY="0" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0006" x="543" y="442.5" width="449.5" height="255.5" frameX="-20" frameY="-40" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0007" x="0" y="0" width="542" height="486.5" frameX="0" frameY="0" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0008" x="0" y="733.5" width="444" height="229" frameX="-23" frameY="-42.5" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0009" x="543" y="0" width="442" height="441.5" frameX="-19.5" frameY="-43" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0010" x="0" y="0" width="542" height="486.5" frameX="0" frameY="0" frameWidth="484.5" frameHeight="540" rotated="true" />
+<SubTexture name="idle0011" x="0" y="0" width="542" height="486.5" frameX="0" frameY="0" frameWidth="484.5" frameHeight="540" rotated="true" />
+</TextureAtlas>

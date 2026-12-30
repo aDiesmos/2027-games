@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="majin_superlow.png">
+	<SubTexture name="danceLeft0000" x="0" y="0" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0001" x="110" y="0" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0002" x="220" y="0" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0003" x="330" y="0" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0004" x="440" y="0" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0005" x="550" y="0" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0006" x="0" y="66.75" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0007" x="110" y="66.75" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0008" x="220" y="66.75" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0009" x="330" y="66.75" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0010" x="440" y="66.75" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0011" x="550" y="66.75" width="109.5" height="66.25"/>
+	<SubTexture name="danceLeft0012" x="0" y="133.5" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0000" x="110" y="133.5" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0001" x="220" y="133.5" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0002" x="330" y="133.5" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0003" x="440" y="133.5" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0004" x="550" y="133.5" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0005" x="0" y="200.25" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0006" x="110" y="200.25" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0007" x="220" y="200.25" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0008" x="330" y="200.25" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0009" x="440" y="200.25" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0010" x="550" y="200.25" width="109.5" height="66.25"/>
+	<SubTexture name="danceRight0011" x="0" y="267" width="109.5" height="66.25"/>
+</TextureAtlas>

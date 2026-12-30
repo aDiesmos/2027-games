@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="static-flashback_low.png">
+<SubTexture name="static-flashback static0000" x="0" y="0" width="640" height="360" frameX="0" frameY="0" frameWidth="640" frameHeight="360" />
+<SubTexture name="static-flashback static0001" x="641" y="0" width="640" height="360" frameX="0" frameY="0" frameWidth="640" frameHeight="360" />
+<SubTexture name="static-flashback static0002" x="1282" y="0" width="640" height="360" frameX="0" frameY="0" frameWidth="640" frameHeight="360" />
+<SubTexture name="static-flashback static0003" x="0" y="722" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0004" x="0" y="1363" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0005" x="0" y="361" width="640" height="360" frameX="0" frameY="0" frameWidth="640" frameHeight="360" />
+<SubTexture name="static-flashback static0006" x="361" y="722" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0007" x="361" y="1363" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0008" x="641" y="361" width="640" height="360" frameX="0" frameY="0" frameWidth="640" frameHeight="360" />
+<SubTexture name="static-flashback static0009" x="1282" y="361" width="640" height="360" frameX="0" frameY="0" frameWidth="640" frameHeight="360" />
+<SubTexture name="static-flashback static0010" x="722" y="722" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0011" x="722" y="1363" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0012" x="1083" y="722" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0013" x="1083" y="1363" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0014" x="1444" y="722" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+<SubTexture name="static-flashback static0015" x="1444" y="1363" width="360" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="360" rotated="true" />
+</TextureAtlas>
