@@ -1,0 +1,114 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="EX_GF.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GF Dancing Beat0000" x="0.25" y="0.25" width="175.75" height="160" frameX="0" frameY="-3.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0001" x="0.25" y="0.25" width="175.75" height="160" frameX="0" frameY="-3.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0002" x="176.25" y="0.25" width="174.75" height="160" frameX="-0.5" frameY="-3.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0003" x="351.25" y="0.25" width="174.75" height="160" frameX="-0.5" frameY="-3.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0004" x="526.25" y="0.25" width="174.75" height="159.5" frameX="-0.5" frameY="-4" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0005" x="526.25" y="0.25" width="174.75" height="159.5" frameX="-0.5" frameY="-4" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0006" x="701.25" y="0.25" width="174.75" height="160" frameX="-0.5" frameY="-3.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0007" x="876.25" y="0.25" width="174.75" height="162" frameX="-0.5" frameY="-1.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0008" x="876.25" y="0.25" width="174.75" height="162" frameX="-0.5" frameY="-1.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0009" x="1051.25" y="0.25" width="174.75" height="162.25" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0010" x="1051.25" y="0.25" width="174.75" height="162.25" frameX="-0.5" frameY="-1.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0011" x="1226.25" y="0.25" width="174.75" height="162.5" frameX="-0.5" frameY="-1" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0012" x="1226.25" y="0.25" width="174.75" height="162.5" frameX="-0.5" frameY="-1" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0013" x="1401.25" y="0.25" width="175.75" height="161.25" frameX="0" frameY="-2.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0014" x="1401.25" y="0.25" width="175.75" height="161.25" frameX="0" frameY="-2.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0015" x="1577.25" y="0.25" width="174.75" height="160.25" frameX="-0.5" frameY="-3.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0016" x="1752.25" y="0.25" width="174.75" height="160.25" frameX="-0.5" frameY="-3.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0017" x="0.25" y="163" width="174.75" height="160.75" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0018" x="0.25" y="163" width="174.75" height="160.75" frameX="-0.5" frameY="-2.75" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0019" x="175.25" y="163" width="174.75" height="162.75" frameX="-0.5" frameY="-0.75" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0020" x="350.25" y="163" width="174.75" height="163.25" frameX="-0.5" frameY="-0.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0021" x="350.25" y="163" width="174.75" height="163.25" frameX="-0.5" frameY="-0.25" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0022" x="525.25" y="163" width="174.75" height="163" frameX="-0.5" frameY="-0.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0023" x="525.25" y="163" width="174.75" height="163" frameX="-0.5" frameY="-0.5" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0024" x="700.25" y="163" width="174.75" height="163.5" frameX="-0.5" frameY="0" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="GF Dancing Beat0025" x="875.25" y="163" width="174.75" height="162.75" frameX="-0.5" frameY="-0.75" frameWidth="175.75" frameHeight="163.5"/>
+	<SubTexture name="change0000" x="1050.25" y="163" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0001" x="1226.5" y="163" width="176" height="162.75" frameX="0" frameY="-0.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0002" x="1226.5" y="163" width="176" height="162.75" frameX="0" frameY="-0.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0003" x="1402.75" y="163" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0004" x="1402.75" y="163" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0005" x="1579" y="163" width="176" height="162.5" frameX="0" frameY="-0.5" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0006" x="1755.25" y="163" width="176" height="162.75" frameX="0" frameY="-0.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0007" x="0.25" y="326.75" width="176" height="162" frameX="0" frameY="-1" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0008" x="176.5" y="326.75" width="176" height="162" frameX="0" frameY="-1" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0009" x="352.75" y="326.75" width="176" height="161.75" frameX="0" frameY="-1.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0010" x="352.75" y="326.75" width="176" height="161.75" frameX="0" frameY="-1.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0011" x="529" y="326.75" width="176" height="162" frameX="0" frameY="-1" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0012" x="705.25" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0013" x="881.5" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0014" x="1057.75" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0015" x="1057.75" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0016" x="1234" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0017" x="1410.25" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0018" x="1586.5" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0019" x="1762.75" y="326.75" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0020" x="0.25" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0021" x="176.5" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0022" x="352.75" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0023" x="352.75" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0024" x="529" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0025" x="705.25" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0026" x="705.25" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0027" x="881.5" y="489.25" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0028" x="1057.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0029" x="1057.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0030" x="1234" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0031" x="1234" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0032" x="1410.25" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0033" x="1586.5" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0034" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0035" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0036" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0037" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0038" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0039" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0040" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0041" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0042" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0043" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0044" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0045" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0046" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0047" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0048" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0049" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0050" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0051" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0052" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0053" x="1762.75" y="489.25" width="176" height="163"/>
+	<SubTexture name="change0054" x="0.25" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0055" x="176.5" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0056" x="176.5" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0057" x="352.75" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0058" x="529" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0059" x="705.25" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0060" x="881.5" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0061" x="1057.75" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0062" x="1234" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0063" x="1410.25" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0064" x="1410.25" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0065" x="1586.5" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0066" x="1586.5" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0067" x="1762.75" y="652.5" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0068" x="529" y="326.75" width="176" height="162" frameX="0" frameY="-1" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0069" x="529" y="326.75" width="176" height="162" frameX="0" frameY="-1" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0070" x="352.75" y="326.75" width="176" height="161.75" frameX="0" frameY="-1.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0071" x="352.75" y="326.75" width="176" height="161.75" frameX="0" frameY="-1.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0072" x="1402.75" y="163" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0073" x="1402.75" y="163" width="176" height="162.25" frameX="0" frameY="-0.75" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0074" x="0.25" y="815" width="176" height="162.5" frameX="0" frameY="-0.5" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0075" x="0.25" y="815" width="176" height="162.5" frameX="0" frameY="-0.5" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0076" x="176.5" y="815" width="176" height="162.75" frameX="0" frameY="-0.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0077" x="176.5" y="815" width="176" height="162.75" frameX="0" frameY="-0.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0078" x="352.75" y="815" width="176" height="162" frameX="0" frameY="-1" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0079" x="352.75" y="815" width="176" height="162" frameX="0" frameY="-1" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0080" x="529" y="815" width="176" height="162.75" frameX="0" frameY="-0.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0081" x="705.25" y="815" width="176" height="162.75" frameX="0" frameY="-0.25" frameWidth="176" frameHeight="163"/>
+	<SubTexture name="change0082" x="881.5" y="815" width="176" height="162.5" frameX="0" frameY="-0.5" frameWidth="176" frameHeight="163"/>
+</TextureAtlas>

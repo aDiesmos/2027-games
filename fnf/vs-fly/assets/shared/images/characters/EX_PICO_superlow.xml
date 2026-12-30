@@ -1,0 +1,55 @@
+﻿<?xml version="0.25" encoding="utf-8"?>
+<TextureAtlas imagePath="EX_PICO.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Down instance 10000" x="0.25" y="0.25" width="89.25" height="114" frameX="-2" frameY="-3.75" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10001" x="0.25" y="0.25" width="89.25" height="114" frameX="-2" frameY="-3.75" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10002" x="89.75" y="0.25" width="88" height="115.5" frameX="-3.25" frameY="-2.5" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10003" x="89.75" y="0.25" width="88" height="115.5" frameX="-3.25" frameY="-2.5" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10004" x="178" y="0.25" width="85" height="118.25" frameX="-6.25" frameY="0" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10005" x="178" y="0.25" width="85" height="118.25" frameX="-6.25" frameY="0" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10006" x="263.25" y="0.25" width="89.5" height="117.25" frameX="-1.5" frameY="-1" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10007" x="263.25" y="0.25" width="89.5" height="117.25" frameX="-1.5" frameY="-1" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Down instance 10008" x="353" y="0.25" width="91.75" height="117.25" frameX="0" frameY="-1" frameWidth="91.75" frameHeight="118.25"/>
+	<SubTexture name="Idle instance 10000" x="445" y="0.25" width="99.25" height="113.25" frameX="0" frameY="-2.75" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10001" x="445" y="0.25" width="99.25" height="113.25" frameX="0" frameY="-2.75" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10002" x="544.5" y="0.25" width="94.75" height="114.25" frameX="-3.25" frameY="-1.75" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10003" x="544.5" y="0.25" width="94.75" height="114.25" frameX="-3.25" frameY="-1.75" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10004" x="639.5" y="0.25" width="87.25" height="115.25" frameX="-6.5" frameY="-0.75" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10005" x="639.5" y="0.25" width="87.25" height="115.25" frameX="-6.5" frameY="-0.75" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10006" x="727" y="0.25" width="87.25" height="115.75" frameX="-4.25" frameY="-0.25" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10007" x="727" y="0.25" width="87.25" height="115.75" frameX="-4.25" frameY="-0.25" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10008" x="814.5" y="0.25" width="88.25" height="116" frameX="-3" frameY="0" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10009" x="814.5" y="0.25" width="88.25" height="116" frameX="-3" frameY="0" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10010" x="814.5" y="0.25" width="88.25" height="116" frameX="-3" frameY="0" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10011" x="814.5" y="0.25" width="88.25" height="116" frameX="-3" frameY="0" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10012" x="903" y="0.25" width="85" height="115" frameX="-10.25" frameY="-1" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Idle instance 10013" x="903" y="0.25" width="85" height="115" frameX="-10.25" frameY="-1" frameWidth="99.25" frameHeight="116"/>
+	<SubTexture name="Left instance 10000" x="0.25" y="118.75" width="114.25" height="108.25" frameX="0" frameY="-2.5" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10001" x="0.25" y="118.75" width="114.25" height="108.25" frameX="0" frameY="-2.5" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10002" x="114.75" y="118.75" width="113.5" height="109" frameX="-4.25" frameY="-1.75" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10003" x="114.75" y="118.75" width="113.5" height="109" frameX="-4.25" frameY="-1.75" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10004" x="228.5" y="118.75" width="108.25" height="109" frameX="-11.25" frameY="-1.75" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10005" x="228.5" y="118.75" width="108.25" height="109" frameX="-11.25" frameY="-1.75" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10006" x="337" y="118.75" width="89" height="112.5" frameX="-18" frameY="0" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10007" x="337" y="118.75" width="89" height="112.5" frameX="-18" frameY="0" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Left instance 10008" x="426.25" y="118.75" width="89" height="112.5" frameX="-20.5" frameY="0" frameWidth="119.5" frameHeight="112.5"/>
+	<SubTexture name="Right instance 10000" x="515.5" y="118.75" width="129.5" height="110" frameX="-12.5" frameY="-5.75" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10001" x="515.5" y="118.75" width="129.5" height="110" frameX="-12.5" frameY="-5.75" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10002" x="645.25" y="118.75" width="133" height="110.25" frameX="-6.25" frameY="-5.5" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10003" x="645.25" y="118.75" width="133" height="110.25" frameX="-6.25" frameY="-5.5" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10004" x="778.5" y="118.75" width="126.25" height="109.5" frameX="0" frameY="-6.25" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10005" x="778.5" y="118.75" width="126.25" height="109.5" frameX="0" frameY="-6.25" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10006" x="905" y="118.75" width="118.75" height="116.25" frameX="-8" frameY="0" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10007" x="905" y="118.75" width="118.75" height="116.25" frameX="-8" frameY="0" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Right instance 10008" x="0.25" y="235.25" width="111" height="116.25" frameX="-13.25" frameY="0" frameWidth="142" frameHeight="116.25"/>
+	<SubTexture name="Up instance 10000" x="111.5" y="235.25" width="99.25" height="120.75" frameX="0" frameY="0" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10001" x="111.5" y="235.25" width="99.25" height="120.75" frameX="0" frameY="0" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10002" x="211" y="235.25" width="93" height="118.75" frameX="-7.75" frameY="-1.75" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10003" x="211" y="235.25" width="93" height="118.75" frameX="-7.75" frameY="-1.75" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10004" x="304.25" y="235.25" width="83.75" height="113.25" frameX="-14.75" frameY="-7.25" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10005" x="304.25" y="235.25" width="83.75" height="113.25" frameX="-14.75" frameY="-7.25" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10006" x="388.25" y="235.25" width="86.25" height="111" frameX="-17.75" frameY="-9.5" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10007" x="388.25" y="235.25" width="86.25" height="111" frameX="-17.75" frameY="-9.5" frameWidth="104.25" frameHeight="120.75"/>
+	<SubTexture name="Up instance 10008" x="474.75" y="235.25" width="87.75" height="110.25" frameX="-16.5" frameY="-10.25" frameWidth="104.25" frameHeight="120.75"/>
+</TextureAtlas>
