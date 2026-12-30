@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="https://cdn.jsdelivr.net/gh/aDiesmos/2027-games@423d9235a186289887999159be28b85c810a4d5a/fnf/saturday-morning-alive/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturday Morning Alive · Jayz Engine</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="assets/images/apple/touch/red-apple-tap.png">
+<script src="engine.js" defer></script>
+<script src="catalog.js" defer></script>
+<script src="Funkin.js" defer></script>
+<script src="menu.js" defer></script>
+</head>
+<body>
+<svg class="focus-filter" width="0" height="0" aria-hidden="true">
+  <filter id="focus-pixels" x="0%" y="0%" width="100%" height="100%" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="saturate" values="0" result="mono"/>
+    <feFlood x="0" y="0" width="1" height="1" flood-color="white" result="dot"/>
+    <feMerge x="0" y="0" width="4" height="4" result="cell"><feMergeNode in="dot"/></feMerge>
+    <feTile in="cell" result="samples"/>
+    <feComposite in="mono" in2="samples" operator="in" result="sampled"/>
+    <feMorphology in="sampled" operator="dilate" radius="2" result="pixels"/>
+    <feComposite in="pixels" in2="mono" operator="over" result="pixelMono"/>
+    <feComponentTransfer in="pixelMono" result="fade">
+      <feFuncA id="focus-filter-opacity" type="linear" slope="0"/>
+    </feComponentTransfer>
+    <feComposite in="fade" in2="SourceGraphic" operator="over"/>
+  </filter>
+</svg>
+<div id="game-shell">
+<nav id="game-frame-overlay" aria-label="Game controls">
+  <button type="button" id="theater-back" hidden>Back</button>
+  <div id="story-controls" role="group" aria-label="Story Mode selection" hidden>
+    <button type="button" id="story-previous" data-story-key="37" aria-label="Previous week"></button>
+    <button type="button" id="story-next" data-story-key="39" aria-label="Next week"></button>
+    <button type="button" id="story-play" data-story-key="13" aria-label="Play selected song"></button>
+  </div>
+  <div id="touch-tools">
+    <button type="button" id="touch-toggle" role="switch" aria-label="Touch controls" aria-checked="false">TOUCH: OFF</button>
+    <button type="button" id="touch-fullscreen" aria-label="Toggle fullscreen" hidden>FULLSCREEN</button>
+  </div>
+  <div id="touch-controls" aria-label="Touch controls" hidden>
+    <button type="button" id="touch-dodge" data-key="32" hidden>DODGE</button>
+    <div id="touch-actions">
+      <button type="button" id="touch-freeplay" data-key="70" hidden>FREEPLAY</button>
+      <button type="button" id="touch-back" data-key="27">BACK</button>
+      <button type="button" id="touch-accept" data-key="13">OK</button>
+      <button type="button" id="touch-action" data-key="32" hidden>SPACE</button>
+      <button type="button" id="touch-pause" data-key="13" aria-label="Pause song" hidden></button>
+    </div>
+    <div id="touch-lanes" aria-label="Note lanes">
+      <button type="button" data-key="37" data-lane="0" aria-label="Left note"></button>
+      <button type="button" data-key="40" data-lane="1" aria-label="Down note"></button>
+      <button type="button" data-key="38" data-lane="2" aria-label="Up note"></button>
+      <button type="button" data-key="39" data-lane="3" aria-label="Right note"></button>
+    </div>
+  </div>
+</nav>
+<main id="game" aria-label="Saturday Morning Alive running in Jayz Engine"></main>
+</div>
+<p id="loading" role="status">Loading Saturday Morning Alive…</p>
+</body>
+</html>
