@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="/" name="street2" zoom="0.75">
+	<sprite x="-888.267275231097" sprite="street_sma" y="-398.739798897946" type="none" scale="0.911265031380512" name="sprite_4"/>
+	<sprite x="-269.698115084965" sprite="smile-bg" y="-105.906679461631" type="none" scale="2" name="sprite_3"/>
+
+
+	<girlfriend camyoffset="100"/>
+	<dad camxoffset="75" x="-39.9999999999981" y="66.5312994059717" scalex="1.10000000000001" scaley="1.1" skewy="4.66116034658626e-14"/>
+	<boyfriend x="828.127339903018" y="58.6664841873746"/>
+
+	<character name="randah" x="-225" y="-50" scale="1.5"/>
+	<character name="boyfunkle" x="1250" y="-75" flipX="true" scale="1.5" />
+</stage>

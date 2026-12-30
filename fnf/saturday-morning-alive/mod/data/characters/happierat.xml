@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-115" y="22" sprite="happierrat" camx="75" camy="250" icon="happierat" color="#999999">
+	<anim name="idle" anim="idle" x="-100" y="-142" loop="true"/>
+	<anim name="singDOWN" anim="down" x="-84" y="-209"/>
+	<anim name="singRIGHT" anim="right " x="-168" y="-169"/>
+	<anim name="singLEFT" anim="left " x="98" y="-148"/>
+	<anim name="singUP" anim="up " x="-43" y="-24"/>
+</character>

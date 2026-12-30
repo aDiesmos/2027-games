@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="resultsTexture.png" width="1733" height="1613">
+	<SubTexture name="impact thing instance 10000" x="706" y="1" width="424" height="458" rotated="true" frameX="-37" frameY="-1" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 10001" x="706" y="1" width="424" height="458" rotated="true" frameX="-37" frameY="-1" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 10002" x="706" y="1" width="424" height="458" rotated="true" frameX="-37" frameY="-1" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 10003" x="706" y="1" width="424" height="458" rotated="true" frameX="-37" frameY="-1" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 10004" x="1" y="449" width="536" height="449" frameX="-0" frameY="-0" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 10005" x="1" y="449" width="536" height="449" frameX="-0" frameY="-0" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 10006" x="1" y="449" width="536" height="449" frameX="-0" frameY="-0" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 10007" x="1" y="449" width="536" height="449" frameX="-0" frameY="-0" frameWidth="536" frameHeight="450"/>
+	<SubTexture name="impact thing instance 20000" x="450" y="899" width="402" height="417" rotated="true" frameX="-1" frameY="-16" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 20001" x="450" y="899" width="402" height="417" rotated="true" frameX="-1" frameY="-16" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 20002" x="450" y="899" width="402" height="417" rotated="true" frameX="-1" frameY="-16" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 20003" x="450" y="899" width="402" height="417" rotated="true" frameX="-1" frameY="-16" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 20004" x="1" y="899" width="448" height="446" rotated="true" frameX="-9" frameY="-1" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 20005" x="1" y="899" width="448" height="446" rotated="true" frameX="-9" frameY="-1" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 20006" x="1" y="899" width="448" height="446" rotated="true" frameX="-9" frameY="-1" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 20007" x="1" y="899" width="448" height="446" rotated="true" frameX="-9" frameY="-1" frameWidth="455" frameHeight="449"/>
+	<SubTexture name="impact thing instance 30000" x="1340" y="1216" width="247" height="241" frameX="-0" frameY="-10" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="impact thing instance 30001" x="1340" y="1216" width="247" height="241" frameX="-0" frameY="-10" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="impact thing instance 30002" x="1340" y="1216" width="247" height="241" frameX="-0" frameY="-10" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="impact thing instance 30003" x="1340" y="1216" width="247" height="241" frameX="-0" frameY="-10" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="impact thing instance 30004" x="352" y="1346" width="269" height="263" rotated="true" frameX="-0" frameY="-0" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="impact thing instance 30005" x="352" y="1346" width="269" height="263" rotated="true" frameX="-0" frameY="-0" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="impact thing instance 30006" x="352" y="1346" width="269" height="263" rotated="true" frameX="-0" frameY="-0" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="impact thing instance 30007" x="352" y="1346" width="269" height="263" rotated="true" frameX="-0" frameY="-0" frameWidth="263" frameHeight="269"/>
+	<SubTexture name="letter rank instance 10000" x="1111" y="839" width="233" height="373" frameX="-48" frameY="-10" frameWidth="316" frameHeight="407"/>
+	<SubTexture name="letter rank instance 10001" x="853" y="460" width="257" height="395" frameX="-45" frameY="-0" frameWidth="316" frameHeight="407"/>
+	<SubTexture name="letter rank instance 10002" x="1131" y="1" width="291" height="389" frameX="-25" frameY="-15" frameWidth="316" frameHeight="407"/>
+	<SubTexture name="letter rank instance 10003" x="1" y="1346" width="350" height="266" rotated="true" frameX="-43" frameY="-24" frameWidth="316" frameHeight="407"/>
+	<SubTexture name="letter rank instance 10004" x="1111" y="460" width="305" height="378" frameX="-0" frameY="-26" frameWidth="316" frameHeight="407"/>
+	<SubTexture name="letter rank instance 10005" x="538" y="460" width="235" height="397" frameX="-64" frameY="-9" frameWidth="316" frameHeight="407"/>
+	<SubTexture name="misses instance 10000" x="853" y="1122" width="168" height="88" frameX="-0" frameY="-1" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="misses instance 10001" x="853" y="1122" width="168" height="88" frameX="-0" frameY="-1" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="misses instance 10002" x="1022" y="856" width="88" height="168" rotated="true" frameX="-0" frameY="-1" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="misses instance 10003" x="1022" y="856" width="88" height="168" rotated="true" frameX="-0" frameY="-1" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="new record instance 10000" x="853" y="1213" width="309" height="345" rotated="true" frameX="-0" frameY="-0" frameWidth="346" frameHeight="310"/>
+	<SubTexture name="new record instance 10001" x="1423" y="1" width="309" height="345" rotated="true" frameX="-0" frameY="-0" frameWidth="346" frameHeight="310"/>
+	<SubTexture name="new record instance 10002" x="1423" y="347" width="309" height="345" rotated="true" frameX="-0" frameY="-0" frameWidth="346" frameHeight="310"/>
+	<SubTexture name="new record instance 10003" x="1417" y="693" width="309" height="345" rotated="true" frameX="-0" frameY="-0" frameWidth="346" frameHeight="310"/>
+	<SubTexture name="rank icon instance 10000" x="1345" y="1039" width="257" height="176" frameX="-0" frameY="-0" frameWidth="257" frameHeight="176"/>
+	<SubTexture name="rank icon instance 10001" x="1345" y="1039" width="257" height="176" frameX="-0" frameY="-0" frameWidth="257" frameHeight="176"/>
+	<SubTexture name="rank icon instance 10002" x="1163" y="1213" width="176" height="257" rotated="true" frameX="-0" frameY="-0" frameWidth="257" frameHeight="176"/>
+	<SubTexture name="rank icon instance 10003" x="1163" y="1213" width="176" height="257" rotated="true" frameX="-0" frameY="-0" frameWidth="257" frameHeight="176"/>
+	<SubTexture name="results instance 10000" x="1" y="1" width="704" height="447" frameX="-0" frameY="-0" frameWidth="705" frameHeight="447"/>
+	<SubTexture name="score instance 10000" x="622" y="1317" width="129" height="265" rotated="true" frameX="-0" frameY="-1" frameWidth="265" frameHeight="130"/>
+	<SubTexture name="score instance 10001" x="622" y="1317" width="129" height="265" rotated="true" frameX="-0" frameY="-1" frameWidth="265" frameHeight="130"/>
+	<SubTexture name="score instance 10002" x="853" y="856" width="129" height="265" rotated="true" frameX="-0" frameY="-1" frameWidth="265" frameHeight="130"/>
+	<SubTexture name="score instance 10003" x="853" y="856" width="129" height="265" rotated="true" frameX="-0" frameY="-1" frameWidth="265" frameHeight="130"/>
+</TextureAtlas>

@@ -1,0 +1,41 @@
+@font-face{font-family:"Mogra";src:url("assets/fonts/Mogra-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Apple VCR";src:url("assets/fonts/apple-menu.ttf") format("truetype");font-display:swap}
+:root{color-scheme:dark;font-family:Arial,sans-serif;background:#000;color:#fff}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;place-items:center;overflow:hidden}
+#game{width:min(100vw,calc(100dvh * 16 / 9));height:min(100dvh,calc(100vw * 9 / 16));display:grid;place-items:center;overflow:hidden}
+#game canvas{display:block;width:100%!important;height:100%!important;object-fit:contain}
+.focus-filter{position:absolute;pointer-events:none}
+#game.focus-paused{filter:url(#focus-pixels)}
+#loading{position:fixed;inset:auto 12px 24px;margin:0;text-align:center}
+
+#game-shell{width:100%;height:100%;display:grid;place-items:center;background:#000}
+#game-frame-overlay{position:fixed;inset:0;z-index:5;pointer-events:none}
+.touch-enabled #game canvas{touch-action:none}
+#touch-controls{position:absolute;inset:0;pointer-events:none;user-select:none;-webkit-user-select:none}
+#game-frame-overlay [hidden]{display:none}
+#touch-tools,#touch-actions{position:absolute;display:flex;gap:6px;z-index:3}
+#touch-tools{top:6px;left:6px}
+#touch-actions{top:6px;right:6px}
+#theater-back{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);z-index:3}
+#game-frame-overlay button{pointer-events:auto;touch-action:none;min-height:34px;padding:5px 10px;border:1px solid #ffffff35;border-radius:5px;background:#101010bf;color:#ddd;font:12px Arial,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#game-frame-overlay button.pressed,#game-frame-overlay button:active{background:#333;border-color:#888}
+#touch-lanes{display:none}
+#touch-lanes.strum-buttons{position:absolute;inset:0;display:block;overflow:hidden}
+#touch-lanes.strum-buttons button{position:absolute;min-width:0;min-height:0;padding:0;border:0;background:transparent;opacity:0}
+#touch-controls #touch-pause{width:60px;height:60px;padding:0;border:0;border-radius:50%;background:transparent}
+#touch-pause::before,#touch-pause::after{content:"";position:absolute;inset:0;pointer-events:none}
+#touch-pause::before{background:url("assets/images/apple/touch/pause-circle.png") center / contain no-repeat;opacity:.35}
+#touch-pause::after{background:url("assets/images/apple/touch/pause-bars.png") center / 54% auto no-repeat}
+#touch-dodge{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+@media(max-width:550px){#touch-tools,#touch-actions{gap:3px}#game-frame-overlay button{padding:4px 6px;min-height:34px;font-size:10px}}
+
+#tap-feedback{position:fixed;inset:0;z-index:1000;pointer-events:none;overflow:hidden}
+.golden-apple-tap{position:absolute;left:0;top:0;width:32px;height:32px;object-fit:contain;image-rendering:pixelated;user-select:none;transform-origin:center}
+
+#story-controls{position:absolute;inset:0;pointer-events:none}
+#game-frame-overlay #story-controls button{position:absolute;min-width:0;min-height:0;padding:0;border:0;background:transparent;box-shadow:none}
+#game-frame-overlay #story-controls button:focus-visible{outline:3px solid white;outline-offset:2px}
+#story-previous{left:70.6%;top:68.5%;width:5.8%;height:14%}
+#story-next{left:87.9%;top:68.5%;width:5.8%;height:14%}
+#story-play{left:4%;top:70%;width:34.5%;height:16%}

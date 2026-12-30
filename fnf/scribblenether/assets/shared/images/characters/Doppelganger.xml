@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Doppelganger.png">
+<SubTexture name="Doppelganger idle0000" x="2263" y="0" width="549" height="672" frameX="-334" frameY="-250" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger idle0001" x="1521" y="1532" width="530" height="691" frameX="-334" frameY="-231" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger idle0002" x="520" y="1532" width="523" height="697" frameX="-334" frameY="-225" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger idle0003" x="0" y="1532" width="520" height="701" frameX="-334" frameY="-221" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger idle0004" x="1092" y="813" width="518" height="703" frameX="-334" frameY="-219" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger idle0005" x="1746" y="0" width="517" height="703" frameX="-334" frameY="-219" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singLEFT0000" x="1043" y="1532" width="478" height="696" frameX="-305" frameY="-226" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singLEFT0001" x="1746" y="703" width="477" height="697" frameX="-317" frameY="-225" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singRIGHT0000" x="1145" y="0" width="601" height="723" frameX="-333" frameY="-199" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singRIGHT0001" x="0" y="813" width="575" height="719" frameX="-333" frameY="-203" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singUP0000" x="0" y="0" width="572" height="813" frameX="-320" frameY="-113" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singUP0001" x="572" y="0" width="573" height="793" frameX="-320" frameY="-133" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singDOWN0000" x="2263" y="1315" width="510" height="623" frameX="-332" frameY="-298" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger singDOWN0001" x="2263" y="672" width="503" height="643" frameX="-345" frameY="-279" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character camy="250" color="#999999">
+	<anim name="idle" anim="idle" x="-165" y="-178"/>
+	<anim name="singDOWN" anim="down" x="-174" y="-223"/>
+	<anim name="singRIGHT" anim="right" x="-208" y="-181"/>
+	<anim name="singLEFT" anim="left" x="-58" y="-180"/>
+	<anim name="singUP" anim="up" x="-156" y="-147"/>
+	<anim name="smile" anim="smile" x="-38" y="-165"/>
+</character>

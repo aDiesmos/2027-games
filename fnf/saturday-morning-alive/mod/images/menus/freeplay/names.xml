@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="names.png" width="530" height="616">
+	<SubTexture name="evil_happy" x="1" y="299" width="471" height="98" frameX="-20" frameY="-0" frameWidth="471" frameHeight="98"/>
+	<SubTexture name="evil_really_happy" x="1" y="102" width="501" height="194" frameX="-15" frameY="-7" frameWidth="501" frameHeight="194"/>
+	<SubTexture name="evil_smile" x="1" y="400" width="448" height="120" frameX="-20" frameY="-11" frameWidth="448" frameHeight="120"/>
+	<SubTexture name="evil_unhappy" x="1" y="1" width="528" height="98" frameX="-0" frameY="-12" frameWidth="528" frameHeight="98"/>
+	<SubTexture name="evil_whispers" x="1" y="523" width="378" height="92" frameX="-50" frameY="-12" frameWidth="378" frameHeight="92"/>
+</TextureAtlas>

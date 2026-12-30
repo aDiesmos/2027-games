@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 DEV https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="roundStart.png" width="7156" height="1831" spritePadding="1" borderPadding="1">
+	<SubTexture name="roundFullAnim instance 10000" x="1" y="1478" width="3270" height="328" frameX="0" frameY="-75" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10001" x="5221" y="1000" width="1537" height="441" frameX="-927" frameY="-18" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10002" x="2998" y="1000" width="1069" height="472" frameX="-1177" frameY="-3" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10003" x="1997" y="1000" width="1000" height="477" frameX="-1214" frameY="0" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10004" x="6679" y="1" width="476" height="998" rotated="true" frameX="-1215" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10005" x="1" y="1000" width="998" height="476" frameX="-1215" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10006" x="5724" y="1" width="476" height="997" rotated="true" frameX="-1215" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10007" x="1000" y="1000" width="996" height="477" frameX="-1216" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10008" x="6201" y="1" width="477" height="995" rotated="true" frameX="-1216" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10009" x="5246" y="1" width="477" height="994" rotated="true" frameX="-1217" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10010" x="4768" y="1" width="477" height="993" rotated="true" frameX="-1217" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10011" x="3814" y="1" width="476" height="992" rotated="true" frameX="-1218" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10012" x="4291" y="1" width="476" height="992" rotated="true" frameX="-1218" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10013" x="2860" y="1" width="476" height="990" rotated="true" frameX="-1219" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10014" x="3337" y="1" width="476" height="990" rotated="true" frameX="-1219" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10015" x="1906" y="1" width="476" height="988" rotated="true" frameX="-1220" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10016" x="2383" y="1" width="476" height="988" rotated="true" frameX="-1220" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10017" x="952" y="1" width="476" height="986" rotated="true" frameX="-1221" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10018" x="1429" y="1" width="476" height="986" rotated="true" frameX="-1221" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10019" x="475" y="1" width="476" height="983" rotated="true" frameX="-1223" frameY="-1" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10020" x="1" y="1" width="473" height="915" rotated="true" frameX="-1257" frameY="-2" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10021" x="4068" y="1000" width="1152" height="448" frameX="-1177" frameY="-14" frameWidth="3270" frameHeight="478"/>
+	<SubTexture name="roundFullAnim instance 10022" x="3272" y="1478" width="3265" height="352" frameX="-96" frameY="-59" frameWidth="3270" frameHeight="478"/>
+</TextureAtlas>

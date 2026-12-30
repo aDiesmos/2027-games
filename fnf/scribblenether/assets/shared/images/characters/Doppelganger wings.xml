@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Doppelganger wings.png">
+<SubTexture name="Doppelganger wings idle0000" x="2699" y="0" width="611" height="674" frameX="-272" frameY="-233" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings idle0001" x="1950" y="1584" width="617" height="694" frameX="-247" frameY="-224" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings idle0002" x="0" y="1584" width="681" height="701" frameX="-208" frameY="-221" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings idle0003" x="2018" y="706" width="667" height="704" frameX="-215" frameY="-220" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings idle0004" x="1295" y="862" width="605" height="706" frameX="-247" frameY="-219" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings idle0005" x="2018" y="0" width="681" height="706" frameX="-208" frameY="-219" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singLEFT0000" x="1283" y="1584" width="667" height="699" frameX="-139" frameY="-226" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singLEFT0001" x="681" y="1584" width="602" height="700" frameX="-194" frameY="-225" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singRIGHT0000" x="1381" y="0" width="637" height="726" frameX="-297" frameY="-199" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singRIGHT0001" x="0" y="862" width="681" height="722" frameX="-241" frameY="-203" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singUP0000" x="0" y="0" width="706" height="862" frameX="-186" frameY="-113" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singUP0001" x="706" y="0" width="675" height="840" frameX="-218" frameY="-133" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singDOWN0000" x="681" y="2285" width="630" height="626" frameX="-212" frameY="-298" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Doppelganger wings singDOWN0001" x="0" y="2285" width="681" height="646" frameX="-177" frameY="-279" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

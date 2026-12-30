@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="dooku.png" width="1112" height="1466">
+	<SubTexture name="DONOTDELETE" x="1" y="1" width="1110" height="1464" frameX="-0" frameY="-16" frameWidth="1110" frameHeight="1480"/>
+</TextureAtlas>

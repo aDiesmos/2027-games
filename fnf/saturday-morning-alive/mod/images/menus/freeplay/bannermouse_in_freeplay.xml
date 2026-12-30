@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bannermouse_in_freeplay.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="banner-rat-idle0000" x="0" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-idle0001" x="0" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-idle0002" x="775" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-idle0003" x="775" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-idle0004" x="1550" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-idle0005" x="1550" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-idle0006" x="2325" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-idle0007" x="2325" y="0" width="775" height="702"/>
+	<SubTexture name="banner-rat-play0000" x="3100" y="0" width="775" height="632" frameX="0" frameY="-93" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0001" x="3100" y="0" width="775" height="632" frameX="0" frameY="-93" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0002" x="3100" y="0" width="775" height="632" frameX="0" frameY="-93" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0003" x="3100" y="0" width="775" height="632" frameX="0" frameY="-93" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0004" x="3875" y="0" width="775" height="703" frameX="0" frameY="-22" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0005" x="4650" y="0" width="775" height="703" frameX="0" frameY="-22" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0006" x="5425" y="0" width="775" height="725"/>
+	<SubTexture name="banner-rat-play0007" x="5425" y="0" width="775" height="725"/>
+	<SubTexture name="banner-rat-play0008" x="6200" y="0" width="775" height="696" frameX="0" frameY="-29" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0009" x="6200" y="0" width="775" height="696" frameX="0" frameY="-29" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0010" x="6975" y="0" width="775" height="696" frameX="0" frameY="-29" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0011" x="0" y="725" width="775" height="692" frameX="0" frameY="-33" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0012" x="775" y="725" width="775" height="692" frameX="0" frameY="-33" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0013" x="775" y="725" width="775" height="692" frameX="0" frameY="-33" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0014" x="1550" y="725" width="775" height="655" frameX="0" frameY="-70" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0015" x="1550" y="725" width="775" height="655" frameX="0" frameY="-70" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0016" x="1550" y="725" width="775" height="655" frameX="0" frameY="-70" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0017" x="2325" y="725" width="775" height="636" frameX="0" frameY="-89" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0018" x="2325" y="725" width="775" height="636" frameX="0" frameY="-89" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0019" x="2325" y="725" width="775" height="636" frameX="0" frameY="-89" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0020" x="2325" y="725" width="775" height="636" frameX="0" frameY="-89" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0021" x="3100" y="725" width="775" height="671" frameX="0" frameY="-54" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0022" x="3100" y="725" width="775" height="671" frameX="0" frameY="-54" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0023" x="3100" y="725" width="775" height="671" frameX="0" frameY="-54" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0024" x="3875" y="725" width="775" height="700" frameX="0" frameY="-25" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0025" x="3875" y="725" width="775" height="700" frameX="0" frameY="-25" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0026" x="4650" y="725" width="775" height="723" frameX="0" frameY="-2" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0027" x="4650" y="725" width="775" height="723" frameX="0" frameY="-2" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0028" x="4650" y="725" width="775" height="723" frameX="0" frameY="-2" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0029" x="5425" y="725" width="775" height="682" frameX="0" frameY="-43" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0030" x="5425" y="725" width="775" height="682" frameX="0" frameY="-43" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0031" x="6200" y="725" width="775" height="643" frameX="0" frameY="-82" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0032" x="6200" y="725" width="775" height="643" frameX="0" frameY="-82" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0033" x="6200" y="725" width="775" height="643" frameX="0" frameY="-82" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0034" x="6200" y="725" width="775" height="643" frameX="0" frameY="-82" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0035" x="6975" y="725" width="775" height="645" frameX="0" frameY="-80" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0036" x="6975" y="725" width="775" height="645" frameX="0" frameY="-80" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0037" x="6975" y="725" width="775" height="645" frameX="0" frameY="-80" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0038" x="0" y="1448" width="775" height="664" frameX="0" frameY="-61" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0039" x="0" y="1448" width="775" height="664" frameX="0" frameY="-61" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0040" x="775" y="1448" width="775" height="679" frameX="0" frameY="-46" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0041" x="775" y="1448" width="775" height="679" frameX="0" frameY="-46" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0042" x="775" y="1448" width="775" height="679" frameX="0" frameY="-46" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0043" x="1550" y="1448" width="775" height="674" frameX="0" frameY="-51" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0044" x="1550" y="1448" width="775" height="674" frameX="0" frameY="-51" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0045" x="1550" y="1448" width="775" height="674" frameX="0" frameY="-51" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0046" x="2325" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0047" x="2325" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0048" x="2325" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0049" x="3100" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0050" x="3100" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0051" x="3100" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0052" x="3875" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0053" x="3875" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0054" x="3875" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0055" x="4650" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0056" x="4650" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0057" x="4650" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0058" x="5425" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0059" x="5425" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0060" x="5425" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0061" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0062" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0063" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0064" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0065" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0066" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0067" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0068" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0069" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0070" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0071" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0072" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0073" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0074" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0075" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0076" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0077" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0078" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0079" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+	<SubTexture name="banner-rat-play0080" x="6200" y="1448" width="775" height="675" frameX="0" frameY="-50" frameWidth="775" frameHeight="725"/>
+</TextureAtlas>

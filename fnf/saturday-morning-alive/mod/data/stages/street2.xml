@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="/" name="street2" zoom="0.75">
+	<sprite x="-594.119899328258" sprite="street2" y="-301.505835427368" type="none" skewx="0.000123620792397787" scale="0.92" name="sprite_3"/>
+	<girlfriend camyoffset="100"/>
+	<dad x="-40" y="66.5312994059705" camxoffset="75" scale="1.1"/>
+	<boyfriend x="828.127339903018" y="58.6664841873746"/>
+</stage>

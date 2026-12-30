@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="boyguy" flipX="true" camx="-50" camy="650" isPlayer="true" icon="bfsma" color="#8E8E8E">
+	<anim name="idle" anim="idle" x="51" y="-454"/>
+	<anim name="singDOWN" anim="down" x="51" y="-470"/>
+	<anim name="singRIGHT" anim="right" x="53" y="-459"/>
+	<anim name="singLEFT" anim="left" x="73" y="-456"/>
+	<anim name="singUP" anim="up" x="50" y="-449"/>
+	<anim name="singDOWN-miss" anim="dmiss" x="53" y="-470"/>
+	<anim name="singLEFT-miss" anim="lmiss" x="73" y="-456"/>
+	<anim name="singRIGHT-miss" anim="rmiss" x="52" y="-460"/>
+	<anim name="singUP-miss" anim="umiss" x="48" y="-447"/>
+</character>

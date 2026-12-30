@@ -1,0 +1,484 @@
+{
+	"events": [
+		{
+			"params": [
+				"fadeEvent",
+				"64"
+			],
+			"time": 0,
+			"name": "HScript Call"
+		},
+		{
+			"params": [
+				2,
+				true,
+				4,
+				"CLASSIC",
+				"In"
+			],
+			"time": 0,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				false,
+				1,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 51.1363636363636,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				true,
+				10,
+				"quint",
+				"InOut"
+			],
+			"time": 15272.7272727273,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				true,
+				1.2,
+				"camGame",
+				10,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 15272.7272727273,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1.4,
+				"camGame",
+				2,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 16500,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				1,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 17454.5454545455,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 17454.5454545455,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				0,
+				"smile",
+				true,
+				"LOCK"
+			],
+			"time": 52363.6363636364,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 56727.2727272727,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				true,
+				1.2,
+				"camGame",
+				16,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 56727.2727272727,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1.4,
+				"camGame",
+				4,
+				"quint",
+				"InOut",
+				"direct",
+				false
+			],
+			"time": 73363.6363636364,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 74181.8181818182,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1.3,
+				"camGame",
+				16,
+				"cube",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 91636.3636363636,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 109090.909090909,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				"stare",
+				true,
+				"NONE"
+			],
+			"time": 116454.545454545,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				true,
+				1.4,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 116454.545454545,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 117818.181818182,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				2,
+				true,
+				8,
+				"quint",
+				"InOut"
+			],
+			"time": 126545.454545455,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				true,
+				0.8,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 126545.454545455,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				0.95,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"name": "Camera Zoom",
+			"time": 135272.727272727
+		},
+		{
+			"params": [
+				0,
+				"bro",
+				true,
+				"NONE"
+			],
+			"time": 144000,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0,
+				true,
+				8,
+				"quint",
+				"InOut"
+			],
+			"time": 144000,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				true,
+				1,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 144000,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1.2,
+				"camGame",
+				32,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 146181.818181818,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1.8,
+				"camGame",
+				4,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 151636.363636364,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				"bouncyTime",
+				""
+			],
+			"time": 152590.909090909,
+			"name": "HScript Call"
+		},
+		{
+			"params": [
+				0,
+				"lyric",
+				true,
+				"NONE"
+			],
+			"time": 152727.272727273,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				4,
+				1,
+				"STEP",
+				0
+			],
+			"time": 152727.272727273,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 152727.272727273,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				false,
+				1,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 152727.272727273,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				"laugh",
+				true,
+				"NONE"
+			],
+			"time": 186409.090909091,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				"bouncyTime",
+				""
+			],
+			"time": 186409.090909091,
+			"name": "HScript Call"
+		},
+		{
+			"params": [
+				true,
+				1.2,
+				"camGame",
+				16,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 205090.909090909,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				true,
+				8,
+				"cube",
+				"InOut"
+			],
+			"time": 213818.181818182,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				true,
+				1.4,
+				"camGame",
+				10,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 221181.818181818,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				2,
+				false,
+				4,
+				"CLASSIC",
+				"In"
+			],
+			"time": 222545.454545455,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 222545.454545455,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				false,
+				1,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 222545.454545455,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				4,
+				1,
+				"MEASURE",
+				0
+			],
+			"time": 222545.454545455,
+			"name": "Camera Modulo Change"
+		}
+	]
+}

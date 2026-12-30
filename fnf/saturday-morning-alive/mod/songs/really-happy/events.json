@@ -1,0 +1,1249 @@
+{
+	"events": [
+		{
+			"params": [
+				1
+			],
+			"time": 0,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				false,
+				1.9,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 41.8931045446668,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1,
+				"camGame",
+				62,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 171.428571428571,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				true,
+				54,
+				"quint",
+				"InOut"
+			],
+			"time": 171.428571428571,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				1,
+				true,
+				32,
+				"quint",
+				"InOut"
+			],
+			"time": 5485.71428571429,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				true,
+				1.4,
+				"camGame",
+				16,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 8914.28571428571,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				2,
+				true,
+				24,
+				"quint",
+				"InOut"
+			],
+			"time": 8914.28571428571,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 10971.4285714286,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				false,
+				0.85,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 10971.4285714286,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1,
+				"camGame",
+				12,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 20228.5714285714,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				true,
+				12,
+				"quint",
+				"InOut"
+			],
+			"time": 20228.5714285714,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				true,
+				1.2,
+				"camGame",
+				4,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"name": "Camera Zoom",
+			"time": 21171.4285714286
+		},
+		{
+			"params": [
+				false,
+				1.1,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 21942.8571428571,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 21942.8571428571,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				true,
+				1,
+				"camGame",
+				8,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 33257.1428571429,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				1.3,
+				"camGame",
+				16,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"time": 42514.2857142857,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				1.6,
+				"camGame",
+				16,
+				"quint",
+				"InOut",
+				"stage",
+				false
+			],
+			"name": "Camera Zoom",
+			"time": 43885.7142857143
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 44571.4285714286,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				false,
+				0.85,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 44571.4285714286,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				4,
+				2,
+				"STEP",
+				0
+			],
+			"time": 44571.4285714286,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				false,
+				1.2,
+				"camGame",
+				4,
+				"linear",
+				"In",
+				"stage",
+				false
+			],
+			"time": 54857.1428571429,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 54857.1428571429,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
+				4,
+				1,
+				"BEAT",
+				0
+			],
+			"time": 54857.1428571429,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 65828.5714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 66171.4285714286
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 66514.2857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 66771.4285714286
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 67200,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 67542.8571428571
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 67885.7142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 68571.4285714286
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 68914.2857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 69257.1428571429
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 69942.8571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 70285.7142857143
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 71314.2857142857
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 71657.1428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 72000
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 72257.1428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 72685.7142857143
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 73028.5714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 73371.4285714286
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 74057.1428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 74400
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 74742.8571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 75428.5714285714
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 75771.4285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.8
+			],
+			"time": 76800,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 77142.8571428571
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 77485.7142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 77742.8571428571
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 78085.7142857143
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 78171.4285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 78514.2857142857
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 78857.1428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 79542.8571428571
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 79885.7142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 80228.5714285714
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 80914.2857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 81257.1428571429
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 82285.7142857143
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 82628.5714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 82971.4285714286
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 83228.5714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 83657.1428571429
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 84000,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 84342.8571428571
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 85028.5714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 85371.4285714286
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 85714.2857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.4
+			],
+			"name": "Camera Bop",
+			"time": 86400
+		},
+		{
+			"params": [
+				0.4
+			],
+			"time": 86742.8571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 120685.714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 121028.571428571
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 121371.428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 121628.571428571
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 121885.714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 122057.142857143
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 122400,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 122742.857142857
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 123000,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 123257.142857143
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 123428.571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 123771.428571429
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 124114.285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 124371.428571429
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 124628.571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 124800
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 125142.857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 125314.285714286
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 125485.714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 125657.142857143
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 125828.571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 125914.285714286
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 126000,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 126085.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 126171.428571429
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 126514.285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 126857.142857143
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 127114.285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 127371.428571429
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 127542.857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 127885.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 128228.571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 128485.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 128742.857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 128914.285714286
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 129257.142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 129600
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 129857.142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 130114.285714286
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 130285.714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 130628.571428571
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 130800,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 130971.428571429
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 131142.857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 131314.285714286
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 131485.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 132000
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 132342.857142857,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 132600
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 132857.142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 133028.571428571
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 133371.428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 133714.285714286
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 133971.428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 134228.571428571
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 134400,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 134742.857142857
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 135085.714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 135342.857142857
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 135600,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 135771.428571429
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 136114.285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 136285.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 136457.142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 136628.571428571
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 136800,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 136971.428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 137142.857142857
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 137485.714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 137828.571428571
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 138085.714285714,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 138342.857142857
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 138514.285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 138857.142857143
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 139200,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 139457.142857143
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 139714.285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 139885.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 140228.571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 140571.428571429
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 140828.571428571,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 141085.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 141257.142857143,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 141600
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 141771.428571429,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 141942.857142857
+		},
+		{
+			"params": [
+				0.2
+			],
+			"time": 142114.285714286,
+			"name": "Camera Bop"
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 142285.714285714
+		},
+		{
+			"params": [
+				0.2
+			],
+			"name": "Camera Bop",
+			"time": 142457.142857143
+		}
+	]
+}

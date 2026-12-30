@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="transition.png" width="6624" height="722">
+	<SubTexture name="Transition instance 10000" x="6109" y="1" width="514" height="402" frameX="-0" frameY="-318" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10001" x="6109" y="1" width="514" height="402" frameX="-0" frameY="-318" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10002" x="1" y="1" width="1270" height="720" frameX="-10" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10003" x="1" y="1" width="1270" height="720" frameX="-10" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10004" x="1274" y="1" width="1166" height="720" frameX="-114" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10005" x="1274" y="1" width="1166" height="720" frameX="-114" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10006" x="2443" y="1" width="1047" height="720" frameX="-233" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10007" x="2443" y="1" width="1047" height="720" frameX="-233" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10008" x="3493" y="1" width="868" height="720" frameX="-412" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10009" x="3493" y="1" width="868" height="720" frameX="-412" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10010" x="4364" y="1" width="673" height="720" frameX="-607" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10011" x="4364" y="1" width="673" height="720" frameX="-607" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10012" x="5040" y="1" width="548" height="720" frameX="-732" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10013" x="5040" y="1" width="548" height="720" frameX="-732" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10014" x="5591" y="1" width="515" height="720" frameX="-765" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Transition instance 10015" x="5591" y="1" width="515" height="720" frameX="-765" frameY="-0" frameWidth="1280" frameHeight="720"/>
+</TextureAtlas>

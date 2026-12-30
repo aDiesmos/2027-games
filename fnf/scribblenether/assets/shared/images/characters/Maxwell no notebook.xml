@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Maxwell no notebook.png">
+<SubTexture name="Maxwell no notebook idle0000" x="1343" y="2244" width="431" height="696" frameX="-807" frameY="-192" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook idle0001" x="1964" y="1516" width="437" height="722" frameX="-823" frameY="-166" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook idle0002" x="1688" y="735" width="439" height="730" frameX="-828" frameY="-158" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook idle0003" x="1688" y="0" width="440" height="735" frameX="-832" frameY="-153" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook idle0004" x="0" y="778" width="441" height="738" frameX="-833" frameY="-150" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook idle0005" x="882" y="778" width="443" height="738" frameX="-832" frameY="-150" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singRIGHT0000" x="0" y="1516" width="449" height="728" frameX="-891" frameY="-160" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singRIGHT0001" x="2128" y="0" width="448" height="734" frameX="-863" frameY="-154" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singLEFT0000" x="898" y="1516" width="533" height="725" frameX="-777" frameY="-163" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singLEFT0001" x="2576" y="0" width="519" height="719" frameX="-789" frameY="-168" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singUP0000" x="0" y="0" width="419" height="778" frameX="-868" frameY="-114" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singUP0001" x="838" y="0" width="425" height="766" frameX="-867" frameY="-125" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singDOWN0000" x="435" y="2244" width="454" height="698" frameX="-839" frameY="-189" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singDOWN0001" x="2576" y="1438" width="435" height="708" frameX="-839" frameY="-180" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissRIGHT0000" x="449" y="1516" width="449" height="728" frameX="-891" frameY="-160" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissRIGHT0001" x="2128" y="734" width="448" height="734" frameX="-863" frameY="-154" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissLEFT0000" x="1431" y="1516" width="533" height="725" frameX="-777" frameY="-163" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissLEFT0001" x="2576" y="719" width="519" height="719" frameX="-789" frameY="-168" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissUP0000" x="419" y="0" width="419" height="778" frameX="-868" frameY="-114" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissUP0001" x="1263" y="0" width="425" height="766" frameX="-867" frameY="-125" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissDOWN0000" x="889" y="2244" width="454" height="698" frameX="-839" frameY="-189" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell no notebook singMissDOWN0001" x="0" y="2244" width="435" height="708" frameX="-839" frameY="-180" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

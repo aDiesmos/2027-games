@@ -1,0 +1,58 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				846,
+				504
+			],
+			"anim": "deathLoop",
+			"fps": 24,
+			"name": "dead dying",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				846,
+				504
+			],
+			"anim": "firstDeath",
+			"fps": 12,
+			"name": "dead die",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				846,
+				504
+			],
+			"anim": "deathConfirm",
+			"fps": 12,
+			"name": "dead blur",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/dead",
+	"position": [
+		0,
+		350
+	],
+	"healthicon": "maxwell",
+	"flip_x": true,
+	"healthbar_colors": [
+		173,
+		15,
+		0
+	],
+	"camera_position": [
+		160,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 0.4,
+	"_editor_isPlayer": true
+}

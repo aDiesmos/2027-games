@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Maxwell.png">
+<SubTexture name="Maxwell idle0000" x="1498" y="2250" width="476" height="696" frameX="-762" frameY="-192" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell idle0001" x="2329" y="1450" width="496" height="722" frameX="-764" frameY="-166" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell idle0002" x="489" y="1516" width="503" height="730" frameX="-764" frameY="-158" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell idle0003" x="1822" y="0" width="507" height="735" frameX="-765" frameY="-153" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell idle0004" x="0" y="778" width="509" height="738" frameX="-765" frameY="-150" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell idle0005" x="1019" y="778" width="510" height="738" frameX="-765" frameY="-150" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singRIGHT0000" x="992" y="1516" width="504" height="728" frameX="-836" frameY="-160" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singRIGHT0001" x="1822" y="735" width="489" height="734" frameX="-822" frameY="-154" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singLEFT0000" x="2329" y="0" width="608" height="725" frameX="-702" frameY="-163" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singLEFT0001" x="2937" y="0" width="586" height="719" frameX="-722" frameY="-168" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singUP0000" x="0" y="0" width="455" height="778" frameX="-832" frameY="-114" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singUP0001" x="910" y="0" width="456" height="766" frameX="-836" frameY="-125" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singDOWN0000" x="480" y="2250" width="509" height="698" frameX="-784" frameY="-189" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singDOWN0001" x="2937" y="1438" width="480" height="708" frameX="-794" frameY="-180" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissRIGHT0000" x="1496" y="1516" width="504" height="728" frameX="-836" frameY="-160" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissRIGHT0001" x="0" y="1516" width="489" height="734" frameX="-822" frameY="-154" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissLEFT0000" x="2329" y="725" width="608" height="725" frameX="-702" frameY="-163" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissLEFT0001" x="2937" y="719" width="586" height="719" frameX="-722" frameY="-168" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissUP0000" x="455" y="0" width="455" height="778" frameX="-832" frameY="-114" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissUP0001" x="1366" y="0" width="456" height="766" frameX="-836" frameY="-125" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissDOWN0000" x="989" y="2250" width="509" height="698" frameX="-784" frameY="-189" frameWidth="1920" frameHeight="1080" />
+<SubTexture name="Maxwell singMissDOWN0001" x="0" y="2250" width="480" height="708" frameX="-794" frameY="-180" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

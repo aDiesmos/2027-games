@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				285,
+				361
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "Doppelganger wings idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				304,
+				361
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "Doppelganger wings singLEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				264,
+				361
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "Doppelganger wings singRIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				283,
+				341
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "Doppelganger wings singDOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				284,
+				361
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "Doppelganger wings singUP",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Doppelganger wings",
+	"position": [
+		-180,
+		120
+	],
+	"healthicon": "doppelganger",
+	"flip_x": false,
+	"healthbar_colors": [
+		79,
+		139,
+		149
+	],
+	"camera_position": [
+		-280,
+		-120
+	],
+	"sing_duration": 4,
+	"scale": 0.7,
+	"_editor_isPlayer": false
+}

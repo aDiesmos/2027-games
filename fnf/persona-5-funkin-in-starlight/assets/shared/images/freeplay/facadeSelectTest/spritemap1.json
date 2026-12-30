@@ -1,0 +1,25 @@
+﻿{"ATLAS": {"SPRITES":[ 
+{"SPRITE" : {"name": "0000","x":680,"y":1402,"w":428,"h":322,"rotated": true}},
+{"SPRITE" : {"name": "0001","x":1449,"y":2086,"w":248,"h":307,"rotated": true}},
+{"SPRITE" : {"name": "0002","x":1,"y":1,"w":1870,"h":1400,"rotated": false}},
+{"SPRITE" : {"name": "0003","x":1109,"y":1402,"w":426,"h":321,"rotated": true}},
+{"SPRITE" : {"name": "0004","x":1171,"y":2086,"w":277,"h":366,"rotated": false}},
+{"SPRITE" : {"name": "0005","x":1090,"y":1725,"w":73,"h":73,"rotated": false}},
+{"SPRITE" : {"name": "0006","x":1171,"y":1724,"w":361,"h":361,"rotated": false}},
+{"SPRITE" : {"name": "0007","x":634,"y":2081,"w":536,"h":536,"rotated": false}},
+{"SPRITE" : {"name": "0008","x":1,"y":2081,"w":632,"h":632,"rotated": false}},
+{"SPRITE" : {"name": "0009","x":1,"y":1402,"w":678,"h":678,"rotated": false}},
+{"SPRITE" : {"name": "0010","x":1872,"y":1400,"w":695,"h":695,"rotated": false}},
+{"SPRITE" : {"name": "0011","x":1872,"y":701,"w":698,"h":698,"rotated": false}},
+{"SPRITE" : {"name": "0012","x":1872,"y":1,"w":699,"h":699,"rotated": false}},
+{"SPRITE" : {"name": "0013","x":680,"y":1725,"w":409,"h":309,"rotated": true}}
+]},
+"meta": {
+"app": "Adobe Animate",
+"version": "22.0.0.93",
+"image": "spritemap1.png",
+"format": "RGBA8888",
+"size": {"w":2572,"h":2714},
+"resolution": "1"
+}
+}

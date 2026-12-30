@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character y="350" sprite="BOYFRIEND_SMA" flipX="true" isPlayer="true" icon="bf-deadsma" color="#31B0D1">
+	<anim name="firstDeath" anim="bf dead" x="313" y="11"/>
+	<anim name="deathLoop" anim="bf_deadloop" x="209" y="-227" loop="true"/>
+	<anim name="deathConfirm" anim="bf_deadconfirm" x="209" y="-56"/>
+</character>

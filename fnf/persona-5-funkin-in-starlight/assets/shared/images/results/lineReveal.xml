@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="lineReveal.png" width="1733" height="1770">
+	<SubTexture name="Line Reveal0000" x="628" y="1537" width="467" height="203" frameX="-519" frameY="-0" frameWidth="1083" frameHeight="800"/>
+	<SubTexture name="Line Reveal0001" x="1" y="1477" width="626" height="292" frameX="-360" frameY="-0" frameWidth="1083" frameHeight="800"/>
+	<SubTexture name="Line Reveal0002" x="1058" y="1161" width="626" height="375" frameX="-360" frameY="-0" frameWidth="1083" frameHeight="800"/>
+	<SubTexture name="Line Reveal0003" x="1058" y="701" width="626" height="459" frameX="-360" frameY="-0" frameWidth="1083" frameHeight="800"/>
+	<SubTexture name="Line Reveal0004" x="1058" y="1" width="674" height="699" rotated="true" frameX="-360" frameY="-0" frameWidth="1083" frameHeight="800"/>
+	<SubTexture name="Line Reveal0005" x="1" y="802" width="1056" height="674" frameX="-3" frameY="-0" frameWidth="1083" frameHeight="800"/>
+	<SubTexture name="Line Reveal0006" x="1" y="1" width="1056" height="800" frameX="-3" frameY="-0" frameWidth="1083" frameHeight="800"/>
+</TextureAtlas>
