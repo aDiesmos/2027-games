@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="groundlight.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="the lights on ground0000" x="5" y="5" width="1881" height="215" frameX="-2" frameY="-7" frameWidth="1885" frameHeight="222"/>
+	<SubTexture name="the lights on ground0001" x="5" y="5" width="1881" height="215" frameX="-2" frameY="-7" frameWidth="1885" frameHeight="222"/>
+	<SubTexture name="the lights on ground0002" x="5" y="225" width="1885" height="215" frameX="0" frameY="0" frameWidth="1885" frameHeight="222"/>
+	<SubTexture name="the lights on ground0003" x="5" y="225" width="1885" height="215" frameX="0" frameY="0" frameWidth="1885" frameHeight="222"/>
+</TextureAtlas>

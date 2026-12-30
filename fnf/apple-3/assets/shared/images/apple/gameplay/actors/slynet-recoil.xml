@@ -1,0 +1,255 @@
+<TextureAtlas imagePath="slynet_recoil.png" width="4842" height="4664">
+	<SubTexture name="ambush0001" x="3277" y="1" width="260" height="847" frameX="-230" frameY="-8" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0002" x="3277" y="1" width="260" height="847" frameX="-230" frameY="-8" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0003" x="3277" y="1" width="260" height="847" frameX="-230" frameY="-8" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0004" x="3321" y="2527" width="268" height="833" frameX="-227" frameY="-19" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0005" x="3321" y="2527" width="268" height="833" frameX="-227" frameY="-19" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0006" x="3321" y="2527" width="268" height="833" frameX="-227" frameY="-19" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0007" x="1" y="3303" width="842" height="259" rotated="true" frameX="-221" frameY="-13" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0008" x="1" y="3303" width="842" height="259" rotated="true" frameX="-221" frameY="-13" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0009" x="1" y="3303" width="842" height="259" rotated="true" frameX="-221" frameY="-13" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0010" x="3546" y="850" width="251" height="835" frameX="-226" frameY="-19" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0011" x="3546" y="850" width="251" height="835" frameX="-226" frameY="-19" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0012" x="3546" y="850" width="251" height="835" frameX="-226" frameY="-19" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0013" x="3789" y="1" width="247" height="831" frameX="-233" frameY="-21" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0014" x="3789" y="1" width="247" height="831" frameX="-233" frameY="-21" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0015" x="3789" y="1" width="247" height="831" frameX="-233" frameY="-21" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0016" x="3592" y="2535" width="246" height="848" frameX="-235" frameY="-7" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0017" x="3592" y="2535" width="246" height="848" frameX="-235" frameY="-7" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0018" x="3592" y="2535" width="246" height="848" frameX="-235" frameY="-7" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0019" x="845" y="3439" width="854" height="247" rotated="true" frameX="-234" frameY="-1" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0020" x="845" y="3439" width="854" height="247" rotated="true" frameX="-234" frameY="-1" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0021" x="845" y="3439" width="854" height="247" rotated="true" frameX="-234" frameY="-1" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0022" x="3539" y="1" width="247" height="847" frameX="-234" frameY="-6" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0023" x="3539" y="1" width="247" height="847" frameX="-234" frameY="-6" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0024" x="3539" y="1" width="247" height="847" frameX="-234" frameY="-6" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0025" x="2671" y="3413" width="848" height="247" rotated="true" frameX="-234" frameY="-7" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0026" x="2671" y="3413" width="848" height="247" rotated="true" frameX="-234" frameY="-7" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0027" x="2671" y="3413" width="848" height="247" rotated="true" frameX="-234" frameY="-7" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0028" x="2671" y="3663" width="845" height="247" rotated="true" frameX="-234" frameY="-10" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0029" x="2671" y="3663" width="845" height="247" rotated="true" frameX="-234" frameY="-10" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0030" x="2671" y="3663" width="845" height="247" rotated="true" frameX="-234" frameY="-10" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0031" x="3592" y="1688" width="247" height="845" frameX="-234" frameY="-9" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0032" x="3592" y="1688" width="247" height="845" frameX="-234" frameY="-9" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0033" x="3592" y="1688" width="247" height="845" frameX="-234" frameY="-9" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0034" x="1701" y="3670" width="844" height="248" rotated="true" frameX="-234" frameY="-10" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0035" x="1701" y="3670" width="844" height="248" rotated="true" frameX="-234" frameY="-10" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0036" x="1701" y="3670" width="844" height="248" rotated="true" frameX="-234" frameY="-10" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0037" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0038" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0039" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0040" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0041" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0042" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0043" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0044" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0045" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0046" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0047" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0048" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0049" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0050" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0051" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0052" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0053" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0054" x="1" y="3688" width="842" height="247" rotated="true" frameX="-234" frameY="-12" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0055" x="1828" y="3413" width="841" height="255" rotated="true" frameX="-230" frameY="-14" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0056" x="1828" y="3413" width="841" height="255" rotated="true" frameX="-230" frameY="-14" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0057" x="1828" y="3413" width="841" height="255" rotated="true" frameX="-230" frameY="-14" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0058" x="3841" y="2535" width="254" height="806" frameX="-230" frameY="-49" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0059" x="3841" y="2535" width="254" height="806" frameX="-230" frameY="-49" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0060" x="3841" y="2535" width="254" height="806" frameX="-230" frameY="-49" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0061" x="846" y="3688" width="804" height="257" rotated="true" frameX="-230" frameY="-51" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0062" x="846" y="3688" width="804" height="257" rotated="true" frameX="-230" frameY="-51" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0063" x="846" y="3688" width="804" height="257" rotated="true" frameX="-230" frameY="-51" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0064" x="3799" y="835" width="256" height="801" frameX="-230" frameY="-53" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0065" x="3799" y="835" width="256" height="801" frameX="-230" frameY="-53" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0066" x="3799" y="835" width="256" height="801" frameX="-230" frameY="-53" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0067" x="1864" y="2631" width="802" height="377" rotated="true" frameX="-128" frameY="-52" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0068" x="1864" y="2631" width="802" height="377" rotated="true" frameX="-128" frameY="-52" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0069" x="1864" y="2631" width="802" height="377" rotated="true" frameX="-128" frameY="-52" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0070" x="527" y="1" width="489" height="767" frameX="-90" frameY="-82" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0071" x="527" y="1" width="489" height="767" frameX="-90" frameY="-82" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0072" x="527" y="1" width="489" height="767" frameX="-90" frameY="-82" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0073" x="1019" y="1" width="505" height="735" frameX="-41" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0074" x="1019" y="1" width="505" height="735" frameX="-41" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0075" x="1019" y="1" width="505" height="735" frameX="-41" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0076" x="1" y="1295" width="724" height="509" rotated="true" frameX="-29" frameY="-116" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0077" x="1" y="1295" width="724" height="509" rotated="true" frameX="-29" frameY="-116" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0078" x="1" y="1295" width="724" height="509" rotated="true" frameX="-29" frameY="-116" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0079" x="1" y="1" width="523" height="717" frameX="-2" frameY="-123" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0080" x="1" y="1" width="523" height="717" frameX="-2" frameY="-123" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0081" x="1" y="1" width="523" height="717" frameX="-2" frameY="-123" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0082" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0083" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0084" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0085" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0086" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0087" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0088" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0089" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0090" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0091" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0092" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0093" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0094" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0095" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0096" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0097" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0098" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0099" x="717" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0100" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0101" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0102" x="1" y="771" width="714" height="522" rotated="true" frameX="0" frameY="-126" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0103" x="728" y="1295" width="676" height="505" rotated="true" frameX="-64" frameY="-162" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0104" x="728" y="1295" width="676" height="505" rotated="true" frameX="-64" frameY="-162" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0105" x="728" y="1295" width="676" height="505" rotated="true" frameX="-64" frameY="-162" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0106" x="2669" y="2566" width="617" height="474" rotated="true" frameX="-129" frameY="-221" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0107" x="2669" y="2566" width="617" height="474" rotated="true" frameX="-129" frameY="-221" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0108" x="2669" y="2566" width="617" height="474" rotated="true" frameX="-129" frameY="-221" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0109" x="2567" y="2098" width="644" height="465" rotated="true" frameX="-140" frameY="-194" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0110" x="2567" y="2098" width="644" height="465" rotated="true" frameX="-140" frameY="-194" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0111" x="2567" y="2098" width="644" height="465" rotated="true" frameX="-140" frameY="-194" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0112" x="2372" y="671" width="459" height="660" frameX="-146" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0113" x="2372" y="671" width="459" height="660" frameX="-146" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0114" x="2372" y="671" width="459" height="660" frameX="-146" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0115" x="1974" y="1" width="468" height="667" frameX="-140" frameY="-171" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0116" x="1974" y="1" width="468" height="667" frameX="-140" frameY="-171" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0117" x="1974" y="1" width="468" height="667" frameX="-140" frameY="-171" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0118" x="1891" y="736" width="478" height="660" frameX="-138" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0119" x="1891" y="736" width="478" height="660" frameX="-138" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0120" x="1891" y="736" width="478" height="660" frameX="-138" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0121" x="2445" y="1" width="684" height="420" rotated="true" frameX="-112" frameY="-154" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0122" x="2445" y="1" width="684" height="420" rotated="true" frameX="-112" frameY="-154" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0123" x="2445" y="1" width="684" height="420" rotated="true" frameX="-112" frameY="-154" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0124" x="1104" y="3066" width="722" height="370" rotated="true" frameX="-120" frameY="-118" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0125" x="1104" y="3066" width="722" height="370" rotated="true" frameX="-120" frameY="-118" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0126" x="1104" y="3066" width="722" height="370" rotated="true" frameX="-120" frameY="-118" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0127" x="3181" y="1068" width="363" height="728" frameX="-115" frameY="-112" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0128" x="3181" y="1068" width="363" height="728" frameX="-115" frameY="-112" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0129" x="3181" y="1068" width="363" height="728" frameX="-115" frameY="-112" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0130" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0131" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0132" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0133" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0134" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0135" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0136" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0137" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0138" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0139" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0140" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0141" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0142" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0143" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0144" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0145" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0146" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0147" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0148" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0149" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0150" x="1856" y="3011" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0151" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0152" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0153" x="2589" y="3043" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0154" x="1" y="2500" width="368" height="730" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0155" x="1" y="2500" width="368" height="730" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0156" x="1" y="2500" width="368" height="730" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0157" x="371" y="2932" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0158" x="371" y="2932" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0159" x="371" y="2932" width="730" height="368" rotated="true" frameX="-110" frameY="-110" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0160" x="3214" y="1798" width="362" height="726" frameX="-117" frameY="-113" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0161" x="3214" y="1798" width="362" height="726" frameX="-117" frameY="-113" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0162" x="3214" y="1798" width="362" height="726" frameX="-117" frameY="-113" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0163" x="1145" y="2655" width="708" height="408" rotated="true" frameX="-117" frameY="-130" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0164" x="1145" y="2655" width="708" height="408" rotated="true" frameX="-117" frameY="-130" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0165" x="1145" y="2655" width="708" height="408" rotated="true" frameX="-117" frameY="-130" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0166" x="1" y="1806" width="445" height="691" frameX="-162" frameY="-148" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0167" x="1" y="1806" width="445" height="691" frameX="-162" frameY="-148" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0168" x="1" y="1806" width="445" height="691" frameX="-162" frameY="-148" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0169" x="1182" y="2195" width="679" height="457" rotated="true" frameX="-189" frameY="-160" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0170" x="1182" y="2195" width="679" height="457" rotated="true" frameX="-189" frameY="-160" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0171" x="1182" y="2195" width="679" height="457" rotated="true" frameX="-189" frameY="-160" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0172" x="728" y="1803" width="451" height="687" frameX="-204" frameY="-151" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0173" x="728" y="1803" width="451" height="687" frameX="-204" frameY="-151" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0174" x="728" y="1803" width="451" height="687" frameX="-204" frameY="-151" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0175" x="1854" y="1460" width="446" height="729" frameX="-212" frameY="-111" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0176" x="1854" y="1460" width="446" height="729" frameX="-212" frameY="-111" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0177" x="1854" y="1460" width="446" height="729" frameX="-212" frameY="-111" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0178" x="1407" y="1460" width="445" height="733" frameX="-216" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0179" x="1407" y="1460" width="445" height="733" frameX="-216" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0180" x="1407" y="1460" width="445" height="733" frameX="-216" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0181" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0182" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0183" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0184" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0185" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0186" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0187" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0188" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0189" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0190" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0191" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0192" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0193" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0194" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0195" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0196" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0197" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0198" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0199" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0200" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0201" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0202" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0203" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0204" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0205" x="1526" y="1" width="446" height="732" frameX="-215" frameY="-107" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0206" x="1434" y="738" width="454" height="720" frameX="-187" frameY="-119" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0207" x="1434" y="738" width="454" height="720" frameX="-187" frameY="-119" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0208" x="1434" y="738" width="454" height="720" frameX="-187" frameY="-119" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0209" x="2834" y="424" width="441" height="641" frameX="-177" frameY="-197" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0210" x="2834" y="424" width="441" height="641" frameX="-177" frameY="-197" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0211" x="2834" y="424" width="441" height="641" frameX="-177" frameY="-197" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0212" x="2742" y="1334" width="436" height="660" frameX="-178" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0213" x="2742" y="1334" width="436" height="660" frameX="-178" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0214" x="2742" y="1334" width="436" height="660" frameX="-178" frameY="-178" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0215" x="448" y="2493" width="694" height="436" rotated="true" frameX="-178" frameY="-145" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0216" x="448" y="2493" width="694" height="436" rotated="true" frameX="-178" frameY="-145" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0217" x="448" y="2493" width="694" height="436" rotated="true" frameX="-178" frameY="-145" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0218" x="1864" y="2192" width="700" height="436" rotated="true" frameX="-178" frameY="-138" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0219" x="1864" y="2192" width="700" height="436" rotated="true" frameX="-178" frameY="-138" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0220" x="1864" y="2192" width="700" height="436" rotated="true" frameX="-178" frameY="-138" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0221" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0222" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0223" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0224" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0225" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0226" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0227" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0228" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0229" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0230" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0231" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0232" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0233" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0234" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0235" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0236" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0237" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0238" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0239" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0240" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0241" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0242" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0243" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0244" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0245" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0246" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0247" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0248" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0249" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0250" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0251" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0252" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+	<SubTexture name="ambush0253" x="2303" y="1398" width="436" height="697" frameX="-178" frameY="-141" frameWidth="661" frameHeight="855" />
+</TextureAtlas>

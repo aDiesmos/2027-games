@@ -1,0 +1,55 @@
+<TextureAtlas imagePath="worksbf.png">
+	
+	
+	<SubTexture name="worksdown0000" x="4" y="4" width="269" height="483" />
+	<SubTexture name="worksdown0001" x="4" y="4" width="269" height="483" />
+	<SubTexture name="worksdown0002" x="4" y="4" width="269" height="483" />
+	<SubTexture name="worksdown0003" x="277" y="4" width="269" height="483" />
+	<SubTexture name="worksdown0004" x="277" y="4" width="269" height="483" />
+	<SubTexture name="worksdown0005" x="277" y="4" width="269" height="483" />
+	<SubTexture name="worksidle0000" x="550" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0001" x="750" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0002" x="750" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0003" x="950" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0004" x="950" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0005" x="950" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0006" x="1150" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0007" x="1150" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0008" x="1150" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0009" x="1350" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0010" x="1350" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0011" x="1550" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0012" x="1750" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0013" x="4" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0014" x="204" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0015" x="204" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0016" x="404" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0017" x="604" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0018" x="804" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0019" x="1004" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0020" x="1204" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0021" x="1404" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0022" x="1604" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0023" x="1604" y="525" width="196" height="517" />
+	<SubTexture name="worksidle0024" x="550" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0025" x="550" y="4" width="196" height="517" />
+	<SubTexture name="worksidle0026" x="550" y="4" width="196" height="517" />
+	<SubTexture name="worksleft0000" x="4" y="1046" width="250" height="506" />
+	<SubTexture name="worksleft0001" x="4" y="1046" width="250" height="506" />
+	<SubTexture name="worksleft0002" x="4" y="1046" width="250" height="506" />
+	<SubTexture name="worksleft0003" x="258" y="1046" width="250" height="506" />
+	<SubTexture name="worksleft0004" x="258" y="1046" width="250" height="506" />
+	<SubTexture name="worksleft0005" x="258" y="1046" width="250" height="506" />
+	<SubTexture name="worksright0000" x="512" y="1046" width="262" height="558" />
+	<SubTexture name="worksright0001" x="512" y="1046" width="262" height="558" />
+	<SubTexture name="worksright0002" x="512" y="1046" width="262" height="558" />
+	<SubTexture name="worksright0003" x="778" y="1046" width="262" height="558" />
+	<SubTexture name="worksright0004" x="778" y="1046" width="262" height="558" />
+	<SubTexture name="worksright0005" x="778" y="1046" width="262" height="558" />
+	<SubTexture name="worksup0000" x="1044" y="1046" width="218" height="587" />
+	<SubTexture name="worksup0001" x="1044" y="1046" width="218" height="587" />
+	<SubTexture name="worksup0002" x="1044" y="1046" width="218" height="587" />
+	<SubTexture name="worksup0003" x="1266" y="1046" width="218" height="587" />
+	<SubTexture name="worksup0004" x="1266" y="1046" width="218" height="587" />
+	<SubTexture name="worksup0005" x="1266" y="1046" width="218" height="587" />
+</TextureAtlas>

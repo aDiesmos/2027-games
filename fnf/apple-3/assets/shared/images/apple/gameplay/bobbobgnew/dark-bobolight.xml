@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bobolight.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="the lights0000" x="5" y="5" width="2036" height="1792" frameX="0" frameY="-43" frameWidth="2060" frameHeight="1835"/>
+	<SubTexture name="the lights0001" x="5" y="5" width="2036" height="1792" frameX="0" frameY="-43" frameWidth="2060" frameHeight="1835"/>
+	<SubTexture name="the lights0002" x="5" y="1802" width="2052" height="1747" frameX="-8" frameY="0" frameWidth="2060" frameHeight="1835"/>
+	<SubTexture name="the lights0003" x="5" y="1802" width="2052" height="1747" frameX="-8" frameY="0" frameWidth="2060" frameHeight="1835"/>
+</TextureAtlas>

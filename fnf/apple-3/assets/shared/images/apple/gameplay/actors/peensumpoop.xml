@@ -1,0 +1,241 @@
+<TextureAtlas imagePath="peensumPOOP.png">
+	
+	
+	<SubTexture name="2libi down0000" x="2" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0001" x="2" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0002" x="310" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0003" x="310" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0004" x="310" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0005" x="617" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0006" x="617" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0007" x="617" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0008" x="924" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0009" x="924" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0010" x="924" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0011" x="1232" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0012" x="1232" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0013" x="1232" y="2" width="306" height="268" />
+	<SubTexture name="2libi down0014" x="1540" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0015" x="1540" y="2" width="305" height="268" />
+	<SubTexture name="2libi down0016" x="1540" y="2" width="305" height="268" />
+	<SubTexture name="2libi idle0000" x="1847" y="2" width="247" height="338" />
+	<SubTexture name="2libi idle0001" x="1847" y="2" width="247" height="338" />
+	<SubTexture name="2libi idle0002" x="1847" y="2" width="247" height="338" />
+	<SubTexture name="2libi idle0003" x="2096" y="2" width="248" height="338" />
+	<SubTexture name="2libi idle0004" x="2096" y="2" width="248" height="338" />
+	<SubTexture name="2libi idle0005" x="2096" y="2" width="248" height="338" />
+	<SubTexture name="2libi idle0006" x="2346" y="2" width="248" height="338" />
+	<SubTexture name="2libi idle0007" x="2346" y="2" width="248" height="338" />
+	<SubTexture name="2libi idle0008" x="2346" y="2" width="248" height="338" />
+	<SubTexture name="2libi left0000" x="2596" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0001" x="2596" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0002" x="3006" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0003" x="3006" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0004" x="3006" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0005" x="3416" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0006" x="3416" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0007" x="3416" y="2" width="408" height="342" />
+	<SubTexture name="2libi left0008" x="2" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0009" x="2" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0010" x="2" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0011" x="412" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0012" x="412" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0013" x="412" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0014" x="822" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0015" x="822" y="346" width="408" height="343" />
+	<SubTexture name="2libi left0016" x="822" y="346" width="408" height="343" />
+	<SubTexture name="2libi right0000" x="1232" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0001" x="1232" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0002" x="1476" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0003" x="1476" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0004" x="1476" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0005" x="1721" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0006" x="1721" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0007" x="1721" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0008" x="1966" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0009" x="1966" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0010" x="1966" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0011" x="2210" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0012" x="2210" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0013" x="2210" y="346" width="242" height="342" />
+	<SubTexture name="2libi right0014" x="2454" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0015" x="2454" y="346" width="243" height="342" />
+	<SubTexture name="2libi right0016" x="2454" y="346" width="243" height="342" />
+	<SubTexture name="2libi up0000" x="2699" y="346" width="299" height="375" />
+	<SubTexture name="2libi up0001" x="2699" y="346" width="299" height="375" />
+	<SubTexture name="2libi up0002" x="3000" y="346" width="300" height="375" />
+	<SubTexture name="2libi up0003" x="3000" y="346" width="300" height="375" />
+	<SubTexture name="2libi up0004" x="3000" y="346" width="300" height="375" />
+	<SubTexture name="2libi up0005" x="3302" y="346" width="300" height="375" />
+	<SubTexture name="2libi up0006" x="3302" y="346" width="300" height="375" />
+	<SubTexture name="2libi up0007" x="3302" y="346" width="300" height="375" />
+	<SubTexture name="2libi up0008" x="3604" y="346" width="299" height="375" />
+	<SubTexture name="2libi up0009" x="3604" y="346" width="299" height="375" />
+	<SubTexture name="2libi up0010" x="3604" y="346" width="299" height="375" />
+	<SubTexture name="2libi up0011" x="2" y="723" width="300" height="375" />
+	<SubTexture name="2libi up0012" x="2" y="723" width="300" height="375" />
+	<SubTexture name="2libi up0013" x="2" y="723" width="300" height="375" />
+	<SubTexture name="2libi up0014" x="304" y="723" width="299" height="375" />
+	<SubTexture name="2libi up0015" x="304" y="723" width="299" height="375" />
+	<SubTexture name="2libi up0016" x="304" y="723" width="299" height="375" />
+	<SubTexture name="dissapoint0000" x="605" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0001" x="605" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0002" x="605" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0003" x="864" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0004" x="864" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0005" x="864" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0006" x="1124" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0007" x="1124" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0008" x="1124" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0009" x="1384" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0010" x="1384" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0011" x="1384" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0012" x="1643" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0013" x="1643" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0014" x="1643" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0015" x="1902" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0016" x="1902" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0017" x="1902" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0018" x="2162" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0019" x="2162" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0020" x="2162" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0021" x="2422" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0022" x="2422" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0023" x="2422" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0024" x="2681" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0025" x="2681" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0026" x="2681" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0027" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0028" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0029" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0030" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0031" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0032" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0033" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0034" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0035" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0036" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0037" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0038" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0039" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0040" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0041" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0042" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0043" x="2940" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0044" x="3200" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0045" x="3200" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0046" x="3200" y="723" width="258" height="338" />
+	<SubTexture name="dissapoint0047" x="3460" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0048" x="3460" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0049" x="3460" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0050" x="3719" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0051" x="3719" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0052" x="3719" y="723" width="257" height="338" />
+	<SubTexture name="dissapoint0053" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0054" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0055" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0056" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0057" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0058" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0059" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0060" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0061" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0062" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0063" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0064" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0065" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0066" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0067" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0068" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0069" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0070" x="262" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0071" x="521" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0072" x="521" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0073" x="521" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0074" x="780" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0075" x="780" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0076" x="780" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0077" x="1040" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0078" x="1040" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0079" x="1040" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0080" x="1300" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0081" x="1300" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0082" x="1300" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0083" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0084" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0085" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0086" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0087" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0088" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0089" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0090" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0091" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0092" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0093" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0094" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0095" x="1559" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0096" x="1559" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0097" x="1559" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0098" x="1818" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0099" x="1818" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0100" x="1818" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0101" x="2078" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0102" x="2078" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0103" x="2078" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0104" x="2338" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0105" x="2338" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0106" x="2338" y="1100" width="257" height="338" />
+	<SubTexture name="dissapoint0107" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0108" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0109" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0110" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0111" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0112" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0113" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0114" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0115" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0116" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0117" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0118" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0119" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0120" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0121" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0122" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0123" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0124" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0125" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0126" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0127" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0128" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0129" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0130" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0131" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0132" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0133" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0134" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0135" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0136" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0137" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0138" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0139" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0140" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0141" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0142" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0143" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0144" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0145" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0146" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0147" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0148" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0149" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0150" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0151" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0152" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0153" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0154" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0155" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0156" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0157" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0158" x="2" y="1100" width="258" height="338" />
+	<SubTexture name="dissapoint0159" x="2" y="1100" width="258" height="338" />
+</TextureAtlas>

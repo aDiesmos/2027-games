@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="backgroundslynet.png" width="10076" height="10191">
+	<SubTexture name="ComingNet0001" x="4254" y="9526" width="2050" height="587" rotated="true" frameX="-0" frameY="-41" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0002" x="4254" y="9526" width="2050" height="587" rotated="true" frameX="-0" frameY="-41" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0003" x="4254" y="9526" width="2050" height="587" rotated="true" frameX="-0" frameY="-41" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0004" x="4254" y="9526" width="2050" height="587" rotated="true" frameX="-0" frameY="-41" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0005" x="4254" y="9526" width="2050" height="587" rotated="true" frameX="-0" frameY="-41" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0006" x="4254" y="9526" width="2050" height="587" rotated="true" frameX="-0" frameY="-41" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0007" x="9461" y="6345" width="590" height="2057" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0008" x="9461" y="6345" width="590" height="2057" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0009" x="9461" y="6345" width="590" height="2057" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0010" x="9461" y="6345" width="590" height="2057" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0011" x="9461" y="6345" width="590" height="2057" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0012" x="9461" y="6345" width="590" height="2057" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0013" x="9270" y="4252" width="588" height="2068" frameX="-0" frameY="-0" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0014" x="9270" y="4252" width="588" height="2068" frameX="-0" frameY="-0" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0015" x="9270" y="4252" width="588" height="2068" frameX="-0" frameY="-0" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0016" x="9270" y="4252" width="588" height="2068" frameX="-0" frameY="-0" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0017" x="9270" y="4252" width="588" height="2068" frameX="-0" frameY="-0" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0018" x="9270" y="4252" width="588" height="2068" frameX="-0" frameY="-0" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0019" x="6571" y="9406" width="2070" height="586" rotated="true" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0020" x="6571" y="9406" width="2070" height="586" rotated="true" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0021" x="6571" y="9406" width="2070" height="586" rotated="true" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0022" x="6571" y="9406" width="2070" height="586" rotated="true" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0023" x="6571" y="9406" width="2070" height="586" rotated="true" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0024" x="6571" y="9406" width="2070" height="586" rotated="true" frameX="-0" frameY="-14" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0025" x="25" y="9578" width="2059" height="588" rotated="true" frameX="-0" frameY="-51" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0026" x="25" y="9578" width="2059" height="588" rotated="true" frameX="-0" frameY="-51" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0027" x="25" y="9578" width="2059" height="588" rotated="true" frameX="-0" frameY="-51" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0028" x="25" y="9578" width="2059" height="588" rotated="true" frameX="-0" frameY="-51" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0029" x="25" y="9578" width="2059" height="588" rotated="true" frameX="-0" frameY="-51" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="ComingNet0030" x="25" y="9578" width="2059" height="588" rotated="true" frameX="-0" frameY="-51" frameWidth="590" frameHeight="2110"/>
+	<SubTexture name="StopNet0001" x="2207" y="9526" width="2022" height="599" rotated="true" frameX="-0" frameY="-139" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0002" x="2207" y="9526" width="2022" height="599" rotated="true" frameX="-0" frameY="-139" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0003" x="5758" y="25" width="640" height="2015" frameX="-2" frameY="-147" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0004" x="5758" y="25" width="640" height="2015" frameX="-2" frameY="-147" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0005" x="9259" y="25" width="723" height="2024" frameX="-6" frameY="-140" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0006" x="9259" y="25" width="723" height="2024" frameX="-6" frameY="-140" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0007" x="25" y="3843" width="2024" height="739" rotated="true" frameX="-7" frameY="-140" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0008" x="25" y="3843" width="2024" height="739" rotated="true" frameX="-7" frameY="-140" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0009" x="4230" y="2065" width="743" height="2027" frameX="-7" frameY="-137" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0010" x="4230" y="2065" width="743" height="2027" frameX="-7" frameY="-137" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0011" x="2074" y="4564" width="2031" height="736" rotated="true" frameX="-7" frameY="-133" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0012" x="2074" y="4564" width="2031" height="736" rotated="true" frameX="-7" frameY="-133" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0013" x="4998" y="25" width="735" height="2027" frameX="-7" frameY="-137" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0014" x="4998" y="25" width="735" height="2027" frameX="-7" frameY="-137" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0015" x="25" y="4607" width="2020" height="732" rotated="true" frameX="-7" frameY="-144" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0016" x="25" y="4607" width="2020" height="732" rotated="true" frameX="-7" frameY="-144" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0017" x="3703" y="25" width="758" height="2015" frameX="-7" frameY="-149" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0018" x="3703" y="25" width="758" height="2015" frameX="-7" frameY="-149" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0019" x="2081" y="3001" width="2023" height="802" rotated="true" frameX="-7" frameY="-141" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0020" x="2081" y="3001" width="2023" height="802" rotated="true" frameX="-7" frameY="-141" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0021" x="25" y="3001" width="2031" height="817" rotated="true" frameX="-7" frameY="-133" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0022" x="25" y="3001" width="2031" height="817" rotated="true" frameX="-7" frameY="-133" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0023" x="2824" y="25" width="854" height="2039" frameX="-7" frameY="-125" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0024" x="2824" y="25" width="854" height="2039" frameX="-7" frameY="-125" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0025" x="25" y="2092" width="2037" height="884" rotated="true" frameX="-7" frameY="-127" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0026" x="25" y="2092" width="2037" height="884" rotated="true" frameX="-7" frameY="-127" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0027" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0028" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0029" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0030" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0031" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0032" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0033" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0034" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0035" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0036" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0037" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0038" x="1897" y="25" width="902" height="2042" frameX="-7" frameY="-122" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0039" x="966" y="25" width="906" height="2039" frameX="-7" frameY="-125" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0040" x="966" y="25" width="906" height="2039" frameX="-7" frameY="-125" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0041" x="25" y="25" width="916" height="2036" frameX="-2" frameY="-127" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0042" x="25" y="25" width="916" height="2036" frameX="-2" frameY="-127" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0043" x="2087" y="2092" width="2076" height="764" rotated="true" frameX="-1" frameY="-87" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0044" x="2087" y="2092" width="2076" height="764" rotated="true" frameX="-1" frameY="-87" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0045" x="2081" y="3828" width="2124" height="711" rotated="true" frameX="-2" frameY="-40" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0046" x="2081" y="3828" width="2124" height="711" rotated="true" frameX="-2" frameY="-40" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0047" x="9259" y="2074" width="674" height="2153" frameX="-2" frameY="-11" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0048" x="9259" y="2074" width="674" height="2153" frameX="-2" frameY="-11" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0049" x="4998" y="2077" width="691" height="2142" frameX="-2" frameY="-22" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0050" x="4998" y="2077" width="691" height="2142" frameX="-2" frameY="-22" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0051" x="8753" y="6571" width="683" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0052" x="8753" y="6571" width="683" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0053" x="6571" y="8698" width="2157" height="683" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0054" x="2207" y="8818" width="2157" height="683" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0055" x="25" y="8870" width="2157" height="683" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0056" x="4389" y="8818" width="2157" height="683" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0057" x="2070" y="5325" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0058" x="4130" y="4564" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0059" x="4252" y="5273" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0060" x="5714" y="2077" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0061" x="4252" y="5982" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0062" x="25" y="6034" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0063" x="6423" y="25" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0064" x="6423" y="2207" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0065" x="6434" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0066" x="2207" y="6691" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0067" x="25" y="6743" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0068" x="4389" y="6691" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0069" x="7132" y="25" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0070" x="7132" y="2207" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0071" x="7143" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0072" x="2207" y="7400" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0073" x="25" y="7452" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0074" x="4389" y="7400" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0075" x="6571" y="6571" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0076" x="6571" y="7280" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0077" x="7841" y="25" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0078" x="7841" y="2207" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0079" x="7852" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0080" x="6571" y="7989" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0081" x="2207" y="8109" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0082" x="25" y="8161" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0083" x="4389" y="8109" width="2157" height="684" rotated="true" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0084" x="8550" y="25" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0085" x="8550" y="2207" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0086" x="8561" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0087" x="8561" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0088" x="8561" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0089" x="8561" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0090" x="8561" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0091" x="8561" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+	<SubTexture name="StopNet0092" x="8561" y="4389" width="684" height="2157" frameX="-2" frameY="-7" frameWidth="918" frameHeight="2164"/>
+</TextureAtlas>
