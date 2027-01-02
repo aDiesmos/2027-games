@@ -1,0 +1,110 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="Peppa GF.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GF Idle0000" x="0" y="0" width="293" height="334.5" frameX="0" frameY="-6" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0001" x="293" y="0" width="293" height="334.5" frameX="0" frameY="-6" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0002" x="586" y="0" width="293" height="333.5" frameX="0" frameY="-7" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0003" x="879" y="0" width="293" height="333.5" frameX="0" frameY="-7" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0004" x="1172" y="0" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0005" x="1465" y="0" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0006" x="1758" y="0" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0007" x="2051" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0008" x="2051" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0009" x="2344" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0010" x="2637" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0011" x="2930" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0012" x="2930" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0013" x="3223" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0014" x="3223" y="0" width="293" height="340.5"/>
+	<SubTexture name="GF Idle0015" x="3516" y="0" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0016" x="0" y="340.5" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0017" x="293" y="340.5" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0018" x="586" y="340.5" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0019" x="879" y="340.5" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0020" x="1172" y="340.5" width="293" height="335" frameX="0" frameY="-5.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0021" x="1465" y="340.5" width="293" height="336" frameX="0" frameY="-4.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0022" x="1758" y="340.5" width="293" height="338" frameX="0" frameY="-2.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0023" x="1758" y="340.5" width="293" height="338" frameX="0" frameY="-2.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0024" x="2051" y="340.5" width="293" height="338" frameX="0" frameY="-2.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0025" x="2344" y="340.5" width="293" height="338" frameX="0" frameY="-2.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0026" x="2637" y="340.5" width="293" height="338" frameX="0" frameY="-2.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0027" x="2637" y="340.5" width="293" height="338" frameX="0" frameY="-2.5" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0028" x="2930" y="340.5" width="293" height="337.5" frameX="0" frameY="-3" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="GF Idle0029" x="2930" y="340.5" width="293" height="337.5" frameX="0" frameY="-3" frameWidth="293" frameHeight="340.5"/>
+	<SubTexture name="Gf Peppa Crying copia0000" x="3223" y="340.5" width="293" height="333" frameX="0" frameY="-2" frameWidth="293" frameHeight="335"/>
+	<SubTexture name="Gf Peppa Crying copia0001" x="3516" y="340.5" width="293" height="333" frameX="0" frameY="-2" frameWidth="293" frameHeight="335"/>
+	<SubTexture name="Gf Peppa Crying copia0002" x="0" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0003" x="293" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0004" x="586" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0005" x="879" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0006" x="1172" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0007" x="1465" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0008" x="1758" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0009" x="2051" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0010" x="2344" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0011" x="2637" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0012" x="2930" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0013" x="3223" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0014" x="3516" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0015" x="0" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0016" x="293" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0017" x="293" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0018" x="2637" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0019" x="2637" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0020" x="586" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0021" x="586" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0022" x="1465" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0023" x="1465" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0024" x="879" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0025" x="879" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0026" x="293" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0027" x="293" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0028" x="1172" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0029" x="1172" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0030" x="1465" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0031" x="1758" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0032" x="2051" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0033" x="2344" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0034" x="293" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0035" x="2637" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0036" x="879" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0037" x="2930" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0038" x="1465" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0039" x="3223" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0040" x="2051" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0041" x="3516" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0042" x="2637" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0043" x="0" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0044" x="3223" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0045" x="2930" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0046" x="293" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0047" x="293" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0048" x="3516" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0049" x="3516" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0050" x="586" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0051" x="586" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0052" x="2930" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0053" x="2930" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0054" x="1172" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0055" x="1172" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0056" x="2344" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0057" x="2344" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0058" x="0" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0059" x="0" y="678.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0060" x="879" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0061" x="1172" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0062" x="1758" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0063" x="1172" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0064" x="2344" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0065" x="879" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0066" x="2637" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0067" x="1465" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0068" x="2930" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0069" x="1758" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0070" x="3223" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0071" x="0" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0072" x="3516" y="1013.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0073" x="2051" y="1348.5" width="293" height="335"/>
+	<SubTexture name="Gf Peppa Crying copia0074" x="0" y="1348.5" width="293" height="335"/>
+</TextureAtlas>

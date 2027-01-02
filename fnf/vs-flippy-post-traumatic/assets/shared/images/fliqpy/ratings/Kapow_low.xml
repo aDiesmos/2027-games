@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Kapow.png">
+	<SubTexture name="sick0000" x="0" y="0" width="162.5" height="76"/>
+	<SubTexture name="good0000" x="162.5" y="0" width="133.5" height="53"/>
+	<SubTexture name="bad0000" x="296" y="0" width="92" height="56.5"/>
+	<SubTexture name="shit0000" x="388" y="0" width="108" height="81"/>
+</TextureAtlas>

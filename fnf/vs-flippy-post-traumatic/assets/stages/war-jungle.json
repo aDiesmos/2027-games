@@ -1,0 +1,39 @@
+{
+	"directory": "kapow",
+	"defaultZoom": 0.3,
+	"isPixelStage": false,
+	"boyfriend": [
+		1000,
+		-10
+	],
+	"girlfriend": [
+		400,
+		-170
+	],
+	"opponent": [
+		-180,
+		1
+	],
+	"hide_girlfriend": false,
+	"camera_boyfriend": [
+		0,
+		0
+	],
+	"camera_opponent": [
+		0,
+		0
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"camera_speed": 1,
+	"fq_camP1": [
+		-1034,
+		-2622
+	],
+	"fq_camP2": [
+		2438,
+		1199
+	]
+}

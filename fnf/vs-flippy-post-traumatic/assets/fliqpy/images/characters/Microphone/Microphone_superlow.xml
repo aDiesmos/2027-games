@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Cinematic.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Static0000" x="1.75" y="1.75" width="44" height="20.25" frameX="-5" frameY="-260.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0000" x="1.75" y="1.75" width="44" height="20.25" frameX="-5" frameY="-260.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0001" x="47.5" y="1.75" width="40" height="21.25" frameX="-8" frameY="-258.75" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0002" x="89.25" y="1.75" width="49.5" height="15.5" frameX="-87" frameY="-240.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0003" x="89.25" y="1.75" width="49.5" height="15.5" frameX="-179.75" frameY="-229.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0004" x="140.5" y="1.75" width="33.25" height="48.75" frameX="-246.25" frameY="-203" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0005" x="175.5" y="1.75" width="34" height="43.25" frameX="-242.25" frameY="-207.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0006" x="1.75" y="52.25" width="54.75" height="24.25" frameX="-185.5" frameY="-196.5" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0007" x="58.25" y="52.25" width="48.75" height="25" frameX="-114.5" frameY="-169.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0008" x="58.25" y="52.25" width="48.75" height="25" frameX="-47.75" frameY="-142.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0009" x="108.75" y="52.25" width="42.75" height="64" frameX="-2.5" frameY="-99.5" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0010" x="153.25" y="52.25" width="57.25" height="44.75" frameX="0" frameY="-114.25" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0011" x="1.75" y="118" width="47.25" height="28.25" frameX="-40.5" frameY="-97.5" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0012" x="1.75" y="118" width="47.25" height="28.25" frameX="-81.5" frameY="-76.5" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0013" x="50.75" y="118" width="47.25" height="28" frameX="-119.25" frameY="-58" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0014" x="99.75" y="118" width="47" height="28.25" frameX="-161.25" frameY="-37.75" frameWidth="279.5" frameHeight="280.5"/>
+	<SubTexture name="Cinematic0015" x="148.5" y="118" width="1.25" height="0.5" frameX="-110.5" frameY="0" frameWidth="279.5" frameHeight="280.5"/>
+</TextureAtlas>

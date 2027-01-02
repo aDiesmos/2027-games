@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gf bf intro.png">
+	<!-- Created with Adobe Animate version 24.0.11.4 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle0000" x="0.5" y="0.5" width="336.5" height="265.5" frameX="-1.5" frameY="0" frameWidth="338" frameHeight="266"/>
+	<SubTexture name="Idle0001" x="337.5" y="0.5" width="338" height="266"/>
+	<SubTexture name="Idle0002" x="676" y="0.5" width="337" height="263" frameX="-1" frameY="0" frameWidth="338" frameHeight="266"/>
+	<SubTexture name="Idle0003" x="0.5" y="267" width="338" height="261.5" frameX="0" frameY="-1.5" frameWidth="338" frameHeight="266"/>
+</TextureAtlas>

@@ -1,0 +1,20 @@
+<TextureAtlas imagePath="Gameover_Lamp.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="BF dies0000" x="0.5" y="0.5" width="465" height="487.5" frameX="-214.5" frameY="109.5" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0001" x="466" y="0.5" width="781" height="638" frameX="-254" frameY="39.5" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0002" x="466" y="0.5" width="781" height="638" frameX="-254" frameY="39.5" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0003" x="1247.5" y="0.5" width="736.5" height="691" frameX="-135.5" frameY="47.5" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0004" x="0.5" y="692" width="566.5" height="575" frameX="-181.5" frameY="31.5" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0005" x="567.5" y="692" width="445" height="467" frameX="-229.5" frameY="28" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0006" x="1013" y="692" width="443.5" height="466.5" frameX="-203" frameY="25" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0007" x="1457" y="692" width="445" height="461.5" frameX="-215" frameY="25" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0008" x="0.5" y="1267.5" width="445" height="460.5" frameX="-225" frameY="25" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0009" x="446" y="1267.5" width="445" height="460.5" frameX="-227.5" frameY="25" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0010" x="891.5" y="1267.5" width="473" height="499" frameX="-215.5" frameY="36.5" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0011" x="1365" y="1267.5" width="483" height="476.5" frameX="-210.5" frameY="-211.5" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0012" x="1848.5" y="1267.5" width="163" height="618.5" frameX="-317" frameY="-128" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0013" x="2012" y="1267.5" width="0.5" height="0.5" frameX="-317" frameY="-128" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0014" x="2012" y="1267.5" width="0.5" height="0.5" frameX="-317" frameY="-128" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0015" x="2012" y="1267.5" width="0.5" height="0.5" frameX="-317" frameY="-128" frameWidth="899.5" frameHeight="856"/>
+	<SubTexture name="BF dies0016" x="2012" y="1267.5" width="0.5" height="0.5" frameX="-317" frameY="-128" frameWidth="899.5" frameHeight="856"/>
+</TextureAtlas>

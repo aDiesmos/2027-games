@@ -1,0 +1,9 @@
+{
+	"bpm": 102,
+	"sprites": [
+		{"role": "background"},
+		{"role": "girlfriend", "position": [512, 40], "visible": false, "onBeat": {"play": ["danceRight", "danceLeft"]}},
+		{"role": "logo", "screenCenter": "xy", "onBeat": {"play": "bump"}},
+		{"role": "pressEnter", "position": [0, 576], "screenCenter": "x", "scale": 0.72}
+	]
+}

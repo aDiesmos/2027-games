@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="BULLET_2_NOTE_assets.png">
+	<SubTexture name="blue0000" x="0.5" y="0.5" width="72.5" height="80.5" frameX="0" frameY="0" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="purple0000" x="73.5" y="0.5" width="80.5" height="72.5" frameX="0" frameY="0" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="red0000" x="154.5" y="0.5" width="80.5" height="72.5" frameX="0" frameY="0" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="green0000" x="0.5" y="81.5" width="73" height="80.5" frameX="0" frameY="0" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Circle0000" x="0.5" y="81.5" width="73" height="80.5" frameX="0" frameY="0" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Bar0000" x="0.5" y="81.5" width="73" height="80.5" frameX="0" frameY="0" frameWidth="77" frameHeight="78.5"/>
+</TextureAtlas>

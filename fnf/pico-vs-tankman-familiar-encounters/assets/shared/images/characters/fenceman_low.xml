@@ -1,0 +1,70 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="fenceman.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="tankman down note0000" x="12" y="12" width="259" height="615" frameX="-1" frameY="-0.5" frameWidth="260" frameHeight="615.5"/>
+	<SubTexture name="tankman down note0001" x="12" y="12" width="259" height="615" frameX="-1" frameY="-0.5" frameWidth="260" frameHeight="615.5"/>
+	<SubTexture name="tankman down note0002" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman down note0003" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman down note0004" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman down note0005" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman down note0006" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman down note0007" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman down note0008" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman down note0009" x="275" y="12" width="260" height="615.5"/>
+	<SubTexture name="tankman idle dnace0000" x="539" y="12" width="283.5" height="659" frameX="-6.5" frameY="-8.5" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0001" x="539" y="12" width="283.5" height="659" frameX="-6.5" frameY="-8.5" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0002" x="826.5" y="12" width="283.5" height="663.5" frameX="-5.5" frameY="-4" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0003" x="826.5" y="12" width="283.5" height="663.5" frameX="-5.5" frameY="-4" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0004" x="1114" y="12" width="283" height="665" frameX="-4" frameY="-2.5" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0005" x="1114" y="12" width="283" height="665" frameX="-4" frameY="-2.5" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0006" x="1401" y="12" width="285.5" height="667.5" frameX="-1" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0007" x="1401" y="12" width="285.5" height="667.5" frameX="-1" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0008" x="1690.5" y="12" width="286.5" height="667.5" frameX="0" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0009" x="1690.5" y="12" width="286.5" height="667.5" frameX="0" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0010" x="1690.5" y="12" width="286.5" height="667.5" frameX="0" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0011" x="1981" y="12" width="286.5" height="667.5" frameX="0" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0012" x="1981" y="12" width="286.5" height="667.5" frameX="0" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0013" x="1981" y="12" width="286.5" height="667.5" frameX="0" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman idle dnace0014" x="1981" y="12" width="286.5" height="667.5" frameX="0" frameY="0" frameWidth="290" frameHeight="667.5"/>
+	<SubTexture name="tankman left note0000" x="2271.5" y="12" width="305.5" height="668" frameX="-0.5" frameY="0" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0001" x="2271.5" y="12" width="305.5" height="668" frameX="-0.5" frameY="0" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0002" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0003" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0004" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0005" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0006" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0007" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0008" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman left note0009" x="2581" y="12" width="310.5" height="667.5" frameX="0" frameY="-0.5" frameWidth="310.5" frameHeight="668"/>
+	<SubTexture name="tankman right note0000" x="2895.5" y="12" width="287" height="660.5" frameX="0" frameY="-0.5" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0001" x="2895.5" y="12" width="287" height="660.5" frameX="0" frameY="-0.5" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0002" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0003" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0004" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0005" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0006" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0007" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0008" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman right note0009" x="3186.5" y="12" width="276" height="661" frameX="-1" frameY="0" frameWidth="287" frameHeight="661"/>
+	<SubTexture name="tankman ugh0000" x="3466.5" y="12" width="306.5" height="664" frameX="0" frameY="-1" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman ugh0001" x="3466.5" y="12" width="306.5" height="664" frameX="0" frameY="-1" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman ugh0002" x="12" y="684" width="309" height="665"/>
+	<SubTexture name="tankman ugh0003" x="12" y="684" width="309" height="665"/>
+	<SubTexture name="tankman ugh0004" x="325" y="684" width="308.5" height="665" frameX="0" frameY="0" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman ugh0005" x="325" y="684" width="308.5" height="665" frameX="0" frameY="0" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman ugh0006" x="637.5" y="684" width="308.5" height="665" frameX="0" frameY="0" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman ugh0007" x="950" y="684" width="308.5" height="665" frameX="0" frameY="0" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman ugh0008" x="1262.5" y="684" width="308.5" height="665" frameX="0" frameY="0" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman ugh0009" x="1262.5" y="684" width="308.5" height="665" frameX="0" frameY="0" frameWidth="309" frameHeight="665"/>
+	<SubTexture name="tankman up note0000" x="1575" y="684" width="271.5" height="684.5" frameX="-0.5" frameY="0" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0001" x="1575" y="684" width="271.5" height="684.5" frameX="-0.5" frameY="0" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0002" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0003" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0004" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0005" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0006" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0007" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0008" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+	<SubTexture name="tankman up note0009" x="1850.5" y="684" width="276" height="682" frameX="0" frameY="-2.5" frameWidth="276" frameHeight="684.5"/>
+</TextureAtlas>

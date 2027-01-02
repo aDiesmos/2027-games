@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="HEALTH_NOTE_assets.png">
+	<SubTexture name="blue0000" x="0.25" y="0.25" width="51.5" height="50.5" frameX="5.5" frameY="6" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="purple0000" x="52" y="0.25" width="50.75" height="51.5" frameX="5.5" frameY="5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Middle0000" x="103" y="0.25" width="51.5" height="51.25" frameX="6.25" frameY="6.5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="red0000" x="154.75" y="0.25" width="50.75" height="51.25" frameX="5.75" frameY="6.25" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="green0000" x="0.25" y="52" width="51.5" height="50.75" frameX="7.25" frameY="5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Circle0000" x="0.25" y="52" width="51.5" height="50.75" frameX="7.25" frameY="5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Bar0000" x="0.25" y="52" width="51.5" height="50.75" frameX="7.25" frameY="5" frameWidth="38.5" frameHeight="39.25"/>
+</TextureAtlas>

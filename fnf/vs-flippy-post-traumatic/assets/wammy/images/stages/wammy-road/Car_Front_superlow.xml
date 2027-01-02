@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cart.png">
+	<!-- Created with Adobe Animate version 24.0.11.4 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="IDLE0000" x="0.25" y="0.25" width="500.5" height="399.25" frameX="0" frameY="-0.75" frameWidth="500.5" frameHeight="400"/>
+	<SubTexture name="IDLE0001" x="501" y="0.25" width="500.5" height="398.25" frameX="0" frameY="-0.75" frameWidth="500.5" frameHeight="400"/>
+	<SubTexture name="IDLE0002" x="0.25" y="399.75" width="500.5" height="398.75" frameX="0" frameY="0" frameWidth="500.5" frameHeight="400"/>
+	<SubTexture name="IDLE0003" x="501" y="399.75" width="500.5" height="399" frameX="0" frameY="0" frameWidth="500.5" frameHeight="400"/>
+</TextureAtlas>

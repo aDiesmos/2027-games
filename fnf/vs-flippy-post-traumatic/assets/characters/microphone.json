@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "Static",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "cinematic",
+			"name": "Cinematic",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Microphone/Microphone",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "bf",
+	"position": [
+		-973.437,
+		-386.195
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		198,
+		255
+	],
+	"fq_camera": [
+		212.121,
+		553.03
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

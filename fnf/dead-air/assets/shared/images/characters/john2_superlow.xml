@@ -1,0 +1,30 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="john2.png" width="2003" height="354.75">
+	<SubTexture name="john2 Idle0000" x="696" y="0" width="220.25" height="165.75" rotated="true" frameX="-133.75" frameY="-41.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0001" x="654.25" y="165.75" width="211.75" height="169.75" rotated="true" frameX="-129" frameY="-50" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0002" x="654.25" y="165.75" width="211.75" height="169.75" rotated="true" frameX="-129" frameY="-50" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0003" x="1570.25" y="0" width="217.75" height="166.75" rotated="true" frameX="-132" frameY="-44" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0004" x="1570.25" y="0" width="217.75" height="166.75" rotated="true" frameX="-132" frameY="-44" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0005" x="438" y="165" width="216.25" height="168" rotated="true" frameX="-130.5" frameY="-45.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0006" x="916.25" y="0" width="218.75" height="166" rotated="true" frameX="-133" frameY="-43" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0007" x="916.25" y="0" width="218.75" height="166" rotated="true" frameX="-133" frameY="-43" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0008" x="1351.25" y="0" width="219" height="166.5" rotated="true" frameX="-132.5" frameY="-42.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0009" x="219.25" y="158" width="218.75" height="167.5" rotated="true" frameX="-132.25" frameY="-43" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0010" x="0" y="155.75" width="219.25" height="167.25" rotated="true" frameX="-133" frameY="-42.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Idle0011" x="696" y="0" width="220.25" height="165.75" rotated="true" frameX="-133.75" frameY="-41.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Left0000" x="1070" y="166.25" width="186" height="180.25" frameX="-108.75" frameY="-81.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Left0001" x="1070" y="166.25" width="186" height="180.25" frameX="-108.75" frameY="-81.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Left0002" x="1256" y="166.5" width="189.25" height="188.25" rotated="true" frameX="-111.75" frameY="-72.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Down0000" x="866" y="166" width="204" height="170" rotated="true" frameX="-110.5" frameY="-57.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Down0001" x="866" y="166" width="204" height="170" rotated="true" frameX="-110.5" frameY="-57.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Down0002" x="1788" y="0" width="215" height="167.25" rotated="true" frameX="-114.75" frameY="-46.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Up0000" x="1135" y="0" width="216.25" height="166.25" rotated="true" frameX="-134" frameY="-45.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Up0001" x="1135" y="0" width="216.25" height="166.25" rotated="true" frameX="-134" frameY="-45.5" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Up0002" x="0" y="0" width="226" height="155.75" rotated="true" frameX="-135.25" frameY="-35.75" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Right0000" x="462.25" y="0" width="233.75" height="165" rotated="true" frameX="-204.5" frameY="-28" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Right0001" x="462.25" y="0" width="233.75" height="165" rotated="true" frameX="-204.5" frameY="-28" frameWidth="480" frameHeight="270"/>
+	<SubTexture name="john2 Right0002" x="226" y="0" width="236.25" height="158" rotated="true" frameX="-202.75" frameY="-25.5" frameWidth="480" frameHeight="270"/>
+</TextureAtlas>

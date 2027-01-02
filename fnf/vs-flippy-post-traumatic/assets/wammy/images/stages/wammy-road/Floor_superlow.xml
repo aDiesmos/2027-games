@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="suelo.png">
+	<!-- Created with Adobe Animate version 24.0.11.4 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="IDLE0000" x="0.25" y="0.25" width="1046.75" height="176" frameX="0" frameY="-1.75" frameWidth="1046.75" frameHeight="177.75"/>
+	<SubTexture name="IDLE0001" x="0.25" y="176.5" width="1046.75" height="177.75"/>
+	<SubTexture name="IDLE0002" x="0.25" y="354.5" width="1046.75" height="176" frameX="0" frameY="-1.75" frameWidth="1046.75" frameHeight="177.75"/>
+	<SubTexture name="IDLE0003" x="0.25" y="530.75" width="1046.75" height="176" frameX="0" frameY="-1.75" frameWidth="1046.75" frameHeight="177.75"/>
+</TextureAtlas>

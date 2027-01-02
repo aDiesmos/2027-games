@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Burned.png">
+	<SubTexture name="sick0000" x="0" y="0" width="199.5" height="86"/>
+	<SubTexture name="good0000" x="199.5" y="0" width="147" height="86"/>
+	<SubTexture name="bad0000" x="346.5" y="0" width="140.5" height="90"/>
+	<SubTexture name="shit0000" x="487" y="0" width="128.5" height="85.5"/>
+</TextureAtlas>

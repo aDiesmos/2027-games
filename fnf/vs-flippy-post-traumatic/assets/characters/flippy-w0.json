@@ -1,0 +1,396 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "FLIPPY IDLE BODY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "FLIPPY DOWN BODY SING NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWNmiss-IDLE",
+			"name": "FLIPPY DOWN BODY IDLE MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWNmiss",
+			"name": "FLIPPY DOWN BODY SING MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN-IDLE",
+			"name": "FLIPPY DOWN BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN-IDLE-singLEFT",
+			"name": "FLIPPY DOWN BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN-IDLE-singDOWN",
+			"name": "FLIPPY DOWN BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN-IDLE-singUP",
+			"name": "FLIPPY DOWN BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN-IDLE-singRIGHT",
+			"name": "FLIPPY DOWN BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "FLIPPY LEFT BODY SING NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFTmiss",
+			"name": "FLIPPY LEFT BODY SING MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFTmiss-IDLE",
+			"name": "FLIPPY LEFT BODY IDLE MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT-IDLE",
+			"name": "FLIPPY LEFT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT-IDLE-singLEFT",
+			"name": "FLIPPY LEFT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT-IDLE-singDOWN",
+			"name": "FLIPPY LEFT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT-IDLE-singUP",
+			"name": "FLIPPY LEFT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT-IDLE-singRIGHT",
+			"name": "FLIPPY LEFT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "FLIPPY RIGHT BODY SING NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHTmiss",
+			"name": "FLIPPY RIGHT BODY SING MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHTmiss-IDLE",
+			"name": "FLIPPY RIGHT BODY IDLE MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT-IDLE",
+			"name": "FLIPPY RIGHT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT-IDLE-singLEFT",
+			"name": "FLIPPY RIGHT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT-IDLE-singDOWN",
+			"name": "FLIPPY RIGHT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT-IDLE-singUP",
+			"name": "FLIPPY RIGHT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT-IDLE-singRIGHT",
+			"name": "FLIPPY RIGHT BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "FLIPPY UP BODY SING NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUPmiss",
+			"name": "FLIPPY UP BODY SING MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUPmiss-IDLE",
+			"name": "FLIPPY UP BODY IDLE MISS",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP-IDLE",
+			"name": "FLIPPY UP BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP-IDLE-singLEFT",
+			"name": "FLIPPY UP BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP-IDLE-singDOWN",
+			"name": "FLIPPY UP BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP-IDLE-singUP",
+			"name": "FLIPPY UP BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP-IDLE-singRIGHT",
+			"name": "FLIPPY UP BODY IDLE NORMAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Fliqpy/wammy/Happy_Body_0",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "flippy",
+	"position": [
+		-272,
+		-76
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": true,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		198,
+		255
+	],
+	"fq_camera": [
+		192.121,
+		415.03
+	],
+	"fq_onRight": true,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "wammy",
+	"fq_flip": false
+}

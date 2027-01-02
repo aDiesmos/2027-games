@@ -1,0 +1,30 @@
+<TextureAtlas imagePath="FakeAlert.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="Appear0000" x="0" y="0" width="357.5" height="95" frameX="21.5" frameY="-177.5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0001" x="357.5" y="0" width="262.5" height="140.5" frameX="-9.5" frameY="-131.5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0002" x="620" y="0" width="276" height="173" frameX="-68" frameY="-92.5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0003" x="896" y="0" width="262.5" height="229.5" frameX="-59" frameY="-27.5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0004" x="1158.5" y="0" width="260.5" height="234" frameX="-56.5" frameY="-22" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0005" x="1419" y="0" width="260" height="234" frameX="-56" frameY="-19" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0006" x="1679" y="0" width="260" height="235" frameX="-56" frameY="-16.5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0007" x="0" y="235" width="260" height="234" frameX="-56" frameY="-15" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0008" x="260" y="235" width="260" height="234" frameX="-56" frameY="-13" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0009" x="520" y="235" width="260" height="235.5" frameX="-56" frameY="-10.5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0010" x="520" y="235" width="260" height="235.5" frameX="-56.5" frameY="-9" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0011" x="520" y="235" width="260" height="235.5" frameX="-56.5" frameY="-7" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0012" x="780" y="235" width="259" height="235.5" frameX="-56.5" frameY="-5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0013" x="1039" y="235" width="259" height="235" frameX="-56.5" frameY="-3" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0014" x="1298" y="235" width="259" height="235.5" frameX="-56.5" frameY="-1" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0015" x="520" y="235" width="260" height="235.5" frameX="-56.5" frameY="1" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0016" x="520" y="235" width="260" height="235.5" frameX="-57" frameY="3" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0017" x="520" y="235" width="260" height="235.5" frameX="-57" frameY="5" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0018" x="1557" y="235" width="258" height="236" frameX="-57" frameY="7" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0019" x="0" y="471" width="258" height="236.5" frameX="-57" frameY="9" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0020" x="258" y="471" width="258" height="236.5" frameX="-57" frameY="11" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0021" x="520" y="235" width="260" height="235.5" frameX="-57" frameY="13" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0022" x="520" y="235" width="260" height="235.5" frameX="-57.5" frameY="15" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0023" x="520" y="235" width="260" height="235.5" frameX="-57.5" frameY="17" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0024" x="520" y="235" width="260" height="235.5" frameX="-57.5" frameY="19" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0025" x="520" y="235" width="260" height="235.5" frameX="-57.5" frameY="21" frameWidth="365.5" frameHeight="296"/>
+	<SubTexture name="Appear0026" x="520" y="235" width="260" height="235.5" frameX="-57.5" frameY="23.5" frameWidth="365.5" frameHeight="296"/>
+</TextureAtlas>

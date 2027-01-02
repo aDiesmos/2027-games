@@ -1,0 +1,7 @@
+<TextureAtlas imagePath="Sniffles.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="Idle0000" x="1.75" y="1.75" width="101.5" height="86.5" frameX="0" frameY="-10" frameWidth="102.25" frameHeight="86.5"/>
+	<SubTexture name="Idle0001" x="1.75" y="1.75" width="101.5" height="86.5" frameX="0" frameY="-10" frameWidth="102.25" frameHeight="86.5"/>
+	<SubTexture name="Idle0002" x="105" y="1.75" width="98.75" height="86.5" frameX="-3.5" frameY="-10" frameWidth="102.25" frameHeight="86.5"/>
+	<SubTexture name="Idle0003" x="105" y="1.75" width="98.75" height="86.5" frameX="-3.5" frameY="-10" frameWidth="102.25" frameHeight="86.5"/>
+</TextureAtlas>

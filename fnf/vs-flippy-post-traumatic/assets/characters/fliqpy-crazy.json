@@ -1,0 +1,239 @@
+{
+	"animations": [
+		{
+			"anim": "scream",
+			"name": "Fliqpy Scream",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "Fliqpy Idle",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "Fliqpy Down",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "Fliqpy Left",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "Fliqpy Right",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "Fliqpy Up",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle-loop",
+			"name": "Fliqpy Idle",
+			"fps": 26,
+			"loop": true,
+			"indices": [
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "intro-static",
+			"name": "s2_Static Intro",
+			"fps": 26,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "intro",
+			"name": "s2_Intro",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "outro-static",
+			"name": "s3_FLIQPY OUTRO IDLE",
+			"fps": 26,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "outro-kick",
+			"name": "s3_FLIQPY OUTRO KICK",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "outro-eye",
+			"name": "s3_FLIQPY OUTRO EYE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle-angry",
+			"name": "s4_Fliqpy Idle",
+			"fps": 26,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP-angry",
+			"name": "s4_Fliqpy Up",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN-angry",
+			"name": "s4_Fliqpy Down",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT-angry",
+			"name": "s4_Fliqpy Left",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT-angry",
+			"name": "s4_Fliqpy Right",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "scream-angry",
+			"name": "s4_Fliqpy Scream",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Fliqpy/default/Crazy_0,characters/Fliqpy/default/Crazy_Intro,characters/Fliqpy/default/Crazy_Outro,characters/Fliqpy/default/Crazy_1",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "fliqpy_crazy",
+	"position": [
+		15.163,
+		299.665
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		209.65,
+		537.222
+	],
+	"fq_onRight": true,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

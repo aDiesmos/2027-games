@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"anim": "cinematic",
+			"name": "Cinematic",
+			"fps": 22,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "cinematic2",
+			"name": "s2_Cinematic",
+			"fps": 22,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Mime/Default_0,characters/Mime/Default_1",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "default",
+	"position": [
+		-2205.544,
+		-154.831
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		92,
+		196,
+		255
+	],
+	"fq_camera": [
+		234.833,
+		442.167
+	],
+	"fq_onRight": true,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

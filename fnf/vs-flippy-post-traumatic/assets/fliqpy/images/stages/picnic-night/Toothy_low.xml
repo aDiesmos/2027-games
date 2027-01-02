@@ -1,0 +1,21 @@
+<TextureAtlas imagePath="Toothy.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="TOOTHY SCREAM0000" x="3.5" y="3.5" width="263.5" height="193" frameX="0" frameY="0" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0001" x="3.5" y="3.5" width="263.5" height="193" frameX="0" frameY="0" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0002" x="270.5" y="3.5" width="263.5" height="191" frameX="0" frameY="-2" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0003" x="270.5" y="3.5" width="263.5" height="191" frameX="0" frameY="-2" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0004" x="537.5" y="3.5" width="263.5" height="193" frameX="0" frameY="0" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0005" x="537.5" y="3.5" width="263.5" height="193" frameX="0" frameY="0" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0006" x="3.5" y="200" width="263.5" height="191" frameX="0" frameY="-2" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0007" x="3.5" y="200" width="263.5" height="191" frameX="0" frameY="-2" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0008" x="270.5" y="200" width="263.5" height="193" frameX="0" frameY="0" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0009" x="270.5" y="200" width="263.5" height="193" frameX="0" frameY="0" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0010" x="537.5" y="200" width="263.5" height="191" frameX="0" frameY="-2" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0011" x="537.5" y="200" width="263.5" height="191" frameX="0" frameY="-2" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0012" x="3.5" y="396.5" width="263.5" height="192" frameX="0" frameY="-1" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY SCREAM0013" x="270.5" y="396.5" width="263.5" height="192" frameX="0" frameY="-1" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY IDLE0000" x="537.5" y="396.5" width="263.5" height="193.5" frameX="-0.5" frameY="0.5" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY IDLE0001" x="537.5" y="396.5" width="263.5" height="193.5" frameX="-0.5" frameY="0.5" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY IDLE0002" x="3.5" y="593.5" width="263.5" height="193.5" frameX="-0.5" frameY="0.5" frameWidth="263.5" frameHeight="193"/>
+	<SubTexture name="TOOTHY IDLE0003" x="3.5" y="593.5" width="263.5" height="193.5" frameX="-0.5" frameY="0.5" frameWidth="263.5" frameHeight="193"/>
+</TextureAtlas>

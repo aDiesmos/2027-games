@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Grenade.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle0000" x="10" y="10" width="108" height="122.5" frameX="-4.5" frameY="-17" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0001" x="128" y="10" width="108" height="122.5" frameX="-4.5" frameY="-17" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0002" x="246" y="10" width="106.5" height="127" frameX="-6.5" frameY="-14" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0003" x="362.5" y="10" width="106.5" height="127" frameX="-6.5" frameY="-14" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0004" x="479" y="10" width="102.5" height="139.5" frameX="-8.5" frameY="-3" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0005" x="591.5" y="10" width="102.5" height="139.5" frameX="-8.5" frameY="-3" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0006" x="704" y="10" width="112" height="141" frameX="0" frameY="0" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0007" x="826" y="10" width="112" height="141" frameX="0" frameY="0" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0008" x="10" y="161" width="107.5" height="134" frameX="-4" frameY="-9.5" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0009" x="127.5" y="161" width="107.5" height="134" frameX="-4" frameY="-9.5" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0010" x="245" y="161" width="111" height="118" frameX="-2" frameY="-23" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0011" x="366" y="161" width="111" height="118" frameX="-2" frameY="-23" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0012" x="487" y="161" width="111.5" height="119" frameX="-2" frameY="-20" frameWidth="113.5" frameHeight="143.5"/>
+	<SubTexture name="Idle0013" x="608.5" y="161" width="111.5" height="119" frameX="-2" frameY="-20" frameWidth="113.5" frameHeight="143.5"/>
+</TextureAtlas>

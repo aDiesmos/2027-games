@@ -1,0 +1,99 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "FLIPPY KAPOW IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "scared",
+			"name": "FLIPPY KAPOW SCARED",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "FLIPPY KAPOW RIGHT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "FLIPPY KAPOW DOWN",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "FLIPPY KAPOW LEFT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "FLIPPY KAPOW UP",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Fliqpy/soldier/Default",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "fliqpy_kapow",
+	"position": [
+		5,
+		190
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		171.111,
+		482.778
+	],
+	"fq_onRight": true,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "kapow",
+	"fq_flip": false
+}

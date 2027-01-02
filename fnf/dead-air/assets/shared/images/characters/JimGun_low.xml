@@ -1,0 +1,122 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="JimGun.png" width="2648.5" height="2740">
+	<SubTexture name="JimGun Idle0000" x="1334" y="835.5" width="141" height="416.5" rotated="true" frameX="-123.5" frameY="-239" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0001" x="1334" y="835.5" width="141" height="416.5" rotated="true" frameX="-123.5" frameY="-239" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0002" x="419" y="1230" width="418.5" height="140.5" frameX="-121.5" frameY="-239.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0003" x="419" y="1230" width="418.5" height="140.5" frameX="-121.5" frameY="-239.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0004" x="0" y="1373.5" width="416.5" height="141" frameX="-123.5" frameY="-239" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0005" x="0" y="1373.5" width="416.5" height="141" frameX="-123.5" frameY="-239" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0006" x="1192" y="420.5" width="142" height="419.5" rotated="true" frameX="-120.5" frameY="-238" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0007" x="1192" y="420.5" width="142" height="419.5" rotated="true" frameX="-120.5" frameY="-238" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0008" x="1192" y="0" width="142.5" height="420.5" rotated="true" frameX="-119.5" frameY="-237.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0009" x="1192" y="0" width="142.5" height="420.5" rotated="true" frameX="-119.5" frameY="-237.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0010" x="0" y="1230" width="419" height="143.5" frameX="-121" frameY="-236.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0011" x="0" y="1230" width="419" height="143.5" frameX="-121" frameY="-236.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0012" x="1334.5" y="0" width="142.5" height="418" rotated="true" frameX="-122" frameY="-237.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0013" x="1334.5" y="0" width="142.5" height="418" rotated="true" frameX="-122" frameY="-237.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0014" x="1334.5" y="418" width="142" height="417.5" rotated="true" frameX="-122.5" frameY="-238" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0015" x="1334.5" y="418" width="142" height="417.5" rotated="true" frameX="-122.5" frameY="-238" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Idle0016" x="1334" y="835.5" width="141" height="416.5" rotated="true" frameX="-123.5" frameY="-239" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0000" x="0" y="0" width="451.5" height="165" frameX="-88.5" frameY="-215" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0001" x="0" y="0" width="451.5" height="165" frameX="-88.5" frameY="-215" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0002" x="0" y="312.5" width="438.5" height="145.5" frameX="-94" frameY="-234.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0003" x="0" y="312.5" width="438.5" height="145.5" frameX="-94" frameY="-234.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0004" x="0" y="165" width="442.5" height="147.5" frameX="-97.5" frameY="-232.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0005" x="0" y="165" width="442.5" height="147.5" frameX="-97.5" frameY="-232.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0006" x="599.5" y="0" width="146" height="437" rotated="true" frameX="-97.5" frameY="-234" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0007" x="451.5" y="0" width="148" height="438.5" rotated="true" frameX="-100.5" frameY="-232" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0008" x="0" y="458" width="438" height="147" frameX="-100.5" frameY="-233" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Left0009" x="0" y="605" width="435" height="146" frameX="-99" frameY="-234" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0000" x="2331.5" y="1465.5" width="78.5" height="315" rotated="true" frameX="-225" frameY="-301.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0001" x="2331.5" y="1465.5" width="78.5" height="315" rotated="true" frameX="-225" frameY="-301.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0002" x="2325" y="2136" width="82" height="311.5" rotated="true" frameX="-228.5" frameY="-298" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0003" x="2325" y="2136" width="82" height="311.5" rotated="true" frameX="-228.5" frameY="-298" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0004" x="2324.5" y="1820" width="89.5" height="316" rotated="true" frameX="-224" frameY="-290.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0005" x="1581.5" y="2392.5" width="308" height="107" frameX="-232" frameY="-273" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0006" x="1581.5" y="2392.5" width="308" height="107" frameX="-232" frameY="-273" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0007" x="1917.5" y="2200.5" width="116" height="324" rotated="true" frameX="-216" frameY="-264" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0008" x="866" y="429" width="120" height="336" rotated="true" frameX="-204" frameY="-260" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0009" x="866" y="429" width="120" height="336" rotated="true" frameX="-204" frameY="-260" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Down0010" x="1581.5" y="2273" width="335.5" height="119.5" frameX="-204.5" frameY="-260.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0000" x="0" y="974" width="425.5" height="256" frameX="-114.5" frameY="-124" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0001" x="0" y="974" width="425.5" height="256" frameX="-114.5" frameY="-124" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0002" x="438" y="458" width="428" height="248" frameX="-112" frameY="-132" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0003" x="438" y="458" width="428" height="248" frameX="-112" frameY="-132" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0004" x="745.5" y="0" width="242" height="429" rotated="true" frameX="-111" frameY="-138" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0005" x="0" y="751" width="427" height="223" frameX="-113" frameY="-157" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0006" x="0" y="751" width="427" height="223" frameX="-113" frameY="-157" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0007" x="427" y="751" width="426" height="217.5" frameX="-114" frameY="-162.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0008" x="987.5" y="0" width="204.5" height="424" rotated="true" frameX="-116" frameY="-175.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0009" x="987.5" y="0" width="204.5" height="424" rotated="true" frameX="-116" frameY="-175.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0010" x="425.5" y="974" width="424.5" height="200" frameX="-115.5" frameY="-180" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Up0011" x="987.5" y="424" width="200" height="423.5" rotated="true" frameX="-116.5" frameY="-180" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0000" x="0" y="1514.5" width="411.5" height="296.5" frameX="-128.5" frameY="-83.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0001" x="0" y="1514.5" width="411.5" height="296.5" frameX="-128.5" frameY="-83.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0002" x="1477" y="0" width="282.5" height="414.5" rotated="true" frameX="-125.5" frameY="-97.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0003" x="1477" y="0" width="282.5" height="414.5" rotated="true" frameX="-125.5" frameY="-97.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0004" x="853" y="847.5" width="420.5" height="281" frameX="-119.5" frameY="-99" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0005" x="850" y="1128.5" width="419" height="230.5" frameX="-108.5" frameY="-149.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0006" x="850" y="1128.5" width="419" height="230.5" frameX="-108.5" frameY="-149.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0007" x="1269" y="1252" width="412.5" height="214" frameX="-105" frameY="-166" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0008" x="1475" y="835.5" width="166" height="387" rotated="true" frameX="-97.5" frameY="-214" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0009" x="1475" y="835.5" width="166" height="387" rotated="true" frameX="-97.5" frameY="-214" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0010" x="2174" y="1465.5" width="157.5" height="354.5" rotated="true" frameX="-126" frameY="-222.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0011" x="1581.5" y="2123" width="336" height="150" frameX="-138.5" frameY="-230" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0012" x="1098" y="2142" width="151" height="345" rotated="true" frameX="-130.5" frameY="-229" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0013" x="2174" y="2173" width="151" height="349.5" rotated="true" frameX="-128" frameY="-229" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0014" x="2174" y="2173" width="151" height="349.5" rotated="true" frameX="-128" frameY="-229" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0015" x="2174" y="1820" width="150.5" height="353" rotated="true" frameX="-126.5" frameY="-229.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun Right0016" x="1334" y="835.5" width="141" height="416.5" rotated="true" frameX="-123.5" frameY="-239" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0000" x="1249" y="2479" width="264.5" height="143.5" frameX="-275.5" frameY="-236.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0001" x="269.5" y="2526" width="266" height="151.5" frameX="-269" frameY="-228.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0002" x="957.5" y="2487" width="261.5" height="164.5" frameX="-263" frameY="-215.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0003" x="667.5" y="2491.5" width="260" height="181.5" frameX="-258.5" frameY="-198.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0004" x="1513.5" y="2525.5" width="263.5" height="199.5" frameX="-255" frameY="-180.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0005" x="0" y="2526" width="269.5" height="214" frameX="-255" frameY="-166" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0006" x="2407" y="2249" width="224" height="276.5" rotated="true" frameX="-256" frameY="-156" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0007" x="2414" y="846.5" width="231.5" height="281" rotated="true" frameX="-255.5" frameY="-148.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0008" x="2414" y="283" width="233.5" height="282" rotated="true" frameX="-255.5" frameY="-146.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0009" x="2414" y="1127.5" width="232.5" height="280.5" rotated="true" frameX="-255.5" frameY="-147.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0010" x="2414" y="1408" width="232" height="280.5" rotated="true" frameX="-254.5" frameY="-148" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0011" x="2414" y="1969" width="232" height="280" rotated="true" frameX="-253.5" frameY="-148" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0012" x="2414" y="1688.5" width="232" height="280.5" rotated="true" frameX="-252.5" frameY="-148" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0013" x="2414" y="565" width="233.5" height="281.5" rotated="true" frameX="-251" frameY="-146.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0014" x="2414" y="0" width="234.5" height="283" rotated="true" frameX="-249.5" frameY="-145.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0015" x="667.5" y="2246.5" width="290" height="245" frameX="-241" frameY="-135" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0016" x="352" y="2246.5" width="315.5" height="277.5" frameX="-217" frameY="-102.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0017" x="1249" y="2142" width="332.5" height="337" rotated="true" frameX="-201.5" frameY="-47.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0018" x="837.5" y="1359" width="380" height="347.5" rotated="true" frameX="-192.5" frameY="0" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0019" x="419" y="1370.5" width="380" height="350.5" rotated="true" frameX="-189.5" frameY="0" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0020" x="0" y="2246.5" width="352" height="279.5" frameX="-188" frameY="-100.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0021" x="1681.5" y="1107.5" width="210.5" height="357.5" rotated="true" frameX="-182.5" frameY="-169.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0022" x="2173.5" y="1102.5" width="214" height="363" rotated="true" frameX="-176.5" frameY="-166" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0023" x="799" y="1706.5" width="367" height="219" frameX="-172" frameY="-161" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0024" x="1759.5" y="369.5" width="219.5" height="369" rotated="true" frameX="-169" frameY="-160.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0025" x="1217.5" y="1466" width="370" height="221" frameX="-168" frameY="-159" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0026" x="1476.5" y="418" width="222" height="370.5" rotated="true" frameX="-168" frameY="-158" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0027" x="1759.5" y="0" width="221.5" height="369.5" rotated="true" frameX="-169" frameY="-158.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0028" x="1587.5" y="1466" width="369" height="220.5" frameX="-170" frameY="-159.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0029" x="1587.5" y="1686.5" width="368.5" height="220" frameX="-170.5" frameY="-160" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0030" x="1217.5" y="1687" width="368.5" height="219.5" frameX="-170" frameY="-160.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0031" x="1698.5" y="738.5" width="219" height="369" rotated="true" frameX="-169.5" frameY="-161" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0032" x="0" y="1811" width="369" height="218.5" frameX="-169" frameY="-161.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0033" x="369" y="1811" width="368.5" height="217.5" frameX="-169" frameY="-162.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0034" x="1981" y="0" width="217" height="366.5" rotated="true" frameX="-172" frameY="-163" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0035" x="2197" y="731.5" width="216.5" height="364.5" rotated="true" frameX="-174.5" frameY="-163.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0036" x="1956.5" y="1102.5" width="217" height="366" rotated="true" frameX="-169.5" frameY="-163" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0037" x="2197" y="366.5" width="216.5" height="365" rotated="true" frameX="-171.5" frameY="-163.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0038" x="1956.5" y="1468.5" width="217.5" height="366" rotated="true" frameX="-168" frameY="-162.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0039" x="1979" y="369.5" width="218" height="366.5" rotated="true" frameX="-168" frameY="-162" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0040" x="0" y="2029.5" width="366" height="217" frameX="-168" frameY="-163" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0041" x="1979" y="736" width="216.5" height="366.5" rotated="true" frameX="-167.5" frameY="-163.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0042" x="1464" y="1906.5" width="365.5" height="216.5" frameX="-169" frameY="-163.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0043" x="366" y="2029.5" width="366" height="217" frameX="-168.5" frameY="-163" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0044" x="732" y="2028.5" width="366" height="218" frameX="-170" frameY="-162" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0045" x="2198" y="0" width="216" height="365.5" rotated="true" frameX="-168" frameY="-164" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0046" x="1956" y="1834.5" width="218" height="366" rotated="true" frameX="-169.5" frameY="-162" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0047" x="1098" y="1925.5" width="366" height="216.5" frameX="-169" frameY="-163.5" frameWidth="540" frameHeight="380"/>
+	<SubTexture name="JimGun GunShot0048" x="2033.5" y="2200.5" width="139.5" height="311" rotated="true" frameX="-198" frameY="-240.5" frameWidth="540" frameHeight="380"/>
+</TextureAtlas>

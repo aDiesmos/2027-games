@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"anim": "deathLoop",
+			"name": "BF Dead Loop",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				19,
+				-4
+			]
+		},
+		{
+			"anim": "deathConfirm",
+			"name": "BF Dead confirm",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				19,
+				-4
+			]
+		},
+		{
+			"anim": "firstDeath",
+			"name": "BF dies",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				19,
+				-4
+			]
+		}
+	],
+	"image": "characters/Boyfriend/soldier/Death",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "bf",
+	"position": [
+		-135,
+		345
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": true,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		95,
+		565
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "bfSoldierDeath",
+	"fq_lib": "kapow",
+	"fq_flip": false
+}

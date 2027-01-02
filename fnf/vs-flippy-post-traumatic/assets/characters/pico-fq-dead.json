@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"anim": "deathLoop",
+			"name": "PICO RETRY IDLE",
+			"fps": 26,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				-179,
+				-32
+			]
+		},
+		{
+			"anim": "deathConfirm",
+			"name": "PICO RETRY CONFIRM",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-179,
+				-32
+			]
+		},
+		{
+			"anim": "firstDeath",
+			"name": "PICO RETRY ENTRY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				-179,
+				-32
+			]
+		}
+	],
+	"image": "characters/Pico/default/Death",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "bf",
+	"position": [
+		0,
+		340
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": true,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		198,
+		255
+	],
+	"fq_camera": [
+		419.264,
+		577.316
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "picoDeath",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

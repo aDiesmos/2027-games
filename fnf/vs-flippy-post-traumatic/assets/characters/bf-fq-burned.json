@@ -1,0 +1,176 @@
+{
+	"animations": [
+		{
+			"anim": "singDOWN",
+			"name": "BF NOTE DOWN",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWNmiss",
+			"name": "MISS BF NOTE DOWN",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "BF NOTE LEFT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFTmiss",
+			"name": "MISS BF NOTE LEFT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "BF NOTE RIGHT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHTmiss",
+			"name": "MISS BF NOTE RIGHT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "BF NOTE UP",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUPmiss",
+			"name": "MISS BF NOTE UP",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "BF IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "hey",
+			"name": "BF HEY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "yeah",
+			"name": "BF YEAH",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "reaction",
+			"name": "BF REACTION",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "scared",
+			"name": "BF SCARED",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Boyfriend/burned/Default",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "bf",
+	"position": [
+		-2,
+		330
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": true,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		198,
+		255
+	],
+	"fq_camera": [
+		192.708,
+		554.167
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

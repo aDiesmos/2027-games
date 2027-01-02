@@ -1,0 +1,37 @@
+<TextureAtlas imagePath="Boyfriend_Soldier_Mechanics.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0000" x="0.5" y="0.5" width="235" height="215.5" frameX="40.5" frameY="-1.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0001" x="236" y="0.5" width="264" height="222" frameX="69.5" frameY="5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0002" x="500.5" y="0.5" width="297.5" height="204.5" frameX="78" frameY="-11" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0003" x="798.5" y="0.5" width="296" height="204.5" frameX="76.5" frameY="-11" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0004" x="1095" y="0.5" width="289.5" height="203" frameX="75" frameY="-12.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0005" x="1385" y="0.5" width="287" height="203" frameX="72.5" frameY="-12.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0006" x="1672.5" y="0.5" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0007" x="0.5" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0008" x="241" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0009" x="481.5" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0010" x="722" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0011" x="481.5" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0012" x="722" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0013" x="481.5" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0014" x="722" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0015" x="481.5" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0016" x="722" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0017" x="481.5" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER HIT0018" x="722" y="223" width="240" height="205" frameX="29.5" frameY="-10.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0000" x="962.5" y="223" width="221" height="237" frameX="22" frameY="18.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0001" x="1184" y="223" width="221" height="237" frameX="22" frameY="18.5" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0002" x="1405.5" y="223" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0003" x="1629.5" y="223" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0004" x="0.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0005" x="224.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0006" x="448.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0007" x="672.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0008" x="896.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0009" x="1120.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0010" x="672.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0011" x="896.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0012" x="1120.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0013" x="672.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+	<SubTexture name="s2_BOYFRIEND SOLDIER DODGE0014" x="896.5" y="460.5" width="223.5" height="230" frameX="22.5" frameY="12" frameWidth="223.5" frameHeight="237"/>
+</TextureAtlas>

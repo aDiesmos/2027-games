@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="fondo cart.png">
+	<!-- Created with Adobe Animate version 24.0.11.4 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="IDLE0000" x="0.25" y="0.25" width="380" height="186.5" frameX="0" frameY="-0.5" frameWidth="380" frameHeight="187"/>
+	<SubTexture name="IDLE0001" x="0.25" y="0.25" width="380" height="186.5" frameX="0" frameY="-0.5" frameWidth="380" frameHeight="187"/>
+	<SubTexture name="IDLE0002" x="0.25" y="187" width="380" height="186.5" frameX="0" frameY="0" frameWidth="380" frameHeight="187"/>
+	<SubTexture name="IDLE0003" x="0.25" y="187" width="380" height="186.5" frameX="0" frameY="0" frameWidth="380" frameHeight="187"/>
+</TextureAtlas>

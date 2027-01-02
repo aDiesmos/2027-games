@@ -1,0 +1,97 @@
+<TextureAtlas imagePath="SignFliqpyOpponent.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="IDLE0000" x="1.25" y="1.25" width="46.25" height="45" frameX="0" frameY="0" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="IDLE0001" x="1.25" y="1.25" width="46.25" height="45" frameX="0" frameY="0" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="IDLE0002" x="48.75" y="1.25" width="46" height="43.5" frameX="-0.25" frameY="-0.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="IDLE0003" x="48.75" y="1.25" width="46" height="43.5" frameX="-0.25" frameY="-0.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="IDLE0004" x="96" y="1.25" width="46" height="43.5" frameX="-0.25" frameY="-0.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="IDLE0005" x="96" y="1.25" width="46" height="43.5" frameX="-0.25" frameY="-0.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0000" x="143.25" y="1.25" width="51.5" height="52.75" frameX="2" frameY="6.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0001" x="196" y="1.25" width="51.5" height="52.75" frameX="2" frameY="6.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0002" x="248.75" y="1.25" width="54.25" height="51.5" frameX="4" frameY="5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0003" x="248.75" y="1.25" width="54.25" height="51.5" frameX="4" frameY="5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0004" x="304.25" y="1.25" width="54.75" height="51.25" frameX="4" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0005" x="304.25" y="1.25" width="54.75" height="51.25" frameX="4" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0006" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0007" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0008" x="415" y="1.25" width="53.75" height="51.25" frameX="3" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0009" x="415" y="1.25" width="53.75" height="51.25" frameX="3" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0010" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0011" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0012" x="415" y="1.25" width="53.75" height="51.25" frameX="3" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0013" x="415" y="1.25" width="53.75" height="51.25" frameX="3" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0014" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0015" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0016" x="415" y="1.25" width="53.75" height="51.25" frameX="3" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0017" x="415" y="1.25" width="53.75" height="51.25" frameX="3" frameY="4.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0018" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT MISS0019" x="360.25" y="1.25" width="53.5" height="51" frameX="2.75" frameY="4.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0000" x="1.25" y="55.25" width="65.25" height="57.5" frameX="1.25" frameY="10.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0001" x="67.75" y="55.25" width="65.25" height="57.25" frameX="1.25" frameY="10.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0002" x="134.25" y="55.25" width="69" height="55.75" frameX="3.75" frameY="9.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0003" x="134.25" y="55.25" width="69" height="55.75" frameX="3.75" frameY="9.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0004" x="204.5" y="55.25" width="69.5" height="55.5" frameX="3.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0005" x="204.5" y="55.25" width="69.5" height="55.5" frameX="3.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0006" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0007" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0008" x="343" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0009" x="343" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0010" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0011" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0012" x="343" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0013" x="343" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0014" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0015" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0016" x="343" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0017" x="343" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0018" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT NORMAL0019" x="275.25" y="55.25" width="66.5" height="55.5" frameX="0.75" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT GRAVE0000" x="410.75" y="55.25" width="60.75" height="57.5" frameX="-1.25" frameY="5.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT GRAVE0001" x="410.75" y="55.25" width="60.75" height="57.5" frameX="-1.25" frameY="5.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT GRAVE0002" x="1.25" y="114" width="60.5" height="57" frameX="-1.5" frameY="5.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="LEFT GRAVE0003" x="1.25" y="114" width="60.5" height="57" frameX="-1.5" frameY="5.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0000" x="63" y="114" width="65.5" height="57.5" frameX="21" frameY="10" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0001" x="129.75" y="114" width="65.5" height="57.25" frameX="21" frameY="10" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0002" x="196.5" y="114" width="69" height="55.75" frameX="22" frameY="8.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0003" x="196.5" y="114" width="69" height="55.75" frameX="22" frameY="8.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0004" x="266.75" y="114" width="69.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0005" x="266.75" y="114" width="69.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0006" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0007" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0008" x="405.25" y="114" width="66.75" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0009" x="405.25" y="114" width="66.75" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0010" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0011" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0012" x="405.25" y="114" width="66.75" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0013" x="405.25" y="114" width="66.75" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0014" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0015" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0016" x="405.25" y="114" width="66.75" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0017" x="405.25" y="114" width="66.75" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0018" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT NORMAL0019" x="337.5" y="114" width="66.5" height="55.5" frameX="22.75" frameY="8.25" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0000" x="1.25" y="172.75" width="51.5" height="53" frameX="6.75" frameY="5.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0001" x="54" y="172.75" width="51.5" height="53" frameX="6.75" frameY="5.5" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0002" x="106.75" y="172.75" width="54.5" height="51.25" frameX="7.5" frameY="4" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0003" x="106.75" y="172.75" width="54.5" height="51.25" frameX="7.5" frameY="4" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0004" x="162.5" y="172.75" width="54.75" height="51" frameX="8" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0005" x="162.5" y="172.75" width="54.75" height="51" frameX="8" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0006" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0007" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0008" x="273.25" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0009" x="273.25" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0010" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0011" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0012" x="273.25" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0013" x="273.25" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0014" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0015" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0016" x="273.25" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0017" x="273.25" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0018" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT MISS0019" x="218.5" y="172.75" width="53.5" height="51" frameX="7.75" frameY="3.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT GRAVE0000" x="328" y="172.75" width="60.75" height="57.5" frameX="11.5" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT GRAVE0001" x="328" y="172.75" width="60.75" height="57.5" frameX="11.5" frameY="9" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT GRAVE0002" x="390" y="172.75" width="60.5" height="57" frameX="11.5" frameY="8.75" frameWidth="46.25" frameHeight="45"/>
+	<SubTexture name="RIGHT GRAVE0003" x="390" y="172.75" width="60.5" height="57" frameX="11.5" frameY="8.75" frameWidth="46.25" frameHeight="45"/>
+</TextureAtlas>

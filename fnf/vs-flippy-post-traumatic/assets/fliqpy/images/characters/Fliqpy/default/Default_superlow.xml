@@ -1,0 +1,159 @@
+<TextureAtlas imagePath="Default.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="FLIQPY ANGRY0000" x="1" y="1" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0001" x="113" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0002" x="224.75" y="1" width="111" height="120.25" frameX="0.5" frameY="-2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0003" x="224.75" y="1" width="111" height="120.25" frameX="0.5" frameY="-2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0004" x="338" y="1" width="109.5" height="122.75" frameX="0.75" frameY="0.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0005" x="449.75" y="1" width="109" height="122.75" frameX="0.25" frameY="0.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0006" x="561" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0007" x="561" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0008" x="672.75" y="1" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0009" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0010" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0011" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0012" x="672.75" y="1" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0013" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0014" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0015" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0016" x="672.75" y="1" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0017" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0018" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0019" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0020" x="896.5" y="1" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0021" x="1008.5" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0022" x="1120.25" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0023" x="1120.25" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0024" x="672.75" y="1" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ANGRY0025" x="784.75" y="1" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0000" x="1232" y="1" width="108.25" height="120.25" frameX="-3" frameY="-2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0001" x="1232" y="1" width="108.25" height="120.25" frameX="-3" frameY="-2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0002" x="1342.5" y="1" width="111.5" height="121.75" frameX="-1" frameY="-0.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0003" x="1456.25" y="1" width="111" height="121.75" frameX="-1.5" frameY="-0.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0004" x="1569.5" y="1" width="110" height="122.25" frameX="0.5" frameY="-0.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0005" x="1681.75" y="1" width="109.5" height="122.25" frameX="0" frameY="-0.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0006" x="1793.5" y="1" width="109.75" height="122.5" frameX="0.5" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0007" x="1905.5" y="1" width="109.25" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0008" x="1" y="126" width="109.75" height="122.5" frameX="0.5" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0009" x="113" y="126" width="109.5" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0010" x="224.75" y="126" width="109.75" height="122.5" frameX="0.5" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0011" x="336.75" y="126" width="109.25" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0012" x="448.25" y="126" width="109.25" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0013" x="448.25" y="126" width="109.25" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT IDLE0014" x="559.75" y="126" width="109.75" height="122.5" frameX="0.5" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0000" x="671.75" y="126" width="108.25" height="120.25" frameX="-3.25" frameY="-2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0001" x="671.75" y="126" width="108.25" height="120.25" frameX="-3.25" frameY="-2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0002" x="782.25" y="126" width="111.5" height="121.75" frameX="-1.25" frameY="-0.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0003" x="896" y="126" width="111" height="121.75" frameX="-1.75" frameY="-0.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0004" x="1009.25" y="126" width="110" height="122.25" frameX="0.25" frameY="-0.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0005" x="1121.5" y="126" width="109.5" height="122.25" frameX="-0.25" frameY="-0.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0006" x="1233.25" y="126" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0007" x="1345.25" y="126" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0008" x="1457" y="126" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0009" x="1569" y="126" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0010" x="1680.75" y="126" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0011" x="1792.75" y="126" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0012" x="1904.5" y="126" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0013" x="1904.5" y="126" width="109.5" height="122.5" frameX="0" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY IDLE0014" x="1" y="250.75" width="109.75" height="122.5" frameX="0.25" frameY="0" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0000" x="113" y="250.75" width="97" height="114.5" frameX="-10" frameY="-8" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0001" x="113" y="250.75" width="97" height="114.5" frameX="-10" frameY="-8" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0002" x="212.25" y="250.75" width="99.5" height="118.75" frameX="-9.5" frameY="-3.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0003" x="212.25" y="250.75" width="99.5" height="118.75" frameX="-9.5" frameY="-3.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0004" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0005" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0006" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0007" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0008" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0009" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0010" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT DOWN0011" x="314" y="250.75" width="99.25" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0000" x="415.5" y="250.75" width="96.75" height="114.75" frameX="-10" frameY="-7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0001" x="415.5" y="250.75" width="96.75" height="114.75" frameX="-10" frameY="-7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0002" x="514.5" y="250.75" width="99.75" height="118.75" frameX="-9.25" frameY="-3.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0003" x="514.5" y="250.75" width="99.75" height="118.75" frameX="-9.25" frameY="-3.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0004" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0005" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0006" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0007" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0008" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0009" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0010" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY DOWN0011" x="616.5" y="250.75" width="99.25" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0000" x="718" y="250.75" width="98.5" height="128.75" frameX="4" frameY="6.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0001" x="718" y="250.75" width="98.5" height="128.75" frameX="4" frameY="6.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0002" x="818.75" y="250.75" width="89" height="125.25" frameX="-5.5" frameY="2.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0003" x="818.75" y="250.75" width="89" height="125.25" frameX="-5.5" frameY="2.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0004" x="910" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0005" x="910" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0006" x="999.75" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0007" x="999.75" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0008" x="999.75" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0009" x="999.75" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0010" x="999.75" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0011" x="999.75" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT LEFT0012" x="999.75" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0000" x="1089.5" y="250.75" width="98.5" height="128.75" frameX="4" frameY="6.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0001" x="1089.5" y="250.75" width="98.5" height="128.75" frameX="4" frameY="6.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0002" x="1190.25" y="250.75" width="89" height="125.25" frameX="-5.5" frameY="2.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0003" x="1190.25" y="250.75" width="89" height="125.25" frameX="-5.5" frameY="2.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0004" x="1281.5" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0005" x="1281.5" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0006" x="1371.25" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0007" x="1371.25" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0008" x="1371.25" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0009" x="1371.25" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0010" x="1371.25" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0011" x="1371.25" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY LEFT0012" x="1371.25" y="250.75" width="87.5" height="124.75" frameX="-7" frameY="2.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0000" x="1461" y="250.75" width="111" height="117.25" frameX="-10" frameY="-5.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0001" x="1461" y="250.75" width="111" height="117.25" frameX="-10" frameY="-5.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0002" x="1574.25" y="250.75" width="110.5" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0003" x="1574.25" y="250.75" width="110.5" height="119.25" frameX="-10" frameY="-3.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0004" x="1687" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0005" x="1687" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0006" x="1799.75" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0007" x="1912.5" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0008" x="1912.5" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0009" x="1912.5" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0010" x="1912.5" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0011" x="1912.5" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0012" x="1912.5" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT RIGHT0013" x="1912.5" y="250.75" width="110.5" height="119.5" frameX="-9.75" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0000" x="1" y="381.75" width="111" height="117.25" frameX="-10" frameY="-5.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0001" x="1" y="381.75" width="111" height="117.25" frameX="-10" frameY="-5.25" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0002" x="114.25" y="381.75" width="110.5" height="119.5" frameX="-10" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0003" x="114.25" y="381.75" width="110.5" height="119.5" frameX="-10" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0004" x="227" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0005" x="227" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0006" x="340" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0007" x="453" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0008" x="453" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0009" x="453" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0010" x="453" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0011" x="453" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0012" x="453" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY RIGHT0013" x="453" y="381.75" width="110.75" height="119.5" frameX="-9.5" frameY="-3" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0000" x="566" y="381.75" width="85.5" height="132.25" frameX="-9" frameY="9.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0001" x="566" y="381.75" width="85.5" height="132.25" frameX="-9" frameY="9.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0002" x="653.75" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0003" x="653.75" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0004" x="740.5" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0005" x="740.5" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0006" x="740.5" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0007" x="740.5" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0008" x="740.5" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0009" x="740.5" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY ALT UP0010" x="740.5" y="381.75" width="84.5" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0000" x="827.25" y="381.75" width="85.25" height="132.5" frameX="-9" frameY="10" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0001" x="827.25" y="381.75" width="85.25" height="132.5" frameX="-9" frameY="10" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0002" x="914.75" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0003" x="914.75" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0004" x="1001.25" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0005" x="1001.25" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0006" x="1001.25" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0007" x="1001.25" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0008" x="1001.25" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0009" x="1001.25" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+	<SubTexture name="FLIQPY UP0010" x="1001.25" y="381.75" width="84.25" height="130.25" frameX="-10" frameY="7.75" frameWidth="111.25" frameHeight="122.75"/>
+</TextureAtlas>

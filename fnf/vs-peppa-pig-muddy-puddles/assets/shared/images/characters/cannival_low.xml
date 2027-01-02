@@ -1,0 +1,445 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="cannival.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Cannival0000" x="0" y="0" width="234" height="277" frameX="0" frameY="-8" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0001" x="234" y="0" width="225" height="276" frameX="-4.5" frameY="-9" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0002" x="459" y="0" width="221" height="276" frameX="-8.5" frameY="-9" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0003" x="680" y="0" width="221" height="278" frameX="-8.5" frameY="-7" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0004" x="901" y="0" width="221" height="280" frameX="-8.5" frameY="-5" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0005" x="1122" y="0" width="223.5" height="279.5" frameX="-8.5" frameY="-5.5" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0006" x="1345.5" y="0" width="224" height="280.5" frameX="-8.5" frameY="-4.5" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0007" x="1569.5" y="0" width="224.5" height="281.5" frameX="-8.5" frameY="-3.5" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0008" x="1794" y="0" width="223.5" height="284.5" frameX="-8.5" frameY="-0.5" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0009" x="2017.5" y="0" width="222.5" height="284.5" frameX="-9.5" frameY="-0.5" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0010" x="2240" y="0" width="220.5" height="285" frameX="-11" frameY="0" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0011" x="2460.5" y="0" width="220" height="285" frameX="-11.5" frameY="0" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0012" x="2460.5" y="0" width="220" height="285" frameX="-11.5" frameY="0" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0013" x="2460.5" y="0" width="220" height="285" frameX="-11.5" frameY="0" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival0014" x="2460.5" y="0" width="220" height="285" frameX="-11.5" frameY="0" frameWidth="234" frameHeight="285"/>
+	<SubTexture name="Cannival death 10000" x="2680.5" y="0" width="225.5" height="293" frameX="-48.5" frameY="0" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10001" x="2906" y="0" width="224.5" height="293" frameX="-49.5" frameY="0" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10002" x="3130.5" y="0" width="223" height="293" frameX="-51" frameY="0" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10003" x="3353.5" y="0" width="222.5" height="293" frameX="-51.5" frameY="0" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10004" x="3353.5" y="0" width="222.5" height="293" frameX="-51.5" frameY="0" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10005" x="3576" y="0" width="222" height="284" frameX="-48.5" frameY="-10.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10006" x="3798" y="0" width="217" height="278.5" frameX="-49.5" frameY="-16" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10007" x="0" y="293" width="212.5" height="271" frameX="-48.5" frameY="-22" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10008" x="212.5" y="293" width="232.5" height="266" frameX="-26" frameY="-27" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10009" x="445" y="293" width="237.5" height="249" frameX="-13" frameY="-41" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10010" x="682.5" y="293" width="292.5" height="249.5" frameX="-1" frameY="-42.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10011" x="975" y="293" width="294.5" height="254.5" frameX="0" frameY="-38.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10012" x="1269.5" y="293" width="260.5" height="262.5" frameX="-14.5" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10013" x="1530" y="293" width="222.5" height="264" frameX="-30.5" frameY="-30" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10014" x="1752.5" y="293" width="195" height="264" frameX="-45.5" frameY="-30" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10015" x="1947.5" y="293" width="195" height="262.5" frameX="-45.5" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10016" x="2142.5" y="293" width="193" height="260" frameX="-45.5" frameY="-34" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10017" x="2335.5" y="293" width="195" height="261.5" frameX="-45.5" frameY="-32.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10018" x="1752.5" y="293" width="195" height="264" frameX="-45.5" frameY="-30" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10019" x="2530.5" y="293" width="193.5" height="262.5" frameX="-45.5" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10020" x="2724" y="293" width="195" height="260" frameX="-45.5" frameY="-34" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10021" x="2335.5" y="293" width="195" height="261.5" frameX="-45.5" frameY="-32.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10022" x="1752.5" y="293" width="195" height="264" frameX="-45.5" frameY="-30" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10023" x="2335.5" y="293" width="195" height="261.5" frameX="-45.5" frameY="-32.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10024" x="2724" y="293" width="195" height="260" frameX="-45.5" frameY="-34" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10025" x="1947.5" y="293" width="195" height="262.5" frameX="-45.5" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10026" x="1752.5" y="293" width="195" height="264" frameX="-45.5" frameY="-30" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10027" x="2335.5" y="293" width="195" height="261.5" frameX="-45.5" frameY="-32.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10028" x="2724" y="293" width="195" height="260" frameX="-45.5" frameY="-34" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10029" x="2919" y="293" width="195" height="262.5" frameX="-45.5" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10030" x="2919" y="293" width="195" height="262.5" frameX="-45.5" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10031" x="3114" y="293" width="193.5" height="262.5" frameX="-47" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10032" x="3307.5" y="293" width="192.5" height="262.5" frameX="-48" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10033" x="3500" y="293" width="191.5" height="262.5" frameX="-49" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10034" x="3500" y="293" width="191.5" height="262.5" frameX="-49" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10035" x="3500" y="293" width="191.5" height="262.5" frameX="-49" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10036" x="3500" y="293" width="191.5" height="262.5" frameX="-49" frameY="-31.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10037" x="3691.5" y="293" width="195" height="253" frameX="-45.5" frameY="-41" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10038" x="3886.5" y="293" width="193.5" height="253" frameX="-47" frameY="-41" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10039" x="0" y="564" width="210" height="220.5" frameX="-35.5" frameY="-73.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10040" x="210" y="564" width="172.5" height="259" frameX="-45.5" frameY="-35" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10041" x="382.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10042" x="555" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10043" x="382.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10044" x="555" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10045" x="555" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10046" x="555" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10047" x="727.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10048" x="900" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10049" x="1072.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10050" x="1245" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10051" x="1417.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10052" x="1590" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10053" x="1762.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10054" x="1935" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10055" x="1935" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10056" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10057" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10058" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10059" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10060" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10061" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10062" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10063" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10064" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10065" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10066" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10067" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10068" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10069" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10070" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10071" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10072" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10073" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10074" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10075" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10076" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10077" x="2107.5" y="564" width="172.5" height="277" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10078" x="2280" y="564" width="172.5" height="279" frameX="-45.5" frameY="-17" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10079" x="2452.5" y="564" width="173.5" height="270" frameX="-45.5" frameY="-26" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10080" x="2626" y="564" width="172.5" height="268" frameX="-45.5" frameY="-28" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10081" x="2798.5" y="564" width="172.5" height="266" frameX="-45.5" frameY="-30" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10082" x="2971" y="564" width="172.5" height="264" frameX="-45.5" frameY="-32" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10083" x="3143.5" y="564" width="172.5" height="259.5" frameX="-45.5" frameY="-36.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10084" x="3316" y="564" width="172.5" height="255" frameX="-45.5" frameY="-41" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10085" x="3488.5" y="564" width="172.5" height="250.5" frameX="-45.5" frameY="-45.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10086" x="3661" y="564" width="172.5" height="247.5" frameX="-45.5" frameY="-48" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10087" x="3833.5" y="564" width="176.5" height="244.5" frameX="-45.5" frameY="-50" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10088" x="0" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10089" x="176.5" y="843" width="176.5" height="240.5" frameX="-45.5" frameY="-54" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10090" x="353" y="843" width="176.5" height="239" frameX="-45.5" frameY="-55.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10091" x="529.5" y="843" width="176.5" height="237" frameX="-45.5" frameY="-57.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10092" x="706" y="843" width="176.5" height="237" frameX="-45.5" frameY="-57.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10093" x="882.5" y="843" width="176.5" height="237" frameX="-45.5" frameY="-57.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10094" x="1059" y="843" width="176.5" height="241" frameX="-45.5" frameY="-53.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10095" x="1235.5" y="843" width="176.5" height="244.5" frameX="-45.5" frameY="-50" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10096" x="1235.5" y="843" width="176.5" height="244.5" frameX="-45.5" frameY="-50" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10097" x="1235.5" y="843" width="176.5" height="244.5" frameX="-45.5" frameY="-50" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10098" x="1412" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10099" x="1588.5" y="843" width="176.5" height="239" frameX="-45.5" frameY="-55.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10100" x="1765" y="843" width="176.5" height="238" frameX="-45.5" frameY="-56.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10101" x="529.5" y="843" width="176.5" height="237" frameX="-45.5" frameY="-57.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10102" x="1941.5" y="843" width="176.5" height="239.5" frameX="-45.5" frameY="-55" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10103" x="0" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10104" x="0" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10105" x="0" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10106" x="2118" y="843" width="176.5" height="239.5" frameX="-45.5" frameY="-55" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10107" x="529.5" y="843" width="176.5" height="237" frameX="-45.5" frameY="-57.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10108" x="2294.5" y="843" width="176.5" height="238" frameX="-45.5" frameY="-56.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10109" x="1588.5" y="843" width="176.5" height="239" frameX="-45.5" frameY="-55.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10110" x="2471" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10111" x="1235.5" y="843" width="176.5" height="244.5" frameX="-45.5" frameY="-50" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10112" x="1235.5" y="843" width="176.5" height="244.5" frameX="-45.5" frameY="-50" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10113" x="1235.5" y="843" width="176.5" height="244.5" frameX="-45.5" frameY="-50" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10114" x="1412" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10115" x="1588.5" y="843" width="176.5" height="239" frameX="-45.5" frameY="-55.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10116" x="1765" y="843" width="176.5" height="238" frameX="-45.5" frameY="-56.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10117" x="2647.5" y="843" width="176.5" height="237" frameX="-45.5" frameY="-57.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10118" x="2647.5" y="843" width="176.5" height="237" frameX="-45.5" frameY="-57.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10119" x="2824" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10120" x="2824" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10121" x="3000.5" y="843" width="176.5" height="242" frameX="-45.5" frameY="-52.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10122" x="3177" y="843" width="176.5" height="213" frameX="-45.5" frameY="-81.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10123" x="3353.5" y="843" width="176.5" height="213" frameX="-45.5" frameY="-81.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10124" x="3530" y="843" width="176.5" height="201" frameX="-45.5" frameY="-93.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10125" x="3706.5" y="843" width="176.5" height="181.5" frameX="-45.5" frameY="-113" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10126" x="3883" y="843" width="176.5" height="203" frameX="-45.5" frameY="-91.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10127" x="3883" y="843" width="176.5" height="203" frameX="-45.5" frameY="-91.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10128" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10129" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10130" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10131" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10132" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10133" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10134" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10135" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10136" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10137" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10138" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10139" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10140" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10141" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10142" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10143" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10144" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10145" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10146" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10147" x="0" y="1087.5" width="176.5" height="225" frameX="-45.5" frameY="-69.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10148" x="176.5" y="1087.5" width="176.5" height="220.5" frameX="-45.5" frameY="-74" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10149" x="353" y="1087.5" width="180" height="215.5" frameX="-42" frameY="-79" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10150" x="533" y="1087.5" width="176.5" height="196.5" frameX="-45.5" frameY="-99.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10151" x="709.5" y="1087.5" width="179.5" height="180" frameX="-43" frameY="-120" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10152" x="889" y="1087.5" width="179.5" height="161" frameX="-42.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10153" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10154" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10155" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10156" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10157" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10158" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10159" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10160" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10161" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10162" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10163" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10164" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10165" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10166" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10167" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10168" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10169" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10170" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10171" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10172" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10173" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10174" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10175" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10176" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10177" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10178" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10179" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10180" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10181" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10182" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10183" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10184" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10185" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10186" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10187" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10188" x="1245" y="1087.5" width="180.5" height="161" frameX="-43.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10189" x="1425.5" y="1087.5" width="180.5" height="161" frameX="-43.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10190" x="1606" y="1087.5" width="185" height="161" frameX="-41.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10191" x="1791" y="1087.5" width="185" height="161" frameX="-41.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10192" x="1976" y="1087.5" width="179" height="161" frameX="-44.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10193" x="2155" y="1087.5" width="179" height="161" frameX="-44.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10194" x="2334" y="1087.5" width="173.5" height="161" frameX="-47" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10195" x="2507.5" y="1087.5" width="173.5" height="161" frameX="-47" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10196" x="2681" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10197" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10198" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10199" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10200" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10201" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10202" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10203" x="1068.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10204" x="2857.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10205" x="2857.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10206" x="2857.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10207" x="3034" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10208" x="3034" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10209" x="3034" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10210" x="3210.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10211" x="3210.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10212" x="3210.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10213" x="3387" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10214" x="3387" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10215" x="3387" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10216" x="3563.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10217" x="3563.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10218" x="3563.5" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10219" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10220" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10221" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10222" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10223" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10224" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10225" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10226" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10227" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10228" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10229" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10230" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10231" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10232" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10233" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10234" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10235" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10236" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10237" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10238" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10239" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10240" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10241" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10242" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10243" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10244" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10245" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10246" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10247" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10248" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10249" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10250" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10251" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10252" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10253" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10254" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10255" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10256" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10257" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10258" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10259" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10260" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10261" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10262" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10263" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10264" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10265" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10266" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10267" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10268" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10269" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10270" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10271" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10272" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10273" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10274" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10275" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10276" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10277" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10278" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10279" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10280" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10281" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10282" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10283" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10284" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10285" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10286" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10287" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10288" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10289" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10290" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10291" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10292" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10293" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10294" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10295" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10296" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10297" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10298" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10299" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10300" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10301" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10302" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10303" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10304" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10305" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10306" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10307" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10308" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10309" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10310" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10311" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10312" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10313" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10314" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10315" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10316" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10317" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10318" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10319" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10320" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10321" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10322" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10323" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10324" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10325" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10326" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10327" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10328" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10329" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10330" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10331" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10332" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10333" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10334" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10335" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10336" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10337" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10338" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival death 10339" x="3740" y="1087.5" width="176.5" height="161" frameX="-45.5" frameY="-154.5" frameWidth="294.5" frameHeight="315.5"/>
+	<SubTexture name="Cannival down0000" x="0" y="1312.5" width="245.5" height="258" frameX="-1" frameY="0" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0001" x="245.5" y="1312.5" width="243.5" height="254.5" frameX="-1.5" frameY="-3.5" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0002" x="489" y="1312.5" width="243.5" height="250" frameX="0" frameY="-7.5" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0003" x="732.5" y="1312.5" width="241.5" height="244.5" frameX="-1" frameY="-13" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0004" x="974" y="1312.5" width="241.5" height="239.5" frameX="0" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0005" x="1215.5" y="1312.5" width="240.5" height="239.5" frameX="-1" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0006" x="1456" y="1312.5" width="239.5" height="239.5" frameX="-2" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0007" x="1695.5" y="1312.5" width="239" height="239.5" frameX="-2.5" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0008" x="1695.5" y="1312.5" width="239" height="239.5" frameX="-2.5" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0009" x="1695.5" y="1312.5" width="239" height="239.5" frameX="-2.5" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0010" x="1695.5" y="1312.5" width="239" height="239.5" frameX="-2.5" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0011" x="1695.5" y="1312.5" width="239" height="239.5" frameX="-2.5" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0012" x="1695.5" y="1312.5" width="239" height="239.5" frameX="-2.5" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0013" x="1695.5" y="1312.5" width="239" height="239.5" frameX="-2.5" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0014" x="974" y="1312.5" width="241.5" height="239.5" frameX="0" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0015" x="1215.5" y="1312.5" width="240.5" height="239.5" frameX="-1" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival down0016" x="1456" y="1312.5" width="239.5" height="239.5" frameX="-2" frameY="-18" frameWidth="246.5" frameHeight="258"/>
+	<SubTexture name="Cannival left0000" x="1934.5" y="1312.5" width="182.5" height="291" frameX="-6.5" frameY="-6" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0001" x="2117" y="1312.5" width="187.5" height="292.5" frameX="-6.5" frameY="-4.5" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0002" x="2304.5" y="1312.5" width="194" height="294" frameX="-5" frameY="-3" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0003" x="2498.5" y="1312.5" width="194" height="295.5" frameX="-7" frameY="-1.5" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0004" x="2692.5" y="1312.5" width="202.5" height="297"/>
+	<SubTexture name="Cannival left0005" x="2895" y="1312.5" width="200.5" height="297" frameX="-2" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0006" x="3095.5" y="1312.5" width="199.5" height="297" frameX="-3" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0007" x="3295" y="1312.5" width="198" height="297" frameX="-4.5" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0008" x="3295" y="1312.5" width="198" height="297" frameX="-4.5" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0009" x="3295" y="1312.5" width="198" height="297" frameX="-4.5" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0010" x="3295" y="1312.5" width="198" height="297" frameX="-4.5" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0011" x="3295" y="1312.5" width="198" height="297" frameX="-4.5" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0012" x="3295" y="1312.5" width="198" height="297" frameX="-4.5" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0013" x="3295" y="1312.5" width="198" height="297" frameX="-4.5" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0014" x="2692.5" y="1312.5" width="202.5" height="297"/>
+	<SubTexture name="Cannival left0015" x="2895" y="1312.5" width="200.5" height="297" frameX="-2" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival left0016" x="3095.5" y="1312.5" width="199.5" height="297" frameX="-3" frameY="0" frameWidth="202.5" frameHeight="297"/>
+	<SubTexture name="Cannival oink0000" x="3493" y="1312.5" width="217.5" height="284"/>
+	<SubTexture name="Cannival oink0001" x="3710.5" y="1312.5" width="216.5" height="282.5" frameX="-1" frameY="-1.5" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0002" x="0" y="1609.5" width="210" height="280.5" frameX="0" frameY="-3.5" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0003" x="210" y="1609.5" width="209" height="278.5" frameX="-1" frameY="-5.5" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0004" x="419" y="1609.5" width="205.5" height="276" frameX="0" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0005" x="624.5" y="1609.5" width="204.5" height="276" frameX="-1" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0006" x="829" y="1609.5" width="203.5" height="276" frameX="-2" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0007" x="1032.5" y="1609.5" width="202.5" height="276" frameX="-3" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0008" x="1032.5" y="1609.5" width="202.5" height="276" frameX="-3" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0009" x="1032.5" y="1609.5" width="202.5" height="276" frameX="-3" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0010" x="1032.5" y="1609.5" width="202.5" height="276" frameX="-3" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0011" x="1032.5" y="1609.5" width="202.5" height="276" frameX="-3" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0012" x="1032.5" y="1609.5" width="202.5" height="276" frameX="-3" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0013" x="1032.5" y="1609.5" width="202.5" height="276" frameX="-3" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0014" x="419" y="1609.5" width="205.5" height="276" frameX="0" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0015" x="624.5" y="1609.5" width="204.5" height="276" frameX="-1" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival oink0016" x="829" y="1609.5" width="203.5" height="276" frameX="-2" frameY="-8" frameWidth="217.5" frameHeight="284"/>
+	<SubTexture name="Cannival right0000" x="1235" y="1609.5" width="221" height="282.5" frameX="-27.5" frameY="0" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0001" x="1456" y="1609.5" width="228.5" height="280.5" frameX="-19" frameY="-2" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0002" x="1684.5" y="1609.5" width="238.5" height="277" frameX="-8.5" frameY="-5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0003" x="1923" y="1609.5" width="244" height="272.5" frameX="-4" frameY="-9.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0004" x="2167" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0005" x="2416" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0006" x="2665" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0007" x="2914" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0008" x="2914" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0009" x="2914" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0010" x="2914" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0011" x="2914" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0012" x="2914" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0013" x="2914" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0014" x="2167" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0015" x="2416" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival right0016" x="2665" y="1609.5" width="249" height="267" frameX="0" frameY="-14.5" frameWidth="249" frameHeight="282.5"/>
+	<SubTexture name="Cannival up0000" x="3163" y="1609.5" width="170" height="281" frameX="0" frameY="-19.5" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0001" x="3333" y="1609.5" width="168.5" height="286.5" frameX="-1.5" frameY="-14" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0002" x="3501.5" y="1609.5" width="170" height="291.5" frameX="0" frameY="-9" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0003" x="3671.5" y="1609.5" width="168.5" height="296" frameX="-1.5" frameY="-4.5" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0004" x="3840" y="1609.5" width="170" height="300.5"/>
+	<SubTexture name="Cannival up0005" x="0" y="1910" width="168.5" height="300.5" frameX="-1.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0006" x="168.5" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0007" x="336" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0008" x="336" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0009" x="336" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0010" x="336" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0011" x="336" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0012" x="336" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0013" x="336" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0014" x="3840" y="1609.5" width="170" height="300.5"/>
+	<SubTexture name="Cannival up0015" x="0" y="1910" width="168.5" height="300.5" frameX="-1.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+	<SubTexture name="Cannival up0016" x="168.5" y="1910" width="167.5" height="300.5" frameX="-2.5" frameY="0" frameWidth="170" frameHeight="300.5"/>
+</TextureAtlas>

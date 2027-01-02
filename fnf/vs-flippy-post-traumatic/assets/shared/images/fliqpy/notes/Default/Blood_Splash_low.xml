@@ -1,0 +1,24 @@
+<TextureAtlas imagePath="Blood_Splash.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="Splash0000" x="0.5" y="0.5" width="106.5" height="122" frameX="11.5" frameY="27" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0001" x="0.5" y="0.5" width="106.5" height="122" frameX="11.5" frameY="27" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0002" x="107.5" y="0.5" width="116" height="133" frameX="16.5" frameY="32.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0003" x="107.5" y="0.5" width="116" height="133" frameX="16.5" frameY="32.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0004" x="224" y="0.5" width="183.5" height="106.5" frameX="54" frameY="25" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0005" x="224" y="0.5" width="183.5" height="106.5" frameX="54" frameY="25" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0006" x="408" y="0.5" width="178" height="131" frameX="48" frameY="31" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0007" x="408" y="0.5" width="178" height="131" frameX="48" frameY="31" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0008" x="586.5" y="0.5" width="212.5" height="156.5" frameX="60.5" frameY="33.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0009" x="586.5" y="0.5" width="212.5" height="156.5" frameX="60.5" frameY="33.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0010" x="0.5" y="157.5" width="226.5" height="184" frameX="70" frameY="36.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0011" x="0.5" y="157.5" width="226.5" height="184" frameX="70" frameY="36.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0012" x="227.5" y="157.5" width="228.5" height="201.5" frameX="70.5" frameY="41" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0013" x="227.5" y="157.5" width="228.5" height="201.5" frameX="70.5" frameY="41" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0014" x="456.5" y="157.5" width="229" height="218" frameX="70.5" frameY="46" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0015" x="686" y="157.5" width="229" height="218" frameX="70.5" frameY="46" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0016" x="0.5" y="376" width="164" height="237.5" frameX="4.5" frameY="57" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0017" x="0.5" y="376" width="164" height="237.5" frameX="4.5" frameY="57" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0018" x="165" y="376" width="76" height="27" frameX="3.5" frameY="72.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0019" x="165" y="376" width="76" height="27" frameX="3.5" frameY="72.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Splash0020" x="241.5" y="376" width="0" height="0" frameX="9" frameY="-5.5" frameWidth="77" frameHeight="78.5"/>
+</TextureAtlas>

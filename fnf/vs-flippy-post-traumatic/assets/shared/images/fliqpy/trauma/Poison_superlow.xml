@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Poison.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle0000" x="5" y="5" width="43.75" height="54.75" frameX="-0.75" frameY="-0.25" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0001" x="5" y="5" width="43.75" height="54.75" frameX="-0.75" frameY="-0.25" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0002" x="53.75" y="5" width="45.5" height="54.5" frameX="-0.25" frameY="-0.75" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0003" x="53.75" y="5" width="45.5" height="54.5" frameX="-0.25" frameY="-0.75" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0004" x="104.25" y="5" width="43.75" height="55.5" frameX="0" frameY="-1.25" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0005" x="104.25" y="5" width="43.75" height="55.5" frameX="0" frameY="-1.25" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0006" x="153" y="5" width="43" height="56.5" frameX="0" frameY="0" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0007" x="153" y="5" width="43" height="56.5" frameX="0" frameY="0" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0008" x="201" y="5" width="45.5" height="57.75" frameX="-0.25" frameY="-1" frameWidth="45.75" frameHeight="58.75"/>
+	<SubTexture name="Idle0009" x="201" y="5" width="45.5" height="57.75" frameX="-0.25" frameY="-1" frameWidth="45.75" frameHeight="58.75"/>
+</TextureAtlas>

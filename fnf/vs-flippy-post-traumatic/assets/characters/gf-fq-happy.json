@@ -1,0 +1,119 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "GIRLFRIEND BURNED IDLE",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceLeft",
+			"name": "GIRLFRIEND BURNED IDLE",
+			"fps": 24,
+			"loop": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceRight",
+			"name": "GIRLFRIEND BURNED IDLE",
+			"fps": 24,
+			"loop": false,
+			"indices": [
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "falling",
+			"name": "GIRLFRIEND BURNED FALLING",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "dizzy",
+			"name": "GIRLFRIEND BURNED DIZZY",
+			"fps": 24,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Girlfriend/burned/Happy",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "gf",
+	"position": [
+		-294.025,
+		419.683
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		153.793,
+		496.552
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": true,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

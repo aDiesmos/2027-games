@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="pajaritoxdxd.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle0000" x="0" y="0" width="75.75" height="42.25" frameX="0" frameY="-2.5" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0001" x="0" y="0" width="75.75" height="42.25" frameX="0" frameY="-2.5" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0002" x="75.75" y="0" width="75.5" height="43.5" frameX="0" frameY="-1" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0003" x="75.75" y="0" width="75.5" height="43.5" frameX="0" frameY="-1" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0004" x="151.25" y="0" width="75.25" height="43.75" frameX="-0.5" frameY="-0.25" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0005" x="0" y="43.75" width="75.25" height="39.75" frameX="-0.75" frameY="-5.5" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0006" x="75.25" y="43.75" width="70" height="46.25" frameX="-1.25" frameY="-1.5" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0007" x="75.25" y="43.75" width="70" height="46.25" frameX="-1.25" frameY="-1.5" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0008" x="145.25" y="43.75" width="68.75" height="45.5" frameX="-1.75" frameY="0" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0009" x="145.25" y="43.75" width="68.75" height="45.5" frameX="-1.75" frameY="0" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0010" x="0" y="90" width="67.75" height="46" frameX="-2" frameY="-0.25" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0011" x="0" y="90" width="67.75" height="46" frameX="-2" frameY="-0.25" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0012" x="67.75" y="90" width="70.5" height="44" frameX="-0.5" frameY="-2.5" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0013" x="138.25" y="90" width="73.75" height="36.75" frameX="0" frameY="-7" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0014" x="0" y="136" width="76" height="41.25" frameX="0" frameY="-3.75" frameWidth="76" frameHeight="47.75"/>
+	<SubTexture name="Idle0015" x="0" y="136" width="76" height="41.25" frameX="0" frameY="-3.75" frameWidth="76" frameHeight="47.75"/>
+</TextureAtlas>

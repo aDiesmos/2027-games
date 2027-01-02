@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="life.png">
+	<!-- Created with Adobe Animate version 24.0.11.4 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GREEN0000" x="0.5" y="158.5" width="171" height="157.5"/>
+	<SubTexture name="ORANGE0000" x="0.5" y="0.5" width="171" height="157.5"/>
+	<SubTexture name="RED0000" x="172" y="0.5" width="171" height="157"/>
+</TextureAtlas>

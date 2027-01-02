@@ -1,0 +1,4067 @@
+{
+	"song": {
+		"song": "Breaktime",
+		"notes": [
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						2647.059,
+						1,
+						0
+					],
+					[
+						3235.294,
+						3,
+						0
+					],
+					[
+						3676.471,
+						0,
+						0
+					],
+					[
+						3970.588,
+						3,
+						0
+					],
+					[
+						4411.765,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						4705.882,
+						2,
+						294.118
+					],
+					[
+						5147.059,
+						3,
+						0
+					],
+					[
+						5735.294,
+						2,
+						0
+					],
+					[
+						6176.471,
+						1,
+						0
+					],
+					[
+						6617.647,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						7058.824,
+						4,
+						1176.471
+					],
+					[
+						7352.941,
+						0,
+						0
+					],
+					[
+						7941.176,
+						1,
+						0
+					],
+					[
+						8529.412,
+						2,
+						0
+					],
+					[
+						8970.588,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						9411.765,
+						3,
+						294.118
+					],
+					[
+						10147.059,
+						1,
+						0
+					],
+					[
+						10735.294,
+						0,
+						0
+					],
+					[
+						11029.412,
+						3,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						11764.706,
+						6,
+						1176.471
+					],
+					[
+						12058.824,
+						1,
+						0
+					],
+					[
+						12794.118,
+						0,
+						294.118
+					],
+					[
+						13235.294,
+						3,
+						0
+					],
+					[
+						13529.412,
+						1,
+						147.059
+					],
+					[
+						13823.529,
+						3,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						14117.647,
+						1,
+						294.118
+					],
+					[
+						14558.824,
+						0,
+						294.118
+					],
+					[
+						15000,
+						3,
+						147.059
+					],
+					[
+						15588.235,
+						1,
+						0
+					],
+					[
+						16176.471,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						16470.588,
+						4,
+						1470.588
+					],
+					[
+						16764.706,
+						1,
+						147.059
+					],
+					[
+						17205.882,
+						3,
+						147.059
+					],
+					[
+						17500,
+						0,
+						294.118
+					],
+					[
+						18235.294,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						18823.529,
+						0,
+						147.059
+					],
+					[
+						19264.706,
+						3,
+						147.059
+					],
+					[
+						19705.882,
+						0,
+						147.059
+					],
+					[
+						20000,
+						2,
+						0
+					],
+					[
+						20441.176,
+						3,
+						0
+					],
+					[
+						20882.353,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						21176.471,
+						6,
+						1470.588
+					],
+					[
+						21470.588,
+						1,
+						0
+					],
+					[
+						21764.706,
+						3,
+						0
+					],
+					[
+						22352.941,
+						1,
+						147.059
+					],
+					[
+						22794.118,
+						0,
+						147.059
+					],
+					[
+						23088.235,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						23529.412,
+						2,
+						147.059
+					],
+					[
+						24117.647,
+						3,
+						0
+					],
+					[
+						24411.765,
+						0,
+						147.059
+					],
+					[
+						24705.882,
+						3,
+						0
+					],
+					[
+						25294.118,
+						2,
+						147.059
+					],
+					[
+						25588.235,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						25882.353,
+						7,
+						735.294
+					],
+					[
+						26176.471,
+						1,
+						0
+					],
+					[
+						26764.706,
+						0,
+						0
+					],
+					[
+						27058.824,
+						3,
+						147.059
+					],
+					[
+						27500,
+						1,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						28235.294,
+						2,
+						147.059
+					],
+					[
+						28823.529,
+						0,
+						0
+					],
+					[
+						29117.647,
+						3,
+						147.059
+					],
+					[
+						29705.882,
+						1,
+						0
+					],
+					[
+						30000,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						30588.235,
+						6,
+						882.353
+					],
+					[
+						30882.353,
+						1,
+						0
+					],
+					[
+						31470.588,
+						2,
+						0
+					],
+					[
+						31470.588,
+						5,
+						0
+					],
+					[
+						31764.706,
+						0,
+						147.059
+					],
+					[
+						32058.824,
+						6,
+						0
+					],
+					[
+						32205.882,
+						2,
+						147.059
+					],
+					[
+						32647.059,
+						5,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						32941.176,
+						0,
+						147.059
+					],
+					[
+						32941.176,
+						6,
+						441.176
+					],
+					[
+						33529.412,
+						2,
+						0
+					],
+					[
+						34117.647,
+						0,
+						0
+					],
+					[
+						34117.647,
+						6,
+						0
+					],
+					[
+						34705.882,
+						5,
+						0
+					],
+					[
+						34852.941,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						35294.118,
+						7,
+						441.176
+					],
+					[
+						35588.235,
+						1,
+						0
+					],
+					[
+						36176.471,
+						5,
+						147.059
+					],
+					[
+						36176.471,
+						2,
+						0
+					],
+					[
+						36470.588,
+						6,
+						0
+					],
+					[
+						36911.765,
+						2,
+						147.059
+					],
+					[
+						37058.824,
+						4,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						37647.059,
+						6,
+						441.176
+					],
+					[
+						37647.059,
+						1,
+						147.059
+					],
+					[
+						38235.294,
+						2,
+						0
+					],
+					[
+						38676.471,
+						0,
+						0
+					],
+					[
+						39264.706,
+						1,
+						0
+					],
+					[
+						39705.882,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						40000,
+						2,
+						0
+					],
+					[
+						40000,
+						5,
+						441.176
+					],
+					[
+						40588.235,
+						0,
+						147.059
+					],
+					[
+						41176.471,
+						3,
+						0
+					],
+					[
+						41617.647,
+						1,
+						147.059
+					],
+					[
+						41911.765,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						42352.941,
+						1,
+						147.059
+					],
+					[
+						42794.118,
+						0,
+						147.059
+					],
+					[
+						43088.235,
+						3,
+						147.059
+					],
+					[
+						43676.471,
+						0,
+						0
+					],
+					[
+						44264.706,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						44705.882,
+						2,
+						147.059
+					],
+					[
+						45147.059,
+						0,
+						0
+					],
+					[
+						45735.294,
+						2,
+						147.059
+					],
+					[
+						46470.588,
+						1,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						47058.824,
+						2,
+						0
+					],
+					[
+						47500,
+						1,
+						0
+					],
+					[
+						47867.647,
+						2,
+						0
+					],
+					[
+						48235.294,
+						0,
+						294.118
+					],
+					[
+						48676.471,
+						3,
+						0
+					],
+					[
+						49191.176,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						49411.765,
+						6,
+						1176.471
+					],
+					[
+						49411.765,
+						1,
+						0
+					],
+					[
+						50000,
+						0,
+						0
+					],
+					[
+						50588.235,
+						3,
+						147.059
+					],
+					[
+						51029.412,
+						0,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						51764.706,
+						1,
+						147.059
+					],
+					[
+						52205.882,
+						0,
+						147.059
+					],
+					[
+						52500,
+						3,
+						147.059
+					],
+					[
+						53088.235,
+						2,
+						0
+					],
+					[
+						53676.471,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						54117.647,
+						2,
+						147.059
+					],
+					[
+						54852.941,
+						1,
+						0
+					],
+					[
+						55588.235,
+						3,
+						0
+					],
+					[
+						55882.353,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						56470.588,
+						2,
+						0
+					],
+					[
+						56911.765,
+						1,
+						0
+					],
+					[
+						57279.412,
+						0,
+						0
+					],
+					[
+						57647.059,
+						2,
+						294.118
+					],
+					[
+						58088.235,
+						3,
+						0
+					],
+					[
+						58455.882,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						58823.529,
+						6,
+						1029.412
+					],
+					[
+						59117.647,
+						1,
+						147.059
+					],
+					[
+						59411.765,
+						0,
+						147.059
+					],
+					[
+						59852.941,
+						2,
+						294.118
+					],
+					[
+						60588.235,
+						0,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						61176.471,
+						2,
+						0
+					],
+					[
+						61617.647,
+						1,
+						0
+					],
+					[
+						61985.294,
+						0,
+						0
+					],
+					[
+						62352.941,
+						3,
+						294.118
+					],
+					[
+						62794.118,
+						0,
+						0
+					],
+					[
+						63088.235,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						63529.412,
+						3,
+						147.059
+					],
+					[
+						63970.588,
+						1,
+						294.118
+					],
+					[
+						64411.765,
+						0,
+						147.059
+					],
+					[
+						64852.941,
+						2,
+						147.059
+					],
+					[
+						65514.706,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						65882.353,
+						3,
+						147.059
+					],
+					[
+						66470.588,
+						0,
+						0
+					],
+					[
+						67058.824,
+						1,
+						147.059
+					],
+					[
+						67352.941,
+						3,
+						147.059
+					],
+					[
+						67867.647,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						68235.294,
+						6,
+						1176.471
+					],
+					[
+						68529.412,
+						1,
+						0
+					],
+					[
+						69264.706,
+						2,
+						294.118
+					],
+					[
+						70000,
+						3,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						70588.235,
+						2,
+						0
+					],
+					[
+						71029.412,
+						1,
+						0
+					],
+					[
+						71397.059,
+						0,
+						0
+					],
+					[
+						71764.706,
+						3,
+						294.118
+					],
+					[
+						72205.882,
+						0,
+						0
+					],
+					[
+						72647.059,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						72941.176,
+						3,
+						147.059
+					],
+					[
+						73382.353,
+						1,
+						294.118
+					],
+					[
+						74117.647,
+						1,
+						0
+					],
+					[
+						74558.824,
+						3,
+						0
+					],
+					[
+						74926.471,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						75294.118,
+						1,
+						0
+					],
+					[
+						75588.235,
+						2,
+						147.059
+					],
+					[
+						76470.588,
+						3,
+						147.059
+					],
+					[
+						76764.706,
+						0,
+						147.059
+					],
+					[
+						77279.412,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						77647.059,
+						6,
+						1029.412
+					],
+					[
+						77941.176,
+						1,
+						0
+					],
+					[
+						78529.412,
+						0,
+						441.176
+					],
+					[
+						79411.765,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						80294.118,
+						1,
+						0
+					],
+					[
+						80882.353,
+						2,
+						441.176
+					],
+					[
+						81470.588,
+						0,
+						0
+					],
+					[
+						82058.824,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						82352.941,
+						3,
+						0
+					],
+					[
+						82941.176,
+						2,
+						0
+					],
+					[
+						83529.412,
+						0,
+						0
+					],
+					[
+						83823.529,
+						3,
+						147.059
+					],
+					[
+						84338.235,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						84705.882,
+						2,
+						294.118
+					],
+					[
+						85147.059,
+						3,
+						147.059
+					],
+					[
+						85588.235,
+						0,
+						147.059
+					],
+					[
+						86029.412,
+						3,
+						147.059
+					],
+					[
+						86764.706,
+						1,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						87058.824,
+						4,
+						1029.412
+					],
+					[
+						87352.941,
+						1,
+						0
+					],
+					[
+						87941.176,
+						2,
+						441.176
+					],
+					[
+						88529.412,
+						0,
+						0
+					],
+					[
+						88970.588,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						89705.882,
+						1,
+						0
+					],
+					[
+						90294.118,
+						2,
+						441.176
+					],
+					[
+						91176.471,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						91764.706,
+						3,
+						0
+					],
+					[
+						92352.941,
+						2,
+						0
+					],
+					[
+						92941.176,
+						0,
+						0
+					],
+					[
+						93235.294,
+						2,
+						147.059
+					],
+					[
+						93750,
+						1,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						94117.647,
+						0,
+						147.059
+					],
+					[
+						94558.824,
+						3,
+						147.059
+					],
+					[
+						95000,
+						2,
+						147.059
+					],
+					[
+						95441.176,
+						0,
+						0
+					],
+					[
+						96029.412,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						96470.588,
+						6,
+						1176.471
+					],
+					[
+						96764.706,
+						1,
+						0
+					],
+					[
+						97352.941,
+						2,
+						0
+					],
+					[
+						97941.176,
+						3,
+						0
+					],
+					[
+						98382.353,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						98823.529,
+						1,
+						147.059
+					],
+					[
+						99411.765,
+						2,
+						0
+					],
+					[
+						99705.882,
+						3,
+						147.059
+					],
+					[
+						100147.059,
+						0,
+						0
+					],
+					[
+						100588.235,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						101176.471,
+						1,
+						147.059
+					],
+					[
+						101764.706,
+						0,
+						0
+					],
+					[
+						102205.882,
+						1,
+						147.059
+					],
+					[
+						102941.176,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						103529.412,
+						2,
+						0
+					],
+					[
+						103970.588,
+						1,
+						0
+					],
+					[
+						104338.235,
+						2,
+						0
+					],
+					[
+						104705.882,
+						3,
+						294.118
+					],
+					[
+						105294.118,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						105882.353,
+						4,
+						441.176
+					],
+					[
+						106176.471,
+						1,
+						0
+					],
+					[
+						106764.706,
+						7,
+						0
+					],
+					[
+						106764.706,
+						2,
+						0
+					],
+					[
+						107352.941,
+						6,
+						0
+					],
+					[
+						107500,
+						3,
+						147.059
+					],
+					[
+						107794.118,
+						0,
+						0
+					],
+					[
+						107941.176,
+						5,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						108235.294,
+						6,
+						441.176
+					],
+					[
+						108235.294,
+						2,
+						147.059
+					],
+					[
+						108823.529,
+						3,
+						0
+					],
+					[
+						109117.647,
+						0,
+						147.059
+					],
+					[
+						109411.765,
+						6,
+						0
+					],
+					[
+						109411.765,
+						2,
+						0
+					],
+					[
+						110000,
+						5,
+						0
+					],
+					[
+						110000,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						110588.235,
+						7,
+						588.235
+					],
+					[
+						110588.235,
+						0,
+						147.059
+					],
+					[
+						111176.471,
+						2,
+						0
+					],
+					[
+						111470.588,
+						5,
+						0
+					],
+					[
+						111617.647,
+						1,
+						147.059
+					],
+					[
+						112058.824,
+						4,
+						0
+					],
+					[
+						112058.824,
+						3,
+						0
+					],
+					[
+						112352.941,
+						1,
+						147.059
+					],
+					[
+						112647.059,
+						6,
+						0
+					],
+					[
+						112647.059,
+						3,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						112941.176,
+						6,
+						441.176
+					],
+					[
+						112941.176,
+						2,
+						0
+					],
+					[
+						113750,
+						0,
+						0
+					],
+					[
+						114117.647,
+						3,
+						294.118
+					],
+					[
+						114632.353,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						115294.118,
+						2,
+						0
+					],
+					[
+						115294.118,
+						6,
+						1029.412
+					],
+					[
+						115882.353,
+						3,
+						0
+					],
+					[
+						116470.588,
+						1,
+						0
+					],
+					[
+						117058.824,
+						3,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						117647.059,
+						0,
+						147.059
+					],
+					[
+						118382.353,
+						1,
+						0
+					],
+					[
+						118823.529,
+						3,
+						147.059
+					],
+					[
+						119411.765,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						120000,
+						3,
+						0
+					],
+					[
+						120294.118,
+						1,
+						0
+					],
+					[
+						120588.235,
+						0,
+						0
+					],
+					[
+						120882.353,
+						2,
+						0
+					],
+					[
+						121323.529,
+						0,
+						0
+					],
+					[
+						121764.706,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						122352.941,
+						3,
+						147.059
+					],
+					[
+						122941.176,
+						0,
+						0
+					],
+					[
+						123235.294,
+						3,
+						0
+					],
+					[
+						123676.471,
+						1,
+						0
+					],
+					[
+						124264.706,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [
+					[
+						124705.882,
+						6,
+						2352.941
+					],
+					[
+						124705.882,
+						2,
+						0
+					],
+					[
+						125000,
+						1,
+						0
+					],
+					[
+						125294.118,
+						0,
+						0
+					],
+					[
+						125588.235,
+						3,
+						0
+					],
+					[
+						125882.353,
+						2,
+						0
+					],
+					[
+						126176.471,
+						0,
+						0
+					],
+					[
+						126470.588,
+						3,
+						0
+					],
+					[
+						126764.706,
+						2,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						127058.824,
+						0,
+						147.059
+					],
+					[
+						127794.118,
+						1,
+						0
+					],
+					[
+						128235.294,
+						3,
+						147.059
+					],
+					[
+						128823.529,
+						0,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						129411.765,
+						2,
+						0
+					],
+					[
+						129705.882,
+						1,
+						0
+					],
+					[
+						130000,
+						0,
+						0
+					],
+					[
+						130294.118,
+						2,
+						0
+					],
+					[
+						130588.235,
+						1,
+						0
+					],
+					[
+						130882.353,
+						2,
+						0
+					],
+					[
+						131176.471,
+						3,
+						147.059
+					],
+					[
+						131470.588,
+						4,
+						0
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						131764.706,
+						6,
+						147.059
+					],
+					[
+						131764.706,
+						2,
+						147.059
+					],
+					[
+						132058.824,
+						0,
+						147.059
+					],
+					[
+						132205.882,
+						4,
+						0
+					],
+					[
+						132352.941,
+						3,
+						0
+					],
+					[
+						132794.118,
+						5,
+						0
+					],
+					[
+						132941.176,
+						2,
+						0
+					],
+					[
+						133529.412,
+						7,
+						147.059
+					],
+					[
+						133529.412,
+						2,
+						147.059
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [
+					[
+						134117.647,
+						2,
+						2352.941
+					],
+					[
+						134117.647,
+						4,
+						2352.941
+					]
+				],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			},
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 1,
+				"fqFocusStrum": 1
+			},
+			{
+				"sectionNotes": [],
+				"lengthInSteps": 16,
+				"mustHitSection": false,
+				"gfSection": false,
+				"altAnim": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"typeOfSection": 0,
+				"fqFocus": 0,
+				"fqFocusStrum": 0
+			}
+		],
+		"events": [
+			[
+				2352.941,
+				[
+					[
+						"State_Bools",
+						[
+							true,
+							true,
+							true
+						],
+						""
+					]
+				]
+			],
+			[
+				14117.647,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				16470.588,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				18823.529,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				20000,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				21176.471,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				23529.412,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				24705.882,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				28235.294,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				29411.765,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				30588.235,
+				[
+					[
+						"Camera_Center",
+						[
+							"0",
+							"0"
+						],
+						""
+					]
+				]
+			],
+			[
+				38823.529,
+				[
+					[
+						"State_Bools",
+						[
+							true,
+							true,
+							true
+						],
+						""
+					]
+				]
+			],
+			[
+				40000,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				40073.529,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				40147.059,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				40294.118,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				40367.647,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				40441.176,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				42352.941,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				43382.353,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				44705.882,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.2,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				47058.824,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				47647.059,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				48235.294,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.0999999999999999,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				49411.765,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				49411.765,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				49485.294,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				49558.824,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				49705.882,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				49779.412,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				49852.941,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				51764.706,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				52794.118,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.0999999999999999,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				54117.647,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.2,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				56470.588,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				57058.824,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				57647.059,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				58823.529,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				61176.471,
+				[
+					[
+						"Camera_Tween",
+						[
+							0.2,
+							4,
+							"Add"
+						],
+						""
+					]
+				]
+			],
+			[
+				63529.412,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				63529.412,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				64411.765,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				65882.353,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				65882.353,
+				[
+					[
+						"Camera_Tween",
+						[
+							0.1,
+							2,
+							"Add"
+						],
+						""
+					]
+				]
+			],
+			[
+				67058.824,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				67647.059,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				67867.647,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				68088.235,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				68235.294,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				70588.235,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				71764.706,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				72941.176,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.2,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				73823.529,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				75294.118,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.0999999999999999,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				77058.824,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				77279.412,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				77500,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				77647.059,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				82352.941,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				84705.882,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				85588.235,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				87058.824,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				87058.824,
+				[
+					[
+						"Camera_Tween",
+						[
+							1,
+							12,
+							"Set"
+						],
+						""
+					]
+				]
+			],
+			[
+				94117.647,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				94558.824,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.0999999999999999,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				95000,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				96470.588,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				98823.529,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				100000,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				101176.471,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				102205.882,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				103529.412,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				104117.647,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				104705.882,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.2,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				105147.059,
+				[
+					[
+						"Camera_Tween",
+						[
+							0.2,
+							1,
+							"Add"
+						],
+						""
+					]
+				]
+			],
+			[
+				105882.353,
+				[
+					[
+						"Camera_Center",
+						[
+							"0",
+							"0"
+						],
+						""
+					]
+				]
+			],
+			[
+				105882.353,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				106764.706,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				107058.824,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				107352.941,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				107647.059,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				107941.176,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				108235.294,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				110588.235,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				112941.176,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				113529.412,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				114117.647,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				114558.824,
+				[
+					[
+						"Camera_Tween",
+						[
+							1,
+							1,
+							"Set"
+						],
+						""
+					]
+				]
+			],
+			[
+				115294.118,
+				[
+					[
+						"Camera_Tween",
+						[
+							1,
+							4,
+							"Reset"
+						],
+						""
+					]
+				]
+			],
+			[
+				115294.118,
+				[
+					[
+						"State_Bools",
+						[
+							true,
+							true,
+							true
+						],
+						""
+					]
+				]
+			],
+			[
+				117647.059,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				118823.529,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.0999999999999999,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				120000,
+				[
+					[
+						"Camera_Tween",
+						[
+							1,
+							4,
+							"Set"
+						],
+						""
+					]
+				]
+			],
+			[
+				120588.235,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				120882.353,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				121764.706,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				122058.824,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				122352.941,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				124705.882,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				124852.941,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				125000,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				125147.059,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				125294.118,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				125441.176,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				125588.235,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				125735.294,
+				[
+					[
+						"Camera_Zoom",
+						[
+							-0.0999999999999999,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				125882.353,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				126029.412,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				126470.588,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				126617.647,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				126764.706,
+				[
+					[
+						"Camera_Bump",
+						[
+							0.015,
+							0.03
+						],
+						""
+					]
+				]
+			],
+			[
+				127058.824,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				129411.765,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.2,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				130294.118,
+				[
+					[
+						"Camera_Zoom",
+						[
+							0.1,
+							"Add",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				131764.706,
+				[
+					[
+						"Camera_Zoom",
+						[
+							1,
+							"Reset",
+							"Default"
+						],
+						""
+					]
+				]
+			],
+			[
+				131764.706,
+				[
+					[
+						"Camera_Center",
+						[
+							"0",
+							"0"
+						],
+						""
+					]
+				]
+			],
+			[
+				134117.647,
+				[
+					[
+						"Camera_Tween",
+						[
+							0.6,
+							12,
+							"Set"
+						],
+						""
+					]
+				]
+			]
+		],
+		"bpm": 102,
+		"needsVoices": true,
+		"speed": 2,
+		"player1": "sniper",
+		"player2": "musicman",
+		"gfVersion": "gf-fq",
+		"stage": "war-tower",
+		"validScore": true,
+		"arrowSkin": "",
+		"splashSkin": "",
+		"fqCharacters": [
+			{
+				"id": 0,
+				"char": "musicman",
+				"x": 4,
+				"y": -124,
+				"onRight": true,
+				"status": "Boyfriend",
+				"layer": 0
+			},
+			{
+				"id": 1,
+				"char": "sniper",
+				"x": 715,
+				"y": -130,
+				"onRight": false,
+				"status": "Boyfriend",
+				"layer": 0
+			}
+		],
+		"fqRoles": {
+			"dad": 0,
+			"bf": 1,
+			"gf": null
+		},
+		"fqStyle": "Soldier",
+		"fqStrums": [
+			{
+				"characters": [
+					0
+				],
+				"style": "Soldier",
+				"keys": 4
+			},
+			{
+				"characters": [
+					1
+				],
+				"style": "Soldier",
+				"keys": 4
+			}
+		],
+		"fqPlayer": 1,
+		"healthBar": {
+			"skin": "fliqpy/styles/Soldier/healthBar_front",
+			"rect": [
+				83.8312,
+				126.5688,
+				879,
+				56
+			],
+			"scale": 0.608365,
+			"upY": 633.17,
+			"downY": 67.2
+		}
+	}
+}

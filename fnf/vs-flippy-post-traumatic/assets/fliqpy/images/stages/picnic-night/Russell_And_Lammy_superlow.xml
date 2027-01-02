@@ -1,0 +1,47 @@
+<TextureAtlas imagePath="Russell_And_Lammy.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0000" x="1.75" y="1.75" width="141.75" height="135.5" frameX="0" frameY="0" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0001" x="145.25" y="1.75" width="141.75" height="135.5" frameX="0" frameY="0" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0002" x="288.75" y="1.75" width="141.75" height="131.75" frameX="0" frameY="-3.75" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0003" x="432.25" y="1.75" width="141.75" height="131.75" frameX="0" frameY="-3.75" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0004" x="575.75" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0005" x="575.75" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0006" x="719.25" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0007" x="719.25" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0008" x="575.75" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0009" x="575.75" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0010" x="719.25" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0011" x="719.25" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0012" x="575.75" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0013" x="575.75" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0014" x="719.25" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0015" x="719.25" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY END SCREAM0016" x="575.75" y="1.75" width="141.75" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY IDLE0000" x="862.75" y="1.75" width="141.75" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY IDLE0001" x="862.75" y="1.75" width="141.75" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY IDLE0002" x="1.75" y="139" width="141.5" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY IDLE0003" x="1.75" y="139" width="141.5" height="134.5" frameX="0" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY SCREAM0000" x="145" y="139" width="141.75" height="137" frameX="0.25" frameY="1.5" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY SCREAM0001" x="288.5" y="139" width="141.75" height="137" frameX="0.25" frameY="1.5" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY SCREAM0002" x="432" y="139" width="141.75" height="136.5" frameX="0.25" frameY="1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY SCREAM0003" x="575.5" y="139" width="141.75" height="136.5" frameX="0.25" frameY="1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY SCREAM0004" x="719" y="139" width="141.75" height="136.25" frameX="0.25" frameY="0.75" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY SCREAM0005" x="862.5" y="139" width="141.75" height="136.25" frameX="0.25" frameY="0.75" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0000" x="1.75" y="277.75" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0001" x="145.5" y="277.75" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0002" x="289.25" y="277.75" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0003" x="433" y="277.75" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0004" x="576.75" y="277.75" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0005" x="720.5" y="277.75" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0006" x="864.25" y="277.75" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0007" x="1.75" y="414" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0008" x="145.5" y="414" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0009" x="289.25" y="414" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0010" x="433" y="414" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0011" x="576.75" y="414" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0012" x="720.5" y="414" width="142" height="134.5" frameX="0.25" frameY="-1" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0013" x="864.25" y="414" width="142" height="131.75" frameX="0.25" frameY="-3.75" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0014" x="1.75" y="550.25" width="142" height="131.75" frameX="0.25" frameY="-3.75" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0015" x="145.5" y="550.25" width="142" height="135.5" frameX="0.25" frameY="0" frameWidth="141.75" frameHeight="135.5"/>
+	<SubTexture name="RUSSELLANDLAMMY START SCREAM0016" x="289.25" y="550.25" width="142" height="135.5" frameX="0.25" frameY="0" frameWidth="141.75" frameHeight="135.5"/>
+</TextureAtlas>

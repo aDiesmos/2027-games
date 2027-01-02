@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="BULLET_3_NOTE_assets.png">
+	<SubTexture name="blue0000" x="0.25" y="0.25" width="58.5" height="60.5" frameX="8" frameY="10" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="pruple end hold0000" x="59" y="0.25" width="12.5" height="14" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="16"/>
+	<SubTexture name="blue hold end0000" x="59" y="0.25" width="12.5" height="14" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="16"/>
+	<SubTexture name="green hold end0000" x="59" y="0.25" width="12.5" height="14" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="16"/>
+	<SubTexture name="red hold end0000" x="59" y="0.25" width="12.5" height="14" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="16"/>
+	<SubTexture name="purple hold piece0000" x="71.75" y="1" width="12" height="10" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="10"/>
+	<SubTexture name="blue hold piece0000" x="71.75" y="1" width="12" height="10" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="10"/>
+	<SubTexture name="green hold piece0000" x="71.75" y="1" width="12" height="10" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="10"/>
+	<SubTexture name="red hold piece0000" x="71.75" y="1" width="12" height="10" frameX="-13.75" frameY="0" frameWidth="38.5" frameHeight="10"/>
+	<SubTexture name="purple0000" x="84" y="0.25" width="60.5" height="58.25" frameX="9.25" frameY="8.75" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="red0000" x="144.75" y="0.25" width="60.5" height="58.5" frameX="10.75" frameY="8.25" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="green0000" x="0.25" y="61" width="58.25" height="60.75" frameX="10.5" frameY="9.5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Circle0000" x="0.25" y="61" width="58.25" height="60.75" frameX="10.5" frameY="9.5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Bar0000" x="0.25" y="61" width="58.25" height="60.75" frameX="10.5" frameY="9.5" frameWidth="38.5" frameHeight="39.25"/>
+</TextureAtlas>

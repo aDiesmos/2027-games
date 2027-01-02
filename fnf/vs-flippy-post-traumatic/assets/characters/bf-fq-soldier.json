@@ -1,0 +1,273 @@
+{
+	"animations": [
+		{
+			"anim": "hey",
+			"name": "BOYFRIEND SOLDIER HEY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "reload0",
+			"name": "BOYFRIEND SOLDIER RELOAD",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "reload1",
+			"name": "BOYFRIEND SOLDIER RELOAD",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "reload2",
+			"name": "BOYFRIEND SOLDIER RELOAD",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWNmiss",
+			"name": "MISS BOYFRIEND SOLDIER DOWN",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "BOYFRIEND SOLDIER DOWN",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFTmiss",
+			"name": "MISS BOYFRIEND SOLDIER LEFT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "BOYFRIEND SOLDIER LEFT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHTmiss",
+			"name": "MISS BOYFRIEND SOLDIER RIGHT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "BOYFRIEND SOLDIER RIGHT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUPmiss",
+			"name": "MISS BOYFRIEND SOLDIER UP",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "BOYFRIEND SOLDIER UP",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "reload",
+			"name": "BOYFRIEND SOLDIER RELOAD",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "running",
+			"name": "BOYFRIEND SOLDIER RUNNING",
+			"fps": 26,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "shooting",
+			"name": "BOYFRIEND SOLDIER SHOOTING",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "BOYFRIEND SOLDIER IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "hit",
+			"name": "s2_BOYFRIEND SOLDIER HIT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "dodge",
+			"name": "s2_BOYFRIEND SOLDIER DODGE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Boyfriend/soldier/Default,characters/Boyfriend/soldier/Default_Mechanics",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "bf_soldier",
+	"position": [
+		-116,
+		341
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": true,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		198,
+		255
+	],
+	"fq_camera": [
+		183.333,
+		516.667
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "bfSoldierDeath",
+	"fq_lib": "kapow",
+	"fq_flip": false
+}

@@ -1,0 +1,9 @@
+<TextureAtlas imagePath="Toothy.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="Idle0000" x="3.5" y="3.5" width="211" height="190" frameX="2.5" frameY="5" frameWidth="216" frameHeight="190"/>
+	<SubTexture name="Idle0001" x="3.5" y="3.5" width="211" height="190" frameX="2.5" frameY="5" frameWidth="216" frameHeight="190"/>
+	<SubTexture name="Idle0002" x="218" y="3.5" width="210.5" height="189" frameX="4.5" frameY="4" frameWidth="216" frameHeight="190"/>
+	<SubTexture name="Idle0003" x="218" y="3.5" width="210.5" height="189" frameX="4.5" frameY="4" frameWidth="216" frameHeight="190"/>
+	<SubTexture name="Idle0004" x="3.5" y="197" width="213" height="189.5" frameX="1.5" frameY="4.5" frameWidth="216" frameHeight="190"/>
+	<SubTexture name="Idle0005" x="3.5" y="197" width="213" height="189.5" frameX="1.5" frameY="4.5" frameWidth="216" frameHeight="190"/>
+</TextureAtlas>

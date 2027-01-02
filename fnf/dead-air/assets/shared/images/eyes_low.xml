@@ -1,0 +1,115 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="eyes.png" width="1961" height="1723">
+	<SubTexture name="eyes0000" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0001" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0002" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0003" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0004" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0005" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0006" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0007" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0008" x="1277" y="1688" width="640" height="35" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0009" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0010" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0011" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0012" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0013" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0014" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0015" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0016" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0017" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0018" x="639" y="640" width="638.5" height="70" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0019" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0020" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0021" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0022" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0023" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0024" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0025" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0026" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0027" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0028" x="1853" y="0" width="108" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0029" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0030" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0031" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0032" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0033" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0034" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0035" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0036" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0037" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0038" x="1277.5" y="1278.5" width="640" height="140" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0039" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0040" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0041" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0042" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0043" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0044" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0045" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0046" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0047" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0048" x="0" y="1440" width="638.5" height="177.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0049" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0050" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0051" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0052" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0053" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0054" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0055" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0056" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0057" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0058" x="1637" y="639" width="216" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0059" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0060" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0061" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0062" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0063" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0064" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0065" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0066" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0067" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0068" x="1277" y="1438" width="640" height="250" frameX="0" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0069" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0070" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0071" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0072" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0073" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0074" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0075" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0076" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0077" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0078" x="638.5" y="1438" width="638.5" height="285" frameX="-2" frameY="-1" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0079" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0080" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0081" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0082" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0083" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0084" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0085" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0086" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0087" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0088" x="1358.5" y="0" width="324" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0089" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0090" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0091" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0092" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0093" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0094" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0095" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0096" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0097" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="eyes0098" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="idleeyes0000" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360"/>
+	<SubTexture name="loopeyes0000" x="1000.5" y="0" width="358" height="640" rotated="true" frameX="0" frameY="-2" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0001" x="0" y="1081.5" width="638.5" height="358.5" frameX="-2" frameY="-2" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0002" x="0" y="360.5" width="639" height="360.5" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0003" x="0" y="0" width="640" height="360.5" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0004" x="0" y="721" width="638.5" height="360.5" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0005" x="640" y="0" width="360.5" height="639" rotated="true" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0006" x="638.5" y="721" width="640" height="358.5" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0007" x="1278.5" y="640" width="358.5" height="638.5" rotated="true" frameX="-2" frameY="0" frameWidth="640.5" frameHeight="360.5"/>
+	<SubTexture name="loopeyes0008" x="638.5" y="1079.5" width="639" height="358.5" frameX="0" frameY="0" frameWidth="640.5" frameHeight="360.5"/>
+</TextureAtlas>

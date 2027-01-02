@@ -1,0 +1,44 @@
+<TextureAtlas imagePath="Soldier1_Deaths.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="s2_NormalDeath0000" x="0.5" y="0.5" width="313.5" height="307" frameX="-77.5" frameY="-13" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0001" x="314.5" y="0.5" width="323.5" height="298" frameX="-48" frameY="-22" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0002" x="638.5" y="0.5" width="323.5" height="298" frameX="-48" frameY="-22" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0003" x="962.5" y="0.5" width="425.5" height="303" frameX="84" frameY="-17" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0004" x="1388.5" y="0.5" width="424" height="303" frameX="84" frameY="-17" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0005" x="1813" y="0.5" width="401" height="314" frameX="62.5" frameY="-6" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0006" x="2214.5" y="0.5" width="397.5" height="314" frameX="62.5" frameY="-6" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0007" x="2612.5" y="0.5" width="25.5" height="24.5" frameX="-179.5" frameY="-109" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0008" x="2638.5" y="0.5" width="308.5" height="314" frameX="62.5" frameY="-6" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0009" x="2612.5" y="0.5" width="25.5" height="24.5" frameX="-179.5" frameY="-109" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0010" x="2947.5" y="0.5" width="308.5" height="314" frameX="62.5" frameY="-6" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0011" x="3256.5" y="0.5" width="0.5" height="0.5" frameX="-36.5" frameY="1367.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0012" x="3257" y="0.5" width="215.5" height="314" frameX="62.5" frameY="-6" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_NormalDeath0013" x="3473" y="0.5" width="2.5" height="2" frameX="-80.5" frameY="-309.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0000" x="3476" y="0.5" width="490" height="283.5" frameX="-72.5" frameY="-37" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0001" x="0.5" y="315" width="340" height="293" frameX="-35.5" frameY="-28.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0002" x="341" y="315" width="549.5" height="293" frameX="179.5" frameY="-28.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0003" x="891" y="315" width="677.5" height="314.5" frameX="179.5" frameY="-1.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0004" x="1569" y="315" width="647.5" height="304" frameX="292.5" frameY="-10.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0005" x="2217" y="315" width="733.5" height="326" frameX="295.5" frameY="4.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0006" x="2951" y="315" width="652.5" height="373" frameX="301" frameY="17" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0007" x="0.5" y="688.5" width="768.5" height="387.5" frameX="315.5" frameY="44.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0008" x="769.5" y="688.5" width="680.5" height="318.5" frameX="355.5" frameY="41" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0009" x="1450.5" y="688.5" width="966.5" height="323.5" frameX="404" frameY="51.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0010" x="2417.5" y="688.5" width="819.5" height="314.5" frameX="444" frameY="53" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0011" x="0.5" y="1076.5" width="956.5" height="323" frameX="458.5" frameY="40.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0012" x="957.5" y="1076.5" width="771.5" height="289.5" frameX="460.5" frameY="30" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0013" x="1729.5" y="1076.5" width="961" height="329" frameX="523" frameY="45.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0014" x="2691" y="1076.5" width="820" height="323.5" frameX="569" frameY="51.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0015" x="0.5" y="1406" width="1036" height="344" frameX="583" frameY="51.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0016" x="1037" y="1406" width="851.5" height="367.5" frameX="585.5" frameY="64" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0017" x="1889" y="1406" width="674.5" height="361" frameX="606" frameY="64" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0018" x="2564" y="1406" width="783" height="371.5" frameX="652" frameY="70" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0019" x="3347.5" y="1406" width="651.5" height="347.5" frameX="666" frameY="70" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0020" x="0.5" y="1778" width="676.5" height="213.5" frameX="683.5" frameY="-42" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0021" x="677.5" y="1778" width="689" height="360.5" frameX="698" frameY="70" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0022" x="1367" y="1778" width="689.5" height="197.5" frameX="700" frameY="-62.5" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0023" x="2057" y="1778" width="692" height="360.5" frameX="706.5" frameY="70" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0024" x="2749.5" y="1778" width="0.5" height="0.5" frameX="327" frameY="-485" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0025" x="2750" y="1778" width="241.5" height="261" frameX="421" frameY="70" frameWidth="475" frameHeight="314"/>
+	<SubTexture name="s2_HeavyDeath0026" x="2992" y="1778" width="5.5" height="4.5" frameX="-28.5" frameY="-385.5" frameWidth="475" frameHeight="314"/>
+</TextureAtlas>

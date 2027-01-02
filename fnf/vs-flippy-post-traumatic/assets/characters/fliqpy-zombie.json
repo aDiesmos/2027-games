@@ -1,0 +1,143 @@
+{
+	"animations": [
+		{
+			"anim": "singUP",
+			"name": "FLIQPY ZOMBIE UP",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "FLIQPY ZOMBIE DOWN",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "hide",
+			"name": "FLIQPY ZOMBIE ENTRY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "final",
+			"name": "FLIQPY ZOMBIE FINAL",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "FLIQPY ZOMBIE IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "FLIQPY ZOMBIE LEFT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "FLIQPY ZOMBIE RIGHT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "laugh",
+			"name": "FLIQPY ZOMBIE LAUGH",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "appear",
+			"name": "FLIQPY ZOMBIE EXIT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "start",
+			"name": "FLIQPY ZOMBIE START",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Fliqpy/zombie/Default",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "fliqpy_zombie",
+	"position": [
+		30,
+		375
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		255,
+		39
+	],
+	"fq_camera": [
+		262.171,
+		575.224
+	],
+	"fq_onRight": true,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "zombie",
+	"fq_flip": false
+}

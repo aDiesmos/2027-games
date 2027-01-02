@@ -1,0 +1,162 @@
+{
+	"animations": [
+		{
+			"anim": "hit",
+			"name": "Hit",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "running",
+			"name": "Running",
+			"fps": 26,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "shootingrunning",
+			"name": "ShootingRunning",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "Idle",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceLeft",
+			"name": "Idle",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceRight",
+			"name": "Idle",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "shooting",
+			"name": "ShootingIdle",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "normaldeath",
+			"name": "s2_NormalDeath",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "heavydeath",
+			"name": "s2_HeavyDeath",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Soldier/flame/Default,characters/Soldier/flame/Deaths",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "sniper",
+	"position": [
+		-278.785,
+		148.39
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		198,
+		255
+	],
+	"fq_camera": [
+		108.731,
+		486.929
+	],
+	"fq_onRight": true,
+	"fq_singTime": 1,
+	"fq_danceIdle": true,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "kapow",
+	"fq_flip": false
+}

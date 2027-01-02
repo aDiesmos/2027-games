@@ -1,0 +1,13 @@
+<TextureAtlas imagePath="Sniffles.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="SNIFFLES SCREAM0000" x="3.5" y="3.5" width="264" height="152" frameX="-3" frameY="0" frameWidth="267" frameHeight="152"/>
+	<SubTexture name="SNIFFLES SCREAM0001" x="3.5" y="3.5" width="264" height="152" frameX="-3" frameY="0" frameWidth="267" frameHeight="152"/>
+	<SubTexture name="SNIFFLES SCREAM0002" x="271" y="3.5" width="264" height="152" frameX="-3" frameY="0" frameWidth="267" frameHeight="152"/>
+	<SubTexture name="SNIFFLES SCREAM0003" x="538.5" y="3.5" width="264" height="152" frameX="-3" frameY="0" frameWidth="267" frameHeight="152"/>
+	<SubTexture name="SNIFFLES SCREAM0004" x="3.5" y="159" width="267" height="152" frameX="0" frameY="0" frameWidth="267" frameHeight="152"/>
+	<SubTexture name="SNIFFLES SCREAM0005" x="274" y="159" width="267" height="152" frameX="0" frameY="0" frameWidth="267" frameHeight="152"/>
+	<SubTexture name="SNIFFLES IDLE0000" x="544.5" y="159" width="264" height="152" frameX="-2.5" frameY="0.5" frameWidth="264" frameHeight="152"/>
+	<SubTexture name="SNIFFLES IDLE0001" x="544.5" y="159" width="264" height="152" frameX="-2.5" frameY="0.5" frameWidth="264" frameHeight="152"/>
+	<SubTexture name="SNIFFLES IDLE0002" x="3.5" y="314.5" width="264" height="152" frameX="-2.5" frameY="0.5" frameWidth="264" frameHeight="152"/>
+	<SubTexture name="SNIFFLES IDLE0003" x="3.5" y="314.5" width="264" height="152" frameX="-2.5" frameY="0.5" frameWidth="264" frameHeight="152"/>
+</TextureAtlas>

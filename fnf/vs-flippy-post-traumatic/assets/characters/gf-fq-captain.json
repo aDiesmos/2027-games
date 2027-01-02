@@ -1,0 +1,141 @@
+{
+	"animations": [
+		{
+			"anim": "hey",
+			"name": "CHEER",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "transition",
+			"name": "",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "DANCING",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "sad",
+			"name": "SAD",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceLeft",
+			"name": "DANCING",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceRight",
+			"name": "DANCING",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "transition",
+			"name": "s2_GIRLFRIEND SOLDIER TRANSITION",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Girlfriend/soldier/Default,characters/Girlfriend/soldier/Default_Transition",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "gf",
+	"position": [
+		-145.566,
+		-19.548
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		323.547,
+		205.604
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": true,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "kapow",
+	"fq_flip": false
+}

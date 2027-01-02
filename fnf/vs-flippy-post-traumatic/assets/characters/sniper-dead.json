@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"anim": "firstDeath",
+			"name": "SNIPER DEATH",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "deathConfirm",
+			"name": "s2_SNIPER DEATH RETRY",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "deathLoop",
+			"name": "s2_SNIPER DEATH BEAT",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Sniper/default/Death_0,characters/Sniper/default/Death_1",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "sniper",
+	"position": [
+		-95,
+		264
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": true,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		214,
+		594
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "soldierDeath",
+	"fq_lib": "kapow",
+	"fq_flip": false
+}

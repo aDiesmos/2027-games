@@ -1,0 +1,17 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="sarah.png" width="435.5" height="184.5">
+	<SubTexture name="alt-sarah0000" x="254" y="0" width="181.5" height="184.5" frameX="0" frameY="0" frameWidth="181.5" frameHeight="184.5"/>
+	<SubTexture name="sarah0000" x="0" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0001" x="0" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0002" x="0" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0003" x="0" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0004" x="0" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0005" x="127" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0006" x="127" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0007" x="127" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0008" x="127" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+	<SubTexture name="sarah0009" x="127" y="0" width="127" height="142" frameX="0" frameY="0" frameWidth="127.5" frameHeight="142"/>
+</TextureAtlas>

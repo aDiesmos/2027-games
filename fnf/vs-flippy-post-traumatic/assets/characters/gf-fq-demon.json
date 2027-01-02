@@ -1,0 +1,111 @@
+{
+	"animations": [
+		{
+			"anim": "hey",
+			"name": "GIRLFRIEND DEMON HEY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "GIRLFRIEND DEMON IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceLeft",
+			"name": "GIRLFRIEND DEMON IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceRight",
+			"name": "GIRLFRIEND DEMON IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				6,
+				7,
+				8,
+				9
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "transition",
+			"name": "s2_GIRLFRIEND DEMON TRANSITION",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "transition2",
+			"name": "s3_GIRLFRIEND DEMON TRANSITION",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Girlfriend/burned/Demon,characters/Girlfriend/burned/Demon_Transition_0,characters/Girlfriend/burned/Demon_Transition_1",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "gf",
+	"position": [
+		-212.159,
+		236.765
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		-10,
+		-100
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": true,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

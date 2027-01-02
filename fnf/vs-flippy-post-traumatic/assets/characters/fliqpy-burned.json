@@ -1,0 +1,172 @@
+{
+	"animations": [
+		{
+			"anim": "singDOWN",
+			"name": "FLIQPY DOWN",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "FLIQPY IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "FLIQPY LEFT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "FLIQPY RIGHT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "FLIQPY UP",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "idle-loop",
+			"name": "FLIQPY IDLE",
+			"fps": 26,
+			"loop": true,
+			"indices": [
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "intro",
+			"name": "s2_FLIQPY INTRO",
+			"fps": 28,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "scream_1",
+			"name": "s2_FLIQPY SCREAM 1",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "scream_2",
+			"name": "s2_FLIQPY SCREAM 2",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "scream_3",
+			"name": "s2_FLIQPY SCREAM 1",
+			"fps": 20,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "pico_entry",
+			"name": "s3_FLIQPY PICO ENTRY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "pico_exit",
+			"name": "s3_FLIQPY PICO EXIT",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Fliqpy/burned/Default,characters/Fliqpy/burned/Default_Screams,characters/Fliqpy/burned/Default_Cinematics",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "fliqpy_burned",
+	"position": [
+		-78.266,
+		278.737
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		274.55,
+		544.019
+	],
+	"fq_onRight": true,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

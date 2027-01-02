@@ -1,0 +1,31 @@
+{
+    "storyName": "Demo Week",
+    "difficulties": "",
+    "hideFreeplay": false,
+    "weekBackground": "stage",
+    "weekBefore": "tutorial",
+    "freeplayColor": [
+		255,
+		50,
+		50
+	],
+    "startUnlocked": true,
+    "hideStoryMode": false,
+    "songs": [
+		[
+			"Gain Stage",
+			"lse",
+			[
+				255,
+				50,
+				50
+			]
+		]
+	],
+    "weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+    "weekName": "Demo Week"
+}

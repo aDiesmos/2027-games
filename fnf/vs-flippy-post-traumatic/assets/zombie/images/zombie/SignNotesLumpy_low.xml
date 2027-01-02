@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lumpiflecha.png">
+	<!-- Created with Adobe Animate version 24.0.11.4 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="IDLE0000" x="2.5" y="2.5" width="419" height="443.5" frameX="0" frameY="0" frameWidth="419" frameHeight="445"/>
+	<SubTexture name="IDLE0001" x="2.5" y="2.5" width="419" height="443.5" frameX="0" frameY="0" frameWidth="419" frameHeight="445"/>
+	<SubTexture name="IDLE0002" x="424" y="2.5" width="419" height="445"/>
+	<SubTexture name="IDLE0003" x="424" y="2.5" width="419" height="445"/>
+</TextureAtlas>

@@ -1,0 +1,12 @@
+<TextureAtlas imagePath="Splash assets.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture x="32" frameWidth="40.5" y="32" frameX="21.5" name="Splash10000" frameHeight="45" frameY="13.5" width="86.5" height="81"/>
+	<SubTexture x="118.5" frameWidth="40.5" y="32" frameX="45.5" name="Splash10001" frameHeight="45" frameY="31.5" width="127.5" height="118.5"/>
+	<SubTexture x="296" frameWidth="40.5" y="32" frameX="44.5" name="Splash10002" frameHeight="45" frameY="32.5" width="130.5" height="122.5"/>
+	<SubTexture x="376.5" frameWidth="40.5" y="32" frameX="46" name="Splash10003" frameHeight="45" frameY="34" width="130" height="124.5"/>
+	<SubTexture x="32" frameWidth="39.5" y="156.5" frameX="15" name="Splash20000" frameHeight="43" frameY="17" width="76.5" height="85"/>
+	<SubTexture x="108.5" frameWidth="39.5" y="156.5" frameX="32.5" name="Splash20001" frameHeight="43" frameY="46.5" width="115.5" height="137"/>
+	<SubTexture x="225" frameWidth="39.5" y="156.5" frameX="38.5" name="Splash20002" frameHeight="43" frameY="56" width="128" height="148"/>
+	<SubTexture x="352" frameWidth="39.5" y="156.5" frameX="42.5" name="Splash20003" frameHeight="43" frameY="59.5" width="136" height="156"/>
+</TextureAtlas>

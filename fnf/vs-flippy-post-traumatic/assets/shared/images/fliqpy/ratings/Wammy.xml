@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Wammy.png">
+	<SubTexture name="sick0000" x="0" y="0" width="285" height="130"/>
+	<SubTexture name="good0000" x="285" y="0" width="240" height="115"/>
+	<SubTexture name="bad0000" x="525" y="0" width="161" height="116"/>
+	<SubTexture name="shit0000" x="686" y="0" width="184" height="122"/>
+</TextureAtlas>

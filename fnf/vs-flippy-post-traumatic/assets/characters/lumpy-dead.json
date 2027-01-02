@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"anim": "firstDeath",
+			"name": "firstDeath",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				50,
+				-50
+			]
+		},
+		{
+			"anim": "deathLoop",
+			"name": "s2_deathLoop",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				50,
+				-50
+			]
+		},
+		{
+			"anim": "deathConfirm",
+			"name": "s2_deathConfirm",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				50,
+				-50
+			]
+		}
+	],
+	"image": "characters/Lumpy/default/Death_0,characters/Lumpy/default/Death_1",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "lumpi",
+	"position": [
+		-160,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": true,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		148.333,
+		398.333
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "lumpyDeath",
+	"fq_lib": "zombie",
+	"fq_flip": false
+}

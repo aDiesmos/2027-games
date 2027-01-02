@@ -1,0 +1,10 @@
+<TextureAtlas imagePath="Magic_Splash.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="Splash0000" x="0.25" y="0.25" width="54.25" height="49.25" frameX="7.25" frameY="1.75" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Splash0001" x="54.75" y="0.25" width="56.75" height="56" frameX="8.25" frameY="5.5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Splash0002" x="111.75" y="0.25" width="59.25" height="58.5" frameX="9" frameY="7" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Splash0003" x="171.25" y="0.25" width="61.25" height="57" frameX="10" frameY="8.25" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Splash0004" x="0.25" y="59" width="60.75" height="54.75" frameX="10.25" frameY="9.5" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Splash0005" x="61.25" y="59" width="59.25" height="50" frameX="8.75" frameY="9.25" frameWidth="38.5" frameHeight="39.25"/>
+	<SubTexture name="Splash0006" x="120.75" y="59" width="53" height="50" frameX="7.5" frameY="11.5" frameWidth="38.5" frameHeight="39.25"/>
+</TextureAtlas>

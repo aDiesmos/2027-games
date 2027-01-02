@@ -1,0 +1,246 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="elizabeth3.png" width="188.25" height="186.25">
+	<SubTexture name="maskmove30000" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-463.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30001" x="126.5" y="128.25" width="60" height="57.5" frameX="-465.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30002" x="0" y="0" width="64.5" height="62" frameX="-463.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30003" x="126.5" y="128.25" width="60" height="57.5" frameX="-465.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30004" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-462.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30005" x="126.5" y="128.25" width="60" height="57.5" frameX="-464.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30006" x="0" y="0" width="64.5" height="62" frameX="-461.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30007" x="126.5" y="128.25" width="60" height="57.5" frameX="-462.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30008" x="126.5" y="64.25" width="61.5" height="64" rotated="true" frameX="-459.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30009" x="126.5" y="128.25" width="60" height="57.5" frameX="-460.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30010" x="0" y="62" width="64.5" height="62" frameX="-457" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30011" x="126.5" y="128.25" width="60" height="57.5" frameX="-458" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30012" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-454.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30013" x="126.5" y="128.25" width="60" height="57.5" frameX="-454.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30014" x="0" y="0" width="64.5" height="62" frameX="-450.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30015" x="126.5" y="128.25" width="60" height="57.5" frameX="-451.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30016" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-447" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30017" x="126.5" y="128.25" width="60" height="57.5" frameX="-447" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30018" x="0" y="0" width="64.5" height="62" frameX="-442.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30019" x="126.5" y="128.25" width="60" height="57.5" frameX="-442.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30020" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-437.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30021" x="126.5" y="128.25" width="60" height="57.5" frameX="-437" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30022" x="0" y="0" width="64.5" height="62" frameX="-432" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30023" x="64.25" y="128.75" width="60" height="57.5" frameX="-431.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30024" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-426" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30025" x="64.25" y="128.75" width="60" height="57.5" frameX="-425" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30026" x="0" y="0" width="64.5" height="62" frameX="-419.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30027" x="64.25" y="128.75" width="60" height="57.5" frameX="-418" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30028" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-412.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30029" x="64.25" y="128.75" width="60" height="57.5" frameX="-410.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30030" x="0" y="0" width="64.5" height="62" frameX="-404.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30031" x="64.25" y="128.75" width="60" height="57.5" frameX="-403" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30032" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-396.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30033" x="64.25" y="128.75" width="60" height="57.5" frameX="-394.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30034" x="0" y="0" width="64.5" height="62" frameX="-387.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30035" x="64.25" y="128.75" width="60" height="57.5" frameX="-385.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30036" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-379" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30037" x="64.25" y="128.75" width="60" height="57.5" frameX="-376.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30038" x="0" y="0" width="64.5" height="62" frameX="-369" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30039" x="64.25" y="128.75" width="60" height="57.5" frameX="-366.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30040" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-359" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30041" x="64.25" y="128.75" width="60" height="57.5" frameX="-355.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30042" x="0" y="0" width="64.5" height="62" frameX="-348" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30043" x="64.25" y="128.75" width="60" height="57.5" frameX="-344.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30044" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-337" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30045" x="64.25" y="128.75" width="60" height="57.5" frameX="-333.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30046" x="0" y="0" width="64.5" height="62" frameX="-325" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30047" x="64.25" y="128.75" width="60" height="57.5" frameX="-321" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30048" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-312.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30049" x="64.25" y="128.75" width="60" height="57.5" frameX="-308.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30050" x="0" y="0" width="64.5" height="62" frameX="-299.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30051" x="64.25" y="128.75" width="60" height="57.5" frameX="-295.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30052" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-286.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30053" x="64.25" y="128.75" width="60" height="57.5" frameX="-281.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30054" x="0" y="0" width="64.5" height="62" frameX="-272.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30055" x="64.25" y="128.75" width="60" height="57.5" frameX="-267.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30056" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-258.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30057" x="64.25" y="128.75" width="60" height="57.5" frameX="-253" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30058" x="0" y="0" width="64.5" height="62" frameX="-243.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30059" x="64.25" y="128.75" width="60" height="57.5" frameX="-237.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30060" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-228" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30061" x="64.25" y="128.75" width="60" height="57.5" frameX="-222.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30062" x="0" y="0" width="64.5" height="62" frameX="-212.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30063" x="64.25" y="128.75" width="60" height="57.5" frameX="-207.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30064" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-198" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30065" x="64.25" y="128.75" width="60" height="57.5" frameX="-193" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30066" x="0" y="0" width="64.5" height="62" frameX="-183.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30067" x="64.25" y="128.75" width="60" height="57.5" frameX="-179" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30068" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-170.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30069" x="64.25" y="128.75" width="60" height="57.5" frameX="-165.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30070" x="0" y="0" width="64.5" height="62" frameX="-157" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30071" x="64.25" y="128.75" width="60" height="57.5" frameX="-152.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30072" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-144.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30073" x="64.25" y="128.75" width="60" height="57.5" frameX="-140.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30074" x="0" y="0" width="64.5" height="62" frameX="-132.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30075" x="64.25" y="128.75" width="60" height="57.5" frameX="-128.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30076" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-121" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30077" x="64.25" y="128.75" width="60" height="57.5" frameX="-117.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30078" x="0" y="0" width="64.5" height="62" frameX="-109.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30079" x="64.25" y="128.75" width="60" height="57.5" frameX="-106.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30080" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-99.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30081" x="64.25" y="128.75" width="60" height="57.5" frameX="-96.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30082" x="0" y="0" width="64.5" height="62" frameX="-89.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30083" x="126.5" y="128.25" width="60" height="57.5" frameX="-86.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30084" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-80" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30085" x="126.5" y="128.25" width="60" height="57.5" frameX="-77.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30086" x="0" y="0" width="64.5" height="62" frameX="-71" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30087" x="126.5" y="128.25" width="60" height="57.5" frameX="-69" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30088" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-62.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30089" x="126.5" y="128.25" width="60" height="57.5" frameX="-60.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30090" x="0" y="0" width="64.5" height="62" frameX="-54.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30091" x="126.5" y="128.25" width="60" height="57.5" frameX="-53.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30092" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-47.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30093" x="126.5" y="128.25" width="60" height="57.5" frameX="-46.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30094" x="0" y="0" width="64.5" height="62" frameX="-40.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30095" x="126.5" y="128.25" width="60" height="57.5" frameX="-39.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30096" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-34.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30097" x="126.5" y="128.25" width="60" height="57.5" frameX="-33.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30098" x="0" y="0" width="64.5" height="62" frameX="-28.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30099" x="126.5" y="128.25" width="60" height="57.5" frameX="-28" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30100" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-23.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30101" x="126.5" y="128.25" width="60" height="57.5" frameX="-23" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30102" x="0" y="0" width="64.5" height="62" frameX="-18.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30103" x="126.5" y="128.25" width="60" height="57.5" frameX="-18.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30104" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-14.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30105" x="126.5" y="128.25" width="60" height="57.5" frameX="-14.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30106" x="0" y="0" width="64.5" height="62" frameX="-10.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30107" x="126.5" y="128.25" width="60" height="57.5" frameX="-11.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30108" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-7.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30109" x="126.5" y="128.25" width="60" height="57.5" frameX="-8.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30110" x="0" y="0" width="64.5" height="62" frameX="-5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30111" x="126.5" y="128.25" width="60" height="57.5" frameX="-6" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30112" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-3" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30113" x="126.5" y="128.25" width="60" height="57.5" frameX="-4.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30114" x="0" y="0" width="64.5" height="62" frameX="-1.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30115" x="126.5" y="128.25" width="60" height="57.5" frameX="-3" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30116" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-0.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30117" x="126.5" y="128.25" width="60" height="57.5" frameX="-2.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30118" x="64.5" y="64.5" width="62" height="64.25" rotated="true" frameX="0" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30119" x="126.5" y="128.25" width="60" height="57.5" frameX="-2" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30120" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-0.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30121" x="126.5" y="128.25" width="60" height="57.5" frameX="-2.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30122" x="0" y="0" width="64.5" height="62" frameX="-0.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30123" x="126.5" y="128.25" width="60" height="57.5" frameX="-3" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30124" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-1.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30125" x="126.5" y="128.25" width="60" height="57.5" frameX="-4.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30126" x="0" y="0" width="64.5" height="62" frameX="-2.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30127" x="126.5" y="128.25" width="60" height="57.5" frameX="-6" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30128" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30129" x="126.5" y="128.25" width="60" height="57.5" frameX="-8.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30130" x="0" y="0" width="64.5" height="62" frameX="-7.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30131" x="126.5" y="128.25" width="60" height="57.5" frameX="-11.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30132" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-10.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30133" x="126.5" y="128.25" width="60" height="57.5" frameX="-14.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30134" x="0" y="0" width="64.5" height="62" frameX="-14.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30135" x="126.5" y="128.25" width="60" height="57.5" frameX="-18.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30136" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-18.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30137" x="126.5" y="128.25" width="60" height="57.5" frameX="-22.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30138" x="0" y="0" width="64.5" height="62" frameX="-23" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30139" x="126.5" y="128.25" width="60" height="57.5" frameX="-27.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30140" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-28.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30141" x="126.5" y="128.25" width="60" height="57.5" frameX="-33" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30142" x="0" y="0" width="64.5" height="62" frameX="-33.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30143" x="126.5" y="128.25" width="60" height="57.5" frameX="-39" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30144" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-40" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30145" x="126.5" y="128.25" width="60" height="57.5" frameX="-45.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30146" x="0" y="0" width="64.5" height="62" frameX="-46.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30147" x="126.5" y="128.25" width="60" height="57.5" frameX="-52.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30148" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-54" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30149" x="126.5" y="128.25" width="60" height="57.5" frameX="-60" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30150" x="0" y="0" width="64.5" height="62" frameX="-61.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30151" x="126.5" y="128.25" width="60" height="57.5" frameX="-67.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30152" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-70" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30153" x="126.5" y="128.25" width="60" height="57.5" frameX="-76.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30154" x="0" y="0" width="64.5" height="62" frameX="-78.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30155" x="126.5" y="128.25" width="60" height="57.5" frameX="-85.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30156" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-88" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30157" x="64.25" y="128.75" width="60" height="57.5" frameX="-95" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30158" x="0" y="0" width="64.5" height="62" frameX="-97.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30159" x="64.25" y="128.75" width="60" height="57.5" frameX="-105" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30160" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-108.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30161" x="64.25" y="128.75" width="60" height="57.5" frameX="-115.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30162" x="0" y="0" width="64.5" height="62" frameX="-118.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30163" x="64.25" y="128.75" width="60" height="57.5" frameX="-126.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30164" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-130.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30165" x="64.25" y="128.75" width="60" height="57.5" frameX="-138.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30166" x="0" y="0" width="64.5" height="62" frameX="-142" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30167" x="64.25" y="128.75" width="60" height="57.5" frameX="-150.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30168" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-154.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30169" x="64.25" y="128.75" width="60" height="57.5" frameX="-163" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30170" x="0" y="0" width="64.5" height="62" frameX="-167.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30171" x="64.25" y="128.75" width="60" height="57.5" frameX="-176.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30172" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-180.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30173" x="64.25" y="128.75" width="60" height="57.5" frameX="-189.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30174" x="0" y="0" width="64.5" height="62" frameX="-194.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30175" x="64.25" y="128.75" width="60" height="57.5" frameX="-204" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30176" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-209.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30177" x="64.25" y="128.75" width="60" height="57.5" frameX="-218.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30178" x="0" y="0" width="64.5" height="62" frameX="-224" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30179" x="64.25" y="128.75" width="60" height="57.5" frameX="-234" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30180" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-239.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30181" x="64.25" y="128.75" width="60" height="57.5" frameX="-249" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30182" x="0" y="0" width="64.5" height="62" frameX="-254.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30183" x="64.25" y="128.75" width="60" height="57.5" frameX="-263.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30184" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-269" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30185" x="64.25" y="128.75" width="60" height="57.5" frameX="-278" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30186" x="0" y="0" width="64.5" height="62" frameX="-282.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30187" x="64.25" y="128.75" width="60" height="57.5" frameX="-291.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30188" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-296.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30189" x="64.25" y="128.75" width="60" height="57.5" frameX="-304.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30190" x="0" y="0" width="64.5" height="62" frameX="-309" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30191" x="64.25" y="128.75" width="60" height="57.5" frameX="-317.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30192" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-321.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30193" x="64.25" y="128.75" width="60" height="57.5" frameX="-329.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30194" x="0" y="0" width="64.5" height="62" frameX="-333" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30195" x="64.25" y="128.75" width="60" height="57.5" frameX="-341" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30196" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-344.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30197" x="64.25" y="128.75" width="60" height="57.5" frameX="-352.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30198" x="0" y="0" width="64.5" height="62" frameX="-355.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30199" x="64.25" y="128.75" width="60" height="57.5" frameX="-362.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30200" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-365.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30201" x="64.25" y="128.75" width="60" height="57.5" frameX="-372.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30202" x="0" y="0" width="64.5" height="62" frameX="-375.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30203" x="64.25" y="128.75" width="60" height="57.5" frameX="-382.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30204" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-385" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30205" x="64.25" y="128.75" width="60" height="57.5" frameX="-391.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30206" x="0" y="0" width="64.5" height="62" frameX="-393.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30207" x="64.25" y="128.75" width="60" height="57.5" frameX="-400" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30208" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-402" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30209" x="64.25" y="128.75" width="60" height="57.5" frameX="-407.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30210" x="0" y="0" width="64.5" height="62" frameX="-409.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30211" x="64.25" y="128.75" width="60" height="57.5" frameX="-415.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30212" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-416.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30213" x="64.25" y="128.75" width="60" height="57.5" frameX="-422.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30214" x="0" y="0" width="64.5" height="62" frameX="-423.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30215" x="64.25" y="128.75" width="60" height="57.5" frameX="-428.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30216" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-429.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30217" x="126.5" y="128.25" width="60" height="57.5" frameX="-434.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30218" x="0" y="0" width="64.5" height="62" frameX="-435.25" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30219" x="126.5" y="128.25" width="60" height="57.5" frameX="-440" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30220" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-440.5" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30221" x="126.5" y="128.25" width="60" height="57.5" frameX="-445" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30222" x="0" y="62" width="64.5" height="62" frameX="-445" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30223" x="126.5" y="128.25" width="60" height="57.5" frameX="-449.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30224" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-449.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30225" x="126.5" y="128.25" width="60" height="57.5" frameX="-453.25" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30226" x="0" y="62" width="64.5" height="62" frameX="-452.75" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30227" x="126.5" y="128.25" width="60" height="57.5" frameX="-456.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30228" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-456" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30229" x="126.5" y="128.25" width="60" height="57.5" frameX="-459.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30230" x="0" y="124" width="64.25" height="62" frameX="-458.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30231" x="126.5" y="128.25" width="60" height="57.5" frameX="-461.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30232" x="126.5" y="64.25" width="61.5" height="64" rotated="true" frameX="-460.75" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30233" x="126.5" y="128.25" width="60" height="57.5" frameX="-463.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30234" x="0" y="62" width="64.5" height="62" frameX="-462" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30235" x="126.5" y="128.25" width="60" height="57.5" frameX="-464.75" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30236" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-463.25" frameY="-0.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30237" x="126.5" y="128.25" width="60" height="57.5" frameX="-465.5" frameY="-2.25" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30238" x="64.5" y="0" width="62" height="64.5" rotated="true" frameX="-463.5" frameY="0" frameWidth="528" frameHeight="62"/>
+	<SubTexture name="maskmove30239" x="126.5" y="0" width="61.75" height="64.25" rotated="true" frameX="-463.75" frameY="0" frameWidth="528" frameHeight="62"/>
+</TextureAtlas>

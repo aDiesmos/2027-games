@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"anim": "deathConfirm",
+			"name": "BF Dead confirm",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				90,
+				-253
+			]
+		},
+		{
+			"anim": "deathLoop",
+			"name": "BF Dead Loop",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				90,
+				-253
+			]
+		},
+		{
+			"anim": "firstDeath",
+			"name": "BF dies",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				90,
+				-253
+			]
+		}
+	],
+	"image": "characters/Fliqpy/wammy/Gameover_Eyes",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "bf",
+	"position": [
+		-362.5,
+		177.5
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		0,
+		198,
+		255
+	],
+	"fq_camera": [
+		0,
+		0
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": false,
+	"fq_death": "lampDeath",
+	"fq_lib": "wammy",
+	"fq_flip": true
+}

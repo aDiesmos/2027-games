@@ -1,0 +1,296 @@
+<TextureAtlas imagePath="Fliqpy_Burned_Screams.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="s2_FLIQPY INTRO0000" x="0.25" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0001" x="136" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0002" x="271.75" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0003" x="407.5" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0004" x="543.25" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0005" x="679" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0006" x="814.75" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0007" x="950.5" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0008" x="1086.25" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0009" x="1222" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0010" x="1357.75" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0011" x="1493.5" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0012" x="1629.25" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0013" x="1765" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0014" x="1900.75" y="0.25" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0015" x="0.25" y="107.5" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0016" x="136" y="107.5" width="135.5" height="107" frameX="-4.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0017" x="271.75" y="107.5" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0018" x="407.5" y="107.5" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0019" x="543.25" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0020" x="679" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0021" x="814.75" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0022" x="950.5" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0023" x="543.25" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0024" x="679" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0025" x="814.75" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0026" x="950.5" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0027" x="543.25" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0028" x="679" y="107.5" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0029" x="1086.25" y="107.5" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0030" x="1222" y="107.5" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0031" x="1357.75" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0032" x="1493.5" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0033" x="1629.25" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0034" x="1765" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0035" x="1357.75" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0036" x="1493.5" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0037" x="1629.25" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0038" x="1765" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0039" x="1357.75" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0040" x="1493.5" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0041" x="1629.25" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0042" x="1900.75" y="107.5" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0043" x="0.25" y="214.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0044" x="136" y="214.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0045" x="271.75" y="214.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0046" x="407.5" y="214.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0047" x="543.25" y="214.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0048" x="679" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0049" x="814.75" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0050" x="950.5" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0051" x="1086.25" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0052" x="1222" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0053" x="1357.75" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0054" x="1493.5" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0055" x="1086.25" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0056" x="1222" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0057" x="1357.75" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0058" x="1629.25" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0059" x="1765" y="214.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0060" x="1900.75" y="214.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0061" x="0.25" y="321.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0062" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0063" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0064" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0065" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0066" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0067" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0068" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0069" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0070" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0071" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0072" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0073" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0074" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0075" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0076" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0077" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0078" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0079" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0080" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0081" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0082" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0083" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0084" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0085" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0086" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0087" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0088" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0089" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0090" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0091" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0092" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0093" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0094" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0095" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0096" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0097" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0098" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0099" x="271.75" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0100" x="407.5" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0101" x="543.25" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0102" x="136" y="321.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0103" x="679" y="321.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0104" x="814.75" y="321.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0105" x="950.5" y="321.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0106" x="1086.25" y="321.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0107" x="1222" y="321.75" width="135.5" height="115.75" frameX="-4.75" frameY="-7.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0108" x="1357.75" y="321.75" width="135.5" height="113" frameX="-4.75" frameY="-10.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0109" x="1493.5" y="321.75" width="135.5" height="110.25" frameX="-4.75" frameY="-13" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0110" x="1629.25" y="321.75" width="135.5" height="107.75" frameX="-4.75" frameY="-15.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0111" x="1765" y="321.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0112" x="1900.75" y="321.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0113" x="1900.75" y="321.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0114" x="0.25" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0115" x="136" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0116" x="271.75" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0117" x="407.5" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0118" x="0.25" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0119" x="543.25" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0120" x="679" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0121" x="407.5" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0122" x="814.75" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0123" x="136" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0124" x="679" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0125" x="950.5" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0126" x="0.25" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0127" x="136" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0128" x="271.75" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0129" x="407.5" y="437.75" width="135.5" height="106" frameX="-4.75" frameY="-17.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0130" x="1086.25" y="437.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0131" x="1222" y="437.75" width="135.5" height="106.5" frameX="-4.75" frameY="-16.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0132" x="1357.75" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0133" x="1493.5" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0134" x="1629.25" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0135" x="1765" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0136" x="1357.75" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0137" x="1900.75" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0138" x="0.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0139" x="1765" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0140" x="136" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0141" x="1493.5" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0142" x="0.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0143" x="271.75" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0144" x="1357.75" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0145" x="1493.5" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0146" x="1629.25" y="437.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0147" x="407.5" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0148" x="543.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0149" x="679" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0150" x="814.75" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0151" x="950.5" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0152" x="1086.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0153" x="1222" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0154" x="1357.75" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0155" x="1493.5" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0156" x="1629.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0157" x="1765" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0158" x="1900.75" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0159" x="1493.5" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0160" x="1629.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0161" x="1765" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0162" x="1900.75" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0163" x="1493.5" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0164" x="1629.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0165" x="1765" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0166" x="1900.75" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0167" x="1493.5" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0168" x="1629.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0169" x="1765" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0170" x="1900.75" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0171" x="1493.5" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0172" x="1629.25" y="544.75" width="135.5" height="106.75" frameX="-4.75" frameY="-16.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0173" x="0.25" y="651.75" width="135.25" height="104.5" frameX="-5" frameY="-18.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0174" x="135.75" y="651.75" width="135.25" height="104.5" frameX="-5" frameY="-18.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0175" x="271.25" y="651.75" width="128.25" height="105.75" frameX="-20.25" frameY="-17.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0176" x="399.75" y="651.75" width="128.25" height="105.75" frameX="-20.25" frameY="-17.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0177" x="528.25" y="651.75" width="152" height="118.25" frameX="-17" frameY="-5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0178" x="680.5" y="651.75" width="148.75" height="113" frameX="-19.25" frameY="-10.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0179" x="829.5" y="651.75" width="148" height="113" frameX="-19.25" frameY="-10.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0180" x="977.75" y="651.75" width="147.5" height="110" frameX="-17.75" frameY="-13.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0181" x="1125.5" y="651.75" width="146.75" height="110" frameX="-17.75" frameY="-13.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0182" x="1272.5" y="651.75" width="144.25" height="110.75" frameX="-16.75" frameY="-12.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0183" x="1417" y="651.75" width="141.75" height="110.75" frameX="-16.75" frameY="-12.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0184" x="1559" y="651.75" width="141.5" height="110.5" frameX="-17" frameY="-12.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0185" x="1700.75" y="651.75" width="141.5" height="110.5" frameX="-17" frameY="-12.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0186" x="1842.5" y="651.75" width="141.5" height="110.75" frameX="-17" frameY="-12.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0187" x="0.25" y="770.25" width="141.5" height="110.75" frameX="-17" frameY="-12.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0188" x="142" y="770.25" width="141.75" height="110.75" frameX="-16.75" frameY="-12.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0189" x="284" y="770.25" width="141.75" height="110.75" frameX="-16.75" frameY="-12.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0190" x="426" y="770.25" width="141.5" height="110.5" frameX="-17" frameY="-12.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0191" x="567.75" y="770.25" width="141.5" height="110.5" frameX="-17" frameY="-12.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY INTRO0192" x="709.5" y="770.25" width="141.5" height="110.75" frameX="-17" frameY="-12.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10000" x="0.25" y="1272.75" width="133" height="126" frameX="-2.75" frameY="2.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10001" x="133.5" y="1272.75" width="131" height="122.5" frameX="-3.75" frameY="-0.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10002" x="851.25" y="770.25" width="132" height="116.75" frameX="-4" frameY="-6.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10003" x="983.5" y="770.25" width="129.75" height="113.75" frameX="-4" frameY="-9.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10004" x="1113.5" y="770.25" width="131" height="108.5" frameX="-2.75" frameY="-14.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10005" x="1244.75" y="770.25" width="130.5" height="108.75" frameX="-2.75" frameY="-14.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10006" x="1375.5" y="770.25" width="127" height="115.5" frameX="-8" frameY="-7.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10007" x="1502.75" y="770.25" width="126" height="114.75" frameX="-9" frameY="-8.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10008" x="1629" y="770.25" width="119" height="113.25" frameX="-11.25" frameY="-9.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10009" x="1748.25" y="770.25" width="120.25" height="114" frameX="-10" frameY="-9" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10010" x="1868.75" y="770.25" width="116.5" height="111" frameX="-14" frameY="-12" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10011" x="0.25" y="887.25" width="115.5" height="110.25" frameX="-15" frameY="-12.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10012" x="116" y="887.25" width="115" height="109" frameX="-15.25" frameY="-14" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10013" x="231.25" y="887.25" width="116.25" height="109.75" frameX="-14" frameY="-13.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10014" x="347.75" y="887.25" width="114.75" height="109.75" frameX="-14.25" frameY="-13.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10015" x="462.75" y="887.25" width="113.75" height="109" frameX="-15.25" frameY="-14" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10016" x="576.75" y="887.25" width="116.5" height="106.75" frameX="-13.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10017" x="693.5" y="887.25" width="116.75" height="107" frameX="-13.5" frameY="-16" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10018" x="810.5" y="887.25" width="127.25" height="108.75" frameX="-2.25" frameY="-14.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10019" x="938" y="887.25" width="126" height="108.75" frameX="-3.5" frameY="-14.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10020" x="1064.25" y="887.25" width="136.25" height="113.5" frameX="5" frameY="-9.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10021" x="1200.75" y="887.25" width="136.5" height="113.5" frameX="5.75" frameY="-9.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10022" x="1337.5" y="887.25" width="141.25" height="118.75" frameX="9.25" frameY="-6.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10023" x="1479" y="887.25" width="142" height="117.75" frameX="10" frameY="-6.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10024" x="1621.25" y="887.25" width="141.25" height="124" frameX="10" frameY="-5.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10025" x="1762.75" y="887.25" width="141.5" height="123.25" frameX="10.75" frameY="-5.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10026" x="1904.5" y="887.25" width="137.75" height="126" frameX="7.25" frameY="-4" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10027" x="0.25" y="1013.5" width="137" height="126.75" frameX="6.5" frameY="-4" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10028" x="137.5" y="1013.5" width="136.75" height="127.5" frameX="6.25" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10029" x="274.5" y="1013.5" width="137.5" height="126.5" frameX="7" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10030" x="412.25" y="1013.5" width="135.25" height="127.75" frameX="4.75" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10031" x="547.75" y="1013.5" width="134.5" height="128.75" frameX="4" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10032" x="682.5" y="1013.5" width="135.5" height="128" frameX="5" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10033" x="818.25" y="1013.5" width="136.25" height="127" frameX="5.75" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10034" x="954.75" y="1013.5" width="136.25" height="127.5" frameX="5.75" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10035" x="1091.25" y="1013.5" width="135.5" height="128.5" frameX="5" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10036" x="1227" y="1013.5" width="135.5" height="128" frameX="5" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10037" x="1362.75" y="1013.5" width="136.25" height="127" frameX="5.75" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10038" x="1499.25" y="1013.5" width="136.5" height="127.5" frameX="5.75" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10039" x="1636" y="1013.5" width="135.75" height="128.5" frameX="5" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10040" x="1772" y="1013.5" width="138.5" height="128" frameX="5" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10041" x="0.25" y="1142.5" width="138.75" height="127" frameX="5.75" frameY="-3.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10042" x="139.25" y="1142.5" width="135" height="128" frameX="5.75" frameY="-2.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10043" x="274.5" y="1142.5" width="134.5" height="128.5" frameX="5" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10044" x="409.25" y="1142.5" width="133.75" height="130" frameX="5" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10045" x="543.25" y="1142.5" width="134.5" height="129" frameX="5.75" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10046" x="678" y="1142.5" width="135.25" height="129" frameX="5.75" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10047" x="813.5" y="1142.5" width="134.75" height="130" frameX="5" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10048" x="948.5" y="1142.5" width="136" height="126.5" frameX="6.5" frameY="-2.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10049" x="1084.75" y="1142.5" width="135.75" height="126.25" frameX="6.25" frameY="-2.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10050" x="1220.75" y="1142.5" width="135.25" height="124" frameX="4" frameY="-2.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10051" x="1356.25" y="1142.5" width="135.5" height="124" frameX="4" frameY="-2.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10052" x="1492" y="1142.5" width="139.25" height="128" frameX="2.75" frameY="5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10053" x="1631.5" y="1142.5" width="136.25" height="124" frameX="2.75" frameY="1" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10054" x="1768" y="1142.5" width="133.5" height="129.25" frameX="-5.75" frameY="6.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 10055" x="1901.75" y="1142.5" width="127.75" height="112.75" frameX="-5.75" frameY="-10.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20000" x="0.25" y="1272.75" width="133" height="126" frameX="-2.75" frameY="2.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20001" x="133.5" y="1272.75" width="131" height="122.5" frameX="-3.75" frameY="-0.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20002" x="0.25" y="1272.75" width="133" height="126" frameX="-2.75" frameY="2.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20003" x="133.5" y="1272.75" width="131" height="122.5" frameX="-3.75" frameY="-0.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20004" x="264.75" y="1272.75" width="132" height="116.75" frameX="-4" frameY="-6.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20005" x="397" y="1272.75" width="129.25" height="113.75" frameX="-4" frameY="-9.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20006" x="526.5" y="1272.75" width="113.5" height="107" frameX="-13.75" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20007" x="640.25" y="1272.75" width="113.75" height="107" frameX="-13.5" frameY="-16.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20008" x="754.25" y="1272.75" width="124.5" height="109" frameX="-2.25" frameY="-14.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20009" x="879" y="1272.75" width="130.5" height="113.75" frameX="5" frameY="-9.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20010" x="1009.75" y="1272.75" width="131.5" height="113.75" frameX="6" frameY="-9.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20011" x="1141.5" y="1272.75" width="134.75" height="119" frameX="9.25" frameY="-6.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20012" x="1276.5" y="1272.75" width="135.5" height="118" frameX="10" frameY="-6.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20013" x="1412.25" y="1272.75" width="135.5" height="124.25" frameX="10" frameY="-5.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20014" x="1548" y="1272.75" width="136.25" height="123.25" frameX="10.75" frameY="-5.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20015" x="1684.5" y="1272.75" width="132.75" height="126" frameX="7.25" frameY="-4" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20016" x="1817.5" y="1272.75" width="132" height="127" frameX="6.5" frameY="-4" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20017" x="0.25" y="1400" width="131.75" height="127.25" frameX="6.25" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20018" x="132.25" y="1400" width="132.5" height="126.5" frameX="7" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20019" x="265" y="1400" width="130.25" height="127.75" frameX="4.75" frameY="-3.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20020" x="395.5" y="1400" width="129.5" height="128.75" frameX="4" frameY="-3.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20021" x="525.25" y="1400" width="130.5" height="127.75" frameX="5" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20022" x="656" y="1400" width="131.5" height="127" frameX="6" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20023" x="787.75" y="1400" width="131.25" height="127.25" frameX="5.75" frameY="-3.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20024" x="919.25" y="1400" width="130.5" height="128.25" frameX="5" frameY="-3.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20025" x="1050" y="1400" width="130.5" height="127.75" frameX="5" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20026" x="1180.75" y="1400" width="131.5" height="127" frameX="6" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20027" x="1312.5" y="1400" width="131.25" height="127.25" frameX="5.75" frameY="-3.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20028" x="1444" y="1400" width="130.5" height="128.25" frameX="5" frameY="-3.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20029" x="1574.75" y="1400" width="130.5" height="127.75" frameX="5" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20030" x="1705.5" y="1400" width="131.5" height="127" frameX="6" frameY="-3.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20031" x="1837.25" y="1400" width="131.25" height="128" frameX="5.75" frameY="-2.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20032" x="0.25" y="1529" width="130.5" height="128.5" frameX="5" frameY="-3" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20033" x="131" y="1529" width="130.5" height="130" frameX="5" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20034" x="261.75" y="1529" width="131.5" height="129.25" frameX="6" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20035" x="393.5" y="1529" width="131.25" height="129" frameX="5.75" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20036" x="525" y="1529" width="130.5" height="130" frameX="5" frameY="-1.5" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20037" x="655.75" y="1529" width="132" height="126.5" frameX="6.5" frameY="-2.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20038" x="788" y="1529" width="132" height="126.5" frameX="6.5" frameY="-2.25" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20039" x="920.25" y="1529" width="137.5" height="124" frameX="4" frameY="-2.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20040" x="1058" y="1529" width="137.5" height="124" frameX="4" frameY="-2.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20041" x="1195.75" y="1529" width="139" height="128" frameX="2.75" frameY="4.75" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20042" x="1335" y="1529" width="137.75" height="124.25" frameX="2.75" frameY="1" frameWidth="164.25" frameHeight="118.25"/>
+	<SubTexture name="s2_FLIQPY SCREAM 20043" x="1473" y="1529" width="133.5" height="129.25" frameX="-5.75" frameY="6" frameWidth="164.25" frameHeight="118.25"/>
+</TextureAtlas>

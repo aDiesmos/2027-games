@@ -1,0 +1,265 @@
+<TextureAtlas imagePath="Flippy_Wammy_Phase0_Hand.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0000" x="0.25" y="0.25" width="59.5" height="47" frameX="-17.5" frameY="-145.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0001" x="0.25" y="0.25" width="59.5" height="47" frameX="-17.5" frameY="-145.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0002" x="60" y="0.25" width="57.25" height="48" frameX="-17" frameY="-145.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0003" x="60" y="0.25" width="57.25" height="48" frameX="-17" frameY="-145.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0004" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0005" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0006" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0007" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0008" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0009" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0010" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0011" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0012" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0013" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0014" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0015" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0016" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0017" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0018" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE NORMAL0019" x="117.5" y="0.25" width="57.25" height="48" frameX="-16.25" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0000" x="175" y="0.25" width="59.5" height="47" frameX="-17.25" frameY="-145.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0001" x="175" y="0.25" width="59.5" height="47" frameX="-17.25" frameY="-145.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0002" x="234.75" y="0.25" width="57.25" height="48" frameX="-16.75" frameY="-145.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0003" x="234.75" y="0.25" width="57.25" height="48" frameX="-16.75" frameY="-145.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0004" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0005" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0006" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0007" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0008" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0009" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0010" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0011" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0012" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0013" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0014" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0015" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0016" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0017" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0018" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS IDLE MISS0019" x="234.75" y="0.25" width="57.25" height="48" frameX="-16" frameY="-145" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0000" x="292.25" y="0.25" width="48.5" height="93.75" frameX="-36" frameY="-101.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0001" x="292.25" y="0.25" width="48.5" height="93.75" frameX="-36" frameY="-101.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0002" x="341" y="0.25" width="48.75" height="93.75" frameX="-34.75" frameY="-98.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0003" x="341" y="0.25" width="48.75" height="93.75" frameX="-34.75" frameY="-98.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0004" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0005" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0006" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0007" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0008" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0009" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0010" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0011" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0012" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0013" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0014" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0015" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0016" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0017" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0018" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING MISS0019" x="390" y="0.25" width="49" height="93.5" frameX="-34.25" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0000" x="439.25" y="0.25" width="48.5" height="93.75" frameX="-36.25" frameY="-101.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0001" x="439.25" y="0.25" width="48.5" height="93.75" frameX="-36.25" frameY="-101.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0002" x="0.25" y="94.25" width="48.75" height="93.75" frameX="-35" frameY="-98.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0003" x="0.25" y="94.25" width="48.75" height="93.75" frameX="-35" frameY="-98.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0004" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0005" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0006" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0007" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0008" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0009" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0010" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0011" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0012" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0013" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0014" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0015" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0016" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0017" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0018" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY DOWN HANDS SING NORMAL0019" x="49.25" y="94.25" width="49" height="93.75" frameX="-34.5" frameY="-98.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0000" x="98.5" y="94.25" width="41.75" height="38.25" frameX="-127" frameY="-163.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0001" x="98.5" y="94.25" width="41.75" height="38.25" frameX="-127" frameY="-163.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0002" x="140.5" y="94.25" width="40.75" height="38.25" frameX="-128.5" frameY="-160.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0003" x="140.5" y="94.25" width="40.75" height="38.25" frameX="-128.5" frameY="-160.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0004" x="181.5" y="94.25" width="40.25" height="38.75" frameX="-128.75" frameY="-160.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0005" x="181.5" y="94.25" width="40.25" height="38.75" frameX="-128.75" frameY="-160.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0006" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0007" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0008" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0009" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0010" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0011" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0012" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0013" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0014" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0015" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0016" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0017" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0018" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0019" x="222" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-154.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0020" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY IDLE HANDS0021" x="264" y="94.25" width="41.75" height="37.5" frameX="-128" frameY="-155.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0000" x="306" y="94.25" width="42.75" height="40.5" frameX="-111.75" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0001" x="306" y="94.25" width="42.75" height="40.5" frameX="-111.75" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0002" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0003" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0004" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0005" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0006" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0007" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0008" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0009" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0010" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0011" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0012" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0013" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0014" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0015" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0016" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0017" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0018" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE NORMAL0019" x="349" y="94.25" width="42.25" height="41" frameX="-113.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0000" x="391.5" y="94.25" width="43" height="40.5" frameX="-111.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0001" x="391.5" y="94.25" width="43" height="40.5" frameX="-111.5" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0002" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0003" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0004" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0005" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0006" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0007" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0008" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0009" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0010" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0011" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0012" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0013" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0014" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0015" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0016" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0017" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0018" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS IDLE MISS0019" x="434.75" y="94.25" width="42.25" height="41" frameX="-113.25" frameY="-156.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0000" x="0.25" y="188.25" width="55" height="45.25" frameX="-92.5" frameY="-158.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0001" x="0.25" y="188.25" width="55" height="45.25" frameX="-92.5" frameY="-158.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0002" x="55.5" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0003" x="55.5" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0004" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0005" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0006" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0007" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0008" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0009" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0010" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0011" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0012" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0013" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0014" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0015" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0016" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0017" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0018" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING MISS0019" x="110.75" y="188.25" width="55" height="43.75" frameX="-92.75" frameY="-159.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0000" x="166" y="188.25" width="54.75" height="45.25" frameX="-92.5" frameY="-158.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0001" x="166" y="188.25" width="54.75" height="45.25" frameX="-92.5" frameY="-158.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0002" x="221" y="188.25" width="55" height="43.5" frameX="-92.75" frameY="-159.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0003" x="221" y="188.25" width="55" height="43.5" frameX="-92.75" frameY="-159.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0004" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0005" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0006" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0007" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0008" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0009" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0010" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0011" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0012" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0013" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0014" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0015" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0016" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0017" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0018" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY LEFT HANDS SING NORMAL0019" x="276.25" y="188.25" width="55" height="44" frameX="-92.75" frameY="-159" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0000" x="331.5" y="188.25" width="55.75" height="61" frameX="-18.75" frameY="-69.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0001" x="331.5" y="188.25" width="55.75" height="61" frameX="-18.75" frameY="-69.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0002" x="387.5" y="188.25" width="52.25" height="64.75" frameX="-22" frameY="-72.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0003" x="387.5" y="188.25" width="52.25" height="64.75" frameX="-22" frameY="-72.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0004" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0005" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0006" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0007" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0008" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0009" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0010" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0011" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0012" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0013" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0014" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0015" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0016" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0017" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0018" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE NORMAL0019" x="440" y="188.25" width="51.75" height="65.25" frameX="-22.5" frameY="-73" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0000" x="0.25" y="253.75" width="55.75" height="61" frameX="-18.75" frameY="-69.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0001" x="0.25" y="253.75" width="55.75" height="61" frameX="-18.75" frameY="-69.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0002" x="56.25" y="253.75" width="52.25" height="64.75" frameX="-22" frameY="-72.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0003" x="56.25" y="253.75" width="52.25" height="64.75" frameX="-22" frameY="-72.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0004" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0005" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0006" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0007" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0008" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0009" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0010" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0011" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0012" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0013" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0014" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0015" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0016" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0017" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0018" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY RIGHT HANDS IDLE MISS0019" x="108.75" y="253.75" width="51.75" height="65" frameX="-22.5" frameY="-73.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0000" x="160.75" y="253.75" width="138.5" height="74.25" frameX="-49.75" frameY="-122.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0001" x="160.75" y="253.75" width="138.5" height="74.25" frameX="-49.75" frameY="-122.5" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0002" x="299.5" y="253.75" width="139.75" height="72.25" frameX="-48.75" frameY="-126.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0003" x="299.5" y="253.75" width="139.75" height="72.25" frameX="-48.75" frameY="-126.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0004" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0005" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0006" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0007" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0008" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0009" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0010" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0011" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0012" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0013" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0014" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0015" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0016" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0017" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0018" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING MISS0019" x="0.25" y="328.25" width="139.75" height="72.25" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0000" x="140.25" y="328.25" width="138.25" height="74" frameX="-50" frameY="-122.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0001" x="140.25" y="328.25" width="138.25" height="74" frameX="-50" frameY="-122.75" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0002" x="278.75" y="328.25" width="139.75" height="72" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0003" x="278.75" y="328.25" width="139.75" height="72" frameX="-48.75" frameY="-127" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0004" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0005" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0006" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0007" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0008" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0009" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0010" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0011" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0012" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0013" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0014" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0015" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0016" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0017" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0018" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+	<SubTexture name="FLIPPY UP HANDS SING NORMAL0019" x="0.25" y="402.5" width="139.75" height="72.25" frameX="-48.75" frameY="-127.25" frameWidth="194.25" frameHeight="217.75"/>
+</TextureAtlas>

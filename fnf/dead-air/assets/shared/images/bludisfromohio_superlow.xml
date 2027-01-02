@@ -1,0 +1,40 @@
+<?xml version="0.25" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="bludisfromohio.png" width="1301.25" height="1058.75">
+	<SubTexture name="grimace0000" x="0" y="0" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0001" x="0" y="151.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0002" x="260.25" y="0" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0003" x="260.25" y="151.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0004" x="0" y="302.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0005" x="260.25" y="302.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0006" x="0" y="453.75" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0007" x="260.25" y="453.75" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0008" x="520.5" y="0" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0009" x="520.5" y="151.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0010" x="520.5" y="302.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0011" x="520.5" y="453.75" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0012" x="0" y="605" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0013" x="260.25" y="605" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0014" x="520.5" y="605" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0015" x="0" y="756.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0016" x="260.25" y="756.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0017" x="520.5" y="756.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0018" x="780.75" y="0" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0019" x="780.75" y="151.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0020" x="780.75" y="302.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0021" x="780.75" y="453.75" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0022" x="780.75" y="605" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0023" x="780.75" y="756.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0024" x="0" y="907.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0025" x="260.25" y="907.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0026" x="520.5" y="907.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0027" x="780.75" y="907.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0028" x="1041" y="0" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0029" x="1041" y="151.25" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0030" x="1041" y="302.5" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0031" x="1041" y="453.75" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0032" x="1041" y="605" width="260.25" height="151.25" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+	<SubTexture name="grimace0033" x="1041" y="756.25" width="260.25" height="154.5" frameX="0" frameY="0" frameWidth="263" frameHeight="157.25"/>
+</TextureAtlas>

@@ -1,0 +1,30 @@
+<TextureAtlas imagePath="FakeAlert.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="Appear0000" x="0" y="0" width="178.75" height="47.5" frameX="10.75" frameY="-88.75" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0001" x="178.75" y="0" width="131.25" height="70.25" frameX="-4.75" frameY="-65.75" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0002" x="310" y="0" width="138" height="86.5" frameX="-34" frameY="-46.25" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0003" x="448" y="0" width="131.25" height="114.75" frameX="-29.5" frameY="-13.75" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0004" x="579.25" y="0" width="130.25" height="117" frameX="-28.25" frameY="-11" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0005" x="709.5" y="0" width="130" height="117" frameX="-28" frameY="-9.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0006" x="839.5" y="0" width="130" height="117.5" frameX="-28" frameY="-8.25" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0007" x="0" y="117.5" width="130" height="117" frameX="-28" frameY="-7.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0008" x="130" y="117.5" width="130" height="117" frameX="-28" frameY="-6.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0009" x="260" y="117.5" width="130" height="117.75" frameX="-28" frameY="-5.25" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0010" x="260" y="117.5" width="130" height="117.75" frameX="-28.25" frameY="-4.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0011" x="260" y="117.5" width="130" height="117.75" frameX="-28.25" frameY="-3.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0012" x="390" y="117.5" width="129.5" height="117.75" frameX="-28.25" frameY="-2.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0013" x="519.5" y="117.5" width="129.5" height="117.5" frameX="-28.25" frameY="-1.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0014" x="649" y="117.5" width="129.5" height="117.75" frameX="-28.25" frameY="-0.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0015" x="260" y="117.5" width="130" height="117.75" frameX="-28.25" frameY="0.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0016" x="260" y="117.5" width="130" height="117.75" frameX="-28.5" frameY="1.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0017" x="260" y="117.5" width="130" height="117.75" frameX="-28.5" frameY="2.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0018" x="778.5" y="117.5" width="129" height="118" frameX="-28.5" frameY="3.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0019" x="0" y="235.5" width="129" height="118.25" frameX="-28.5" frameY="4.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0020" x="129" y="235.5" width="129" height="118.25" frameX="-28.5" frameY="5.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0021" x="260" y="117.5" width="130" height="117.75" frameX="-28.5" frameY="6.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0022" x="260" y="117.5" width="130" height="117.75" frameX="-28.75" frameY="7.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0023" x="260" y="117.5" width="130" height="117.75" frameX="-28.75" frameY="8.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0024" x="260" y="117.5" width="130" height="117.75" frameX="-28.75" frameY="9.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0025" x="260" y="117.5" width="130" height="117.75" frameX="-28.75" frameY="10.5" frameWidth="182.75" frameHeight="148"/>
+	<SubTexture name="Appear0026" x="260" y="117.5" width="130" height="117.75" frameX="-28.75" frameY="11.75" frameWidth="182.75" frameHeight="148"/>
+</TextureAtlas>

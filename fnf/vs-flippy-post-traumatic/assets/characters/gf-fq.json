@@ -1,0 +1,119 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "GIRLFRIEND IDLE",
+			"fps": 26,
+			"loop": true,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "mime",
+			"name": "GIRLFRIEND MIME",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "hey",
+			"name": "GIRLFRIEND HEY",
+			"fps": 26,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceLeft",
+			"name": "GIRLFRIEND IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "danceRight",
+			"name": "GIRLFRIEND IDLE",
+			"fps": 26,
+			"loop": false,
+			"indices": [
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29
+			],
+			"offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "characters/Girlfriend/default/Default",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "gf",
+	"position": [
+		-80.588,
+		170
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		117,
+		255,
+		115
+	],
+	"fq_camera": [
+		283.793,
+		495.123
+	],
+	"fq_onRight": false,
+	"fq_singTime": 1,
+	"fq_danceIdle": true,
+	"fq_death": "fnf_loss_sfx",
+	"fq_lib": "fliqpy",
+	"fq_flip": false
+}

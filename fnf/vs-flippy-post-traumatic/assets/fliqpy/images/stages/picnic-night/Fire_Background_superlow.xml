@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Fire_BackGround.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="FIRE IDLE0000" x="0" y="0" width="397" height="117.25" frameX="-9.75" frameY="-52.75" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0001" x="397" y="0" width="402" height="119.75" frameX="-5.5" frameY="-50.25" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0002" x="0" y="119.75" width="409.75" height="120.25" frameX="-2.75" frameY="-49.75" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0003" x="409.75" y="119.75" width="411.25" height="124.25" frameX="-1.75" frameY="-45.75" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0004" x="0" y="244" width="412" height="128.75" frameX="0" frameY="-41.25" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0005" x="412" y="244" width="407.25" height="132.25" frameX="-8.25" frameY="-37.75" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0006" x="0" y="376.25" width="406.5" height="137.25" frameX="-10.25" frameY="-32.75" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0007" x="406.5" y="376.25" width="411.25" height="146.75" frameX="-9" frameY="-23.25" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0008" x="0" y="523" width="413.5" height="152.25" frameX="-6.5" frameY="-19" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0009" x="413.5" y="523" width="400.25" height="154.75" frameX="-15.5" frameY="-17" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0010" x="0" y="677.75" width="395.75" height="161.5" frameX="-19.5" frameY="-9.5" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0011" x="395.75" y="677.75" width="391" height="163" frameX="-23" frameY="-7.75" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0012" x="0" y="840.75" width="386.25" height="167.75" frameX="-27" frameY="-2.5" frameWidth="420.25" frameHeight="171.75"/>
+	<SubTexture name="FIRE IDLE0013" x="386.25" y="840.75" width="378.75" height="170" frameX="-34.25" frameY="0" frameWidth="420.25" frameHeight="171.75"/>
+</TextureAtlas>

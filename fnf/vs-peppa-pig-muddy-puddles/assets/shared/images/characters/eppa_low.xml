@@ -1,0 +1,182 @@
+﻿<?xml version="0.5" encoding="utf-8"?>
+<TextureAtlas imagePath="eppa.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="eppa0000" x="0" y="0" width="171" height="204" frameX="0" frameY="0" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0001" x="0" y="0" width="171" height="204" frameX="0" frameY="0" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0002" x="0" y="0" width="171" height="204" frameX="0" frameY="0" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0003" x="0" y="0" width="171" height="204" frameX="0" frameY="0" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0004" x="171" y="0" width="165" height="201" frameX="-1.5" frameY="-4" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0005" x="171" y="0" width="165" height="201" frameX="-1.5" frameY="-4" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0006" x="336" y="0" width="160" height="196" frameX="-6.5" frameY="-7.5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0007" x="336" y="0" width="160" height="196" frameX="-6.5" frameY="-7.5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0008" x="496" y="0" width="158" height="199" frameX="-8.5" frameY="-5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0009" x="496" y="0" width="158" height="199" frameX="-8.5" frameY="-5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0010" x="496" y="0" width="158" height="199" frameX="-8.5" frameY="-5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0011" x="496" y="0" width="158" height="199" frameX="-8.5" frameY="-5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0012" x="496" y="0" width="158" height="199" frameX="-8.5" frameY="-5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0013" x="496" y="0" width="158" height="199" frameX="-8.5" frameY="-5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa0014" x="496" y="0" width="158" height="199" frameX="-8.5" frameY="-5" frameWidth="171" frameHeight="205"/>
+	<SubTexture name="eppa down0000" x="654" y="0" width="235" height="110.5" frameX="-127.5" frameY="0" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0001" x="654" y="0" width="235" height="110.5" frameX="-127.5" frameY="0" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0002" x="889" y="0" width="311" height="94" frameX="-89.5" frameY="-7" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0003" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0004" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0005" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0006" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0007" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0008" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0009" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0010" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0011" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0012" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0013" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0014" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0015" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa down0016" x="1200" y="0" width="490.5" height="26.5" frameX="0" frameY="-44" frameWidth="490.5" frameHeight="110.5"/>
+	<SubTexture name="eppa fino0000" x="1690.5" y="0" width="160.5" height="256" frameX="0" frameY="-3.5" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0001" x="1690.5" y="0" width="160.5" height="256" frameX="0" frameY="-3.5" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0002" x="1851" y="0" width="164.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0003" x="1851" y="0" width="164.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0004" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0005" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0006" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0007" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0008" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0009" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0010" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0011" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0012" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0013" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0014" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0015" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0016" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0017" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0018" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0019" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0020" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0021" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0022" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0023" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0024" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0025" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0026" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0027" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0028" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0029" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0030" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0031" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0032" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0033" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0034" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0035" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0036" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0037" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0038" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0039" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0040" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0041" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0042" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0043" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0044" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0045" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0046" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0047" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0048" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0049" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0050" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0051" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0052" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0053" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0054" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0055" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0056" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0057" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0058" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa fino0059" x="0" y="256" width="163.5" height="255.5" frameX="0" frameY="0" frameWidth="164.5" frameHeight="259.5"/>
+	<SubTexture name="eppa left0000" x="163.5" y="256" width="185.5" height="192.5" frameX="0" frameY="-6" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0001" x="163.5" y="256" width="185.5" height="192.5" frameX="0" frameY="-6" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0002" x="349" y="256" width="184" height="200.5" frameX="-14.5" frameY="0" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0003" x="533" y="256" width="229.5" height="200.5" frameX="-14.5" frameY="0" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0004" x="762.5" y="256" width="358.5" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0005" x="1121" y="256" width="410.5" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0006" x="1531.5" y="256" width="454" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0007" x="0" y="511.5" width="546" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0008" x="546" y="511.5" width="651.5" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0009" x="1197.5" y="511.5" width="726" height="203" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0010" x="0" y="714.5" width="654" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0011" x="654" y="714.5" width="173" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0012" x="654" y="714.5" width="173" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0013" x="654" y="714.5" width="173" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0014" x="654" y="714.5" width="173" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0015" x="654" y="714.5" width="173" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa left0016" x="654" y="714.5" width="173" height="198.5" frameX="-14.5" frameY="-2.5" frameWidth="740.5" frameHeight="205.5"/>
+	<SubTexture name="eppa right0000" x="827" y="714.5" width="260" height="109" frameX="0" frameY="-27" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0001" x="827" y="714.5" width="260" height="109" frameX="0" frameY="-27" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0002" x="1087" y="714.5" width="160" height="132.5" frameX="-38.5" frameY="-9" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0003" x="1087" y="714.5" width="160" height="132.5" frameX="-38.5" frameY="-9" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0004" x="1247" y="714.5" width="127.5" height="198.5" frameX="-56.5" frameY="0" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0005" x="1247" y="714.5" width="127.5" height="198.5" frameX="-56.5" frameY="0" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0006" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0007" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0008" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0009" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0010" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0011" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0012" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0013" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0014" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0015" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0016" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0017" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0018" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0019" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0020" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0021" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0022" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0023" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0024" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0025" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0026" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0027" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0028" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0029" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0030" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0031" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0032" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa right0033" x="1374.5" y="714.5" width="99" height="191.5" frameX="-69.5" frameY="-2.5" frameWidth="260" frameHeight="198.5"/>
+	<SubTexture name="eppa up0000" x="1473.5" y="714.5" width="384.5" height="210.5" frameX="0" frameY="-45.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0001" x="1473.5" y="714.5" width="384.5" height="210.5" frameX="0" frameY="-45.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0002" x="0" y="925" width="303.5" height="266.5" frameX="-42" frameY="0" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0003" x="0" y="925" width="303.5" height="266.5" frameX="-42" frameY="0" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0004" x="303.5" y="925" width="303.5" height="252.5" frameX="-42" frameY="-9.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0005" x="303.5" y="925" width="303.5" height="252.5" frameX="-42" frameY="-9.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0006" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0007" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0008" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0009" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0010" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0011" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0012" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0013" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0014" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0015" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0016" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0017" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0018" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0019" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0020" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0021" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0022" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0023" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0024" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0025" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0026" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0027" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0028" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0029" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0030" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0031" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0032" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+	<SubTexture name="eppa up0033" x="607" y="925" width="303.5" height="263" frameX="-42" frameY="-0.5" frameWidth="384.5" frameHeight="266.5"/>
+</TextureAtlas>

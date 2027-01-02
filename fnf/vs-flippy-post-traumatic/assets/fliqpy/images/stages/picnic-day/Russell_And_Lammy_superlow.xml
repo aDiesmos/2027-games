@@ -1,0 +1,42 @@
+<TextureAtlas imagePath="Russell_And_Lammy.png">
+	<!-- Created with Magic XML Editor version 2.0 -->
+	<SubTexture name="Idle0000" x="1.25" y="1.25" width="177.75" height="129" frameX="9.5" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0001" x="1.25" y="1.25" width="177.75" height="129" frameX="9.5" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0002" x="180.25" y="1.25" width="178.25" height="129" frameX="10" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0003" x="180.25" y="1.25" width="178.25" height="129" frameX="10" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0004" x="359.75" y="1.25" width="178.75" height="128.5" frameX="10.5" frameY="4.75" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0005" x="359.75" y="1.25" width="178.75" height="128.5" frameX="10.5" frameY="4.75" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0006" x="539.75" y="1.25" width="187.5" height="127" frameX="17.5" frameY="3.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0007" x="728.5" y="1.25" width="187.5" height="127" frameX="17.5" frameY="3.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0008" x="1.25" y="131.5" width="190.5" height="127" frameX="19.25" frameY="3.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0009" x="193" y="131.5" width="190.5" height="126.75" frameX="19.25" frameY="3" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0010" x="384.75" y="131.5" width="189.5" height="126.75" frameX="19" frameY="3" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0011" x="575.5" y="131.5" width="189.75" height="126.75" frameX="19" frameY="3" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0012" x="766.5" y="131.5" width="186.5" height="128" frameX="17.5" frameY="4.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0013" x="1.25" y="260.75" width="186.25" height="128" frameX="17.5" frameY="4.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0014" x="188.75" y="260.75" width="180.25" height="128.5" frameX="12" frameY="4.75" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0015" x="370.25" y="260.75" width="180.5" height="128.5" frameX="12.25" frameY="4.75" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0016" x="552" y="260.75" width="178.75" height="128.75" frameX="10.5" frameY="5" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0017" x="552" y="260.75" width="178.75" height="128.75" frameX="10.5" frameY="5" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0018" x="732" y="260.75" width="178" height="129" frameX="9.75" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0019" x="1.25" y="391" width="178" height="129" frameX="9.75" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0020" x="180.5" y="391" width="177.75" height="129" frameX="9.5" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0021" x="359.5" y="391" width="177.25" height="129" frameX="9" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0022" x="538" y="391" width="177.25" height="129" frameX="9" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0023" x="716.5" y="391" width="176" height="128.5" frameX="7.75" frameY="4.75" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0024" x="1.25" y="521.25" width="176" height="128.5" frameX="7.75" frameY="4.75" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0025" x="178.5" y="521.25" width="168" height="126" frameX="-0.25" frameY="2.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0026" x="347.75" y="521.25" width="168" height="126" frameX="-0.25" frameY="2.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0027" x="517" y="521.25" width="166.25" height="126" frameX="-2" frameY="2.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0028" x="684.5" y="521.25" width="166.25" height="126" frameX="-2" frameY="2.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0029" x="852" y="521.25" width="167" height="126" frameX="-1.25" frameY="2.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0030" x="1.25" y="651" width="167" height="126" frameX="-1.25" frameY="2.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0031" x="169.5" y="651" width="168.25" height="127" frameX="0" frameY="3.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0032" x="339" y="651" width="168.25" height="126.75" frameX="0" frameY="3" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0033" x="508.5" y="651" width="171.25" height="127" frameX="3" frameY="3.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0034" x="681" y="651" width="171.25" height="127" frameX="3" frameY="3.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0035" x="1.25" y="779.25" width="175.75" height="128.75" frameX="7.5" frameY="5" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0036" x="178.25" y="779.25" width="175.75" height="128.75" frameX="7.5" frameY="5" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0037" x="355.25" y="779.25" width="177" height="129" frameX="8.75" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+	<SubTexture name="Idle0038" x="533.5" y="779.25" width="177" height="129" frameX="8.75" frameY="5.25" frameWidth="190.5" frameHeight="129"/>
+</TextureAtlas>

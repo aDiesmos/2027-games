@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LUMPY_NOTE_assets.png">
+	<SubTexture name="Grab0000" x="0.5" y="0.5" width="177.5" height="91.5" frameX="2.5" frameY="44.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Grab0001" x="178.5" y="0.5" width="187.5" height="88" frameX="7" frameY="37.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Grab0002" x="366.5" y="0.5" width="147.5" height="83" frameX="10" frameY="36" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Grab0003" x="514.5" y="0.5" width="143.5" height="87" frameX="5" frameY="40" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Grab0004" x="658.5" y="0.5" width="140" height="77" frameX="-3.5" frameY="31" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Grab0005" x="799" y="0.5" width="148.5" height="80" frameX="0.5" frameY="31.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Grab0006" x="0.5" y="92.5" width="167" height="84.5" frameX="8.5" frameY="31.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="purple0000" x="168" y="92.5" width="77" height="233.5" frameX="0.5" frameY="4.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="purple0001" x="245.5" y="92.5" width="80.5" height="249.5" frameX="2.5" frameY="1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="purple0002" x="326.5" y="92.5" width="82.5" height="260" frameX="3.5" frameY="-1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="purple0003" x="409.5" y="92.5" width="86.5" height="189" frameX="5.5" frameY="-1.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="purple0004" x="496.5" y="92.5" width="79" height="252" frameX="1.5" frameY="2.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="purple0005" x="576" y="92.5" width="77" height="261" frameX="0.5" frameY="4" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="blue0000" x="168" y="92.5" width="77" height="233.5" frameX="0.5" frameY="4.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="blue0001" x="245.5" y="92.5" width="80.5" height="249.5" frameX="2.5" frameY="1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="blue0002" x="326.5" y="92.5" width="82.5" height="260" frameX="3.5" frameY="-1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="blue0003" x="409.5" y="92.5" width="86.5" height="189" frameX="5.5" frameY="-1.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="blue0004" x="496.5" y="92.5" width="79" height="252" frameX="1.5" frameY="2.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="blue0005" x="576" y="92.5" width="77" height="261" frameX="0.5" frameY="4" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="green0000" x="168" y="92.5" width="77" height="233.5" frameX="0.5" frameY="4.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="green0001" x="245.5" y="92.5" width="80.5" height="249.5" frameX="2.5" frameY="1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="green0002" x="326.5" y="92.5" width="82.5" height="260" frameX="3.5" frameY="-1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="green0003" x="409.5" y="92.5" width="86.5" height="189" frameX="5.5" frameY="-1.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="green0004" x="496.5" y="92.5" width="79" height="252" frameX="1.5" frameY="2.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="green0005" x="576" y="92.5" width="77" height="261" frameX="0.5" frameY="4" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Circle0000" x="168" y="92.5" width="77" height="233.5" frameX="0.5" frameY="4.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Circle0001" x="245.5" y="92.5" width="80.5" height="249.5" frameX="2.5" frameY="1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Circle0002" x="326.5" y="92.5" width="82.5" height="260" frameX="3.5" frameY="-1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Circle0003" x="409.5" y="92.5" width="86.5" height="189" frameX="5.5" frameY="-1.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Circle0004" x="496.5" y="92.5" width="79" height="252" frameX="1.5" frameY="2.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Circle0005" x="576" y="92.5" width="77" height="261" frameX="0.5" frameY="4" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Bar0000" x="168" y="92.5" width="77" height="233.5" frameX="0.5" frameY="4.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Bar0001" x="245.5" y="92.5" width="80.5" height="249.5" frameX="2.5" frameY="1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Bar0002" x="326.5" y="92.5" width="82.5" height="260" frameX="3.5" frameY="-1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Bar0003" x="409.5" y="92.5" width="86.5" height="189" frameX="5.5" frameY="-1.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Bar0004" x="496.5" y="92.5" width="79" height="252" frameX="1.5" frameY="2.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="Bar0005" x="576" y="92.5" width="77" height="261" frameX="0.5" frameY="4" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="red0000" x="168" y="92.5" width="77" height="233.5" frameX="0.5" frameY="4.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="red0001" x="245.5" y="92.5" width="80.5" height="249.5" frameX="2.5" frameY="1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="red0002" x="326.5" y="92.5" width="82.5" height="260" frameX="3.5" frameY="-1" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="red0003" x="409.5" y="92.5" width="86.5" height="189" frameX="5.5" frameY="-1.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="red0004" x="496.5" y="92.5" width="79" height="252" frameX="1.5" frameY="2.5" frameWidth="77" frameHeight="78.5"/>
+	<SubTexture name="red0005" x="576" y="92.5" width="77" height="261" frameX="0.5" frameY="4" frameWidth="77" frameHeight="78.5"/>
+</TextureAtlas>

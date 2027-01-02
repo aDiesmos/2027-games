@@ -1,0 +1,22 @@
+<?xml version="0.5" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="transitionLomando.png" width="510" height="651">
+	<SubTexture name="transition0000" x="367.5" y="513.5" width="43" height="99.5" frameX="-69.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0001" x="281.5" y="344.5" width="42" height="103.5" frameX="-69.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0002" x="410.5" y="475" width="42" height="99" frameX="-69.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0003" x="323.5" y="344.5" width="42" height="103.5" frameX="-69.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0004" x="455" y="407" width="41.5" height="106.5" frameX="-69.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0005" x="455" y="294.5" width="41.5" height="112.5" frameX="-69.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0006" x="221" y="344.5" width="60.5" height="123.5" frameX="-64" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0007" x="298" y="475" width="69.5" height="142" frameX="-55" frameY="0" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0008" x="221" y="475" width="77" height="158" frameX="-58" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0009" x="366.5" y="294.5" width="88.5" height="180.5" frameX="-44.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0010" x="118.5" y="407.5" width="102.5" height="210" frameX="-40.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0011" x="0" y="407.5" width="118.5" height="243.5" frameX="-33" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0012" x="366.5" y="0" width="143.5" height="294.5" frameX="-29" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0013" x="198.5" y="0" width="168" height="344.5" frameX="-12.5" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0014" x="0" y="0" width="198.5" height="407.5" frameX="0" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+	<SubTexture name="transition0015" x="0" y="0" width="198.5" height="407.5" frameX="0" frameY="-2" frameWidth="199" frameHeight="409.5"/>
+</TextureAtlas>
